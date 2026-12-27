@@ -1,0 +1,98 @@
+{
+  "utc": "2026-12-26T08:28:58.883410+00:00",
+  "python": "3.12.15 (main, Oct 14 2026, 01:08:45) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "workers": 2,
+  "stages": [
+    {
+      "stage": "fetch",
+      "seconds": 4.5355395000078715
+    },
+    {
+      "stage": "groups",
+      "seconds": 0.5607092999998713
+    },
+    {
+      "stage": "audit",
+      "seconds": 2.6073190000024624
+    },
+    {
+      "stage": "develop",
+      "seconds": 3.233634300006088
+    },
+    {
+      "stage": "predict",
+      "seconds": 144.8637211000023
+    },
+    {
+      "stage": "score",
+      "seconds": 11.546897300009732
+    },
+    {
+      "stage": "external_checks",
+      "seconds": 19.373634999996284
+    },
+    {
+      "stage": "stress",
+      "seconds": 7.577589099993929
+    },
+    {
+      "stage": "matched_pairs",
+      "seconds": 3.2383046000031754
+    },
+    {
+      "stage": "release",
+      "seconds": 12.028848100002506
+    },
+    {
+      "stage": "weighting",
+      "seconds": 5.235265200011781
+    },
+    {
+      "stage": "alignment",
+      "seconds": 1.2398105000029318
+    },
+    {
+      "stage": "alternate_partitions",
+      "seconds": 168.2979195999942
+    },
+    {
+      "stage": "common_support",
+      "seconds": 1.1896190000115894
+    },
+    {
+      "stage": "new_target",
+      "seconds": 0.9064608999906341
+    },
+    {
+      "stage": "calibration",
+      "seconds": 6.138289000009536
+    },
+    {
+      "stage": "margins",
+      "seconds": 45.812705799995456
+    },
+    {
+      "stage": "theory",
+      "seconds": 5.361816599994199
+    },
+    {
+      "stage": "independent",
+      "seconds": 4.319900799993775
+    },
+    {
+      "stage": "paired_replay",
+      "seconds": 11.63463660000707
+    },
+    {
+      "stage": "report",
+      "seconds": 2.1270397000043886
+    },
+    {
+      "stage": "claim_map",
+      "seconds": 0.9589820000110194
+    }
+  ],
+  "elapsed": 466.4367525999987,
+  "utc_end": "2026-12-26T08:36:45.015577+00:00"
+}

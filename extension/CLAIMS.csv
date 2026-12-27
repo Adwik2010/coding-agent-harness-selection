@@ -1,0 +1,1119 @@
+quantity,source,filter,tasks_or_specified_units,unit,estimate,low95,high95,status
+primary,tables/intervals.csv,deep / primary,107,pp,0.3634475597,-1.088201604,1.89036581,internal primary
+named_gain,tables/intervals.csv,deep / named_gain,107,pp,-1.349948079,-3.312945973,0.8008128321,diagnostic or sensitivity
+mix_diff,tables/intervals.csv,deep / mix_diff,107,pp,0.1089324619,-0.4902002811,0.7246054277,diagnostic or sensitivity
+assignment_diff,tables/intervals.csv,deep / assignment_diff,107,pp,0.2545150978,-1.012097438,1.550591154,diagnostic or sensitivity
+equal_diff,tables/intervals.csv,deep / equal_diff,107,pp,1.973001038,0.3927188552,3.575357536,diagnostic or sensitivity
+equal_gain,tables/intervals.csv,deep / equal_gain,107,pp,0.2596053998,-1.580020387,2.243616723,diagnostic or sensitivity
+half_gain,tables/intervals.csv,deep / half_gain,107,pp,-0.2596053998,-2.602602603,2.124183007,diagnostic or sensitivity
+vote_mix,tables/intervals.csv,deep / vote_mix,107,pp,-3.530294084,-5.265405065,-1.71574994,diagnostic or sensitivity
+vote_targeting,tables/intervals.csv,deep / vote_targeting,107,pp,-0.6753133929,-3.040305808,1.799532829,diagnostic or sensitivity
+vote_gain,tables/intervals.csv,deep / vote_gain,107,pp,-4.205607477,-7.371819834,-0.9259259259,diagnostic or sensitivity
+vote_split_T,tables/intervals.csv,deep / vote_split_T,107,pp,1.714286441,-0.08853194055,3.6078034,diagnostic or sensitivity
+same_gain,tables/intervals.csv,deep / same_gain,107,pp,29.64693666,26.58349113,32.69423892,diagnostic or sensitivity
+split_gain,tables/intervals.csv,deep / split_gain,107,pp,0.5321910696,-2.243589744,3.376662719,"legacy, all-run comparator. Use paired_lex and paired_uniform in paper"
+named_usd,tables/intervals.csv,deep / named_usd,107,USD,0.1826676443,0.1582114335,0.2099679279,diagnostic or sensitivity
+anonymous_usd,tables/intervals.csv,deep / anonymous_usd,107,USD,0.1791040618,0.1548227131,0.2099278329,diagnostic or sensitivity
+global_usd,tables/intervals.csv,deep / global_usd,107,USD,0.1552318204,0.132346339,0.1832110136,diagnostic or sensitivity
+primary,tables/intervals.csv,deep_all / primary,108,pp,0.2572016461,-1.164021164,1.656006335,diagnostic or sensitivity
+named_gain,tables/intervals.csv,deep_all / named_gain,108,pp,-0.7716049383,-2.588996764,1.183127572,diagnostic or sensitivity
+mix_diff,tables/intervals.csv,deep_all / mix_diff,108,pp,-0.06001371742,-0.6199689814,0.4965338034,diagnostic or sensitivity
+assignment_diff,tables/intervals.csv,deep_all / assignment_diff,108,pp,0.3172153635,-0.9321095945,1.511775331,diagnostic or sensitivity
+equal_diff,tables/intervals.csv,deep_all / equal_diff,108,pp,-1.713307137e-17,-1.700680272,1.739142634,diagnostic or sensitivity
+equal_gain,tables/intervals.csv,deep_all / equal_gain,108,pp,-1.028806584,-2.926654942,0.9341314476,diagnostic or sensitivity
+half_gain,tables/intervals.csv,deep_all / half_gain,108,pp,-0.4115226337,-2.69376003,1.889214214,diagnostic or sensitivity
+vote_mix,tables/intervals.csv,deep_all / vote_mix,108,pp,-3.635116598,-5.378392612,-1.873426217,diagnostic or sensitivity
+vote_targeting,tables/intervals.csv,deep_all / vote_targeting,108,pp,-0.7887517147,-3.149803519,1.618913271,diagnostic or sensitivity
+vote_gain,tables/intervals.csv,deep_all / vote_gain,108,pp,-4.423868313,-7.441723952,-1.304189805,diagnostic or sensitivity
+vote_split_T,tables/intervals.csv,deep_all / vote_split_T,108,pp,1.783264746,-0.03900669234,3.576859437,diagnostic or sensitivity
+same_gain,tables/intervals.csv,deep_all / same_gain,108,pp,29.52674897,26.48323445,32.50538278,diagnostic or sensitivity
+split_gain,tables/intervals.csv,deep_all / split_gain,108,pp,0.4758230453,-2.248677249,3.248809361,"legacy, all-run comparator. Use paired_lex and paired_uniform in paper"
+named_usd,tables/intervals.csv,deep_all / named_usd,108,USD,0.1784082953,0.1556215986,0.2041962196,diagnostic or sensitivity
+anonymous_usd,tables/intervals.csv,deep_all / anonymous_usd,108,USD,0.1835508097,0.1583797756,0.2134453163,diagnostic or sensitivity
+global_usd,tables/intervals.csv,deep_all / global_usd,108,USD,0.1553233318,0.1325140654,0.1825330512,diagnostic or sensitivity
+primary,tables/intervals.csv,deep_22 / primary,107,pp,0.5192107996,-0.6749740395,1.746031746,diagnostic or sensitivity
+named_gain,tables/intervals.csv,deep_22 / named_gain,107,pp,-1.349948079,-3.174603175,0.4583094693,diagnostic or sensitivity
+mix_diff,tables/intervals.csv,deep_22 / mix_diff,107,pp,-0.2020849877,-0.7513153156,0.353047083,diagnostic or sensitivity
+assignment_diff,tables/intervals.csv,deep_22 / assignment_diff,107,pp,0.7212957873,-0.4847026098,1.943138412,diagnostic or sensitivity
+equal_diff,tables/intervals.csv,deep_22 / equal_diff,107,pp,0.6749740395,-0.6230529595,2.07168198,diagnostic or sensitivity
+equal_gain,tables/intervals.csv,deep_22 / equal_gain,107,pp,-1.194184839,-2.670940171,0.3300330033,diagnostic or sensitivity
+half_gain,tables/intervals.csv,deep_22 / half_gain,107,pp,-1.349948079,-4.004004004,1.298026999,diagnostic or sensitivity
+vote_mix,tables/intervals.csv,deep_22 / vote_mix,107,pp,-4.406504727,-6.257232354,-2.526901945,diagnostic or sensitivity
+vote_targeting,tables/intervals.csv,deep_22 / vote_targeting,107,pp,-0.8375243486,-2.98095411,1.433105778,diagnostic or sensitivity
+vote_gain,tables/intervals.csv,deep_22 / vote_gain,107,pp,-5.244029076,-8.280946696,-2.140574767,diagnostic or sensitivity
+vote_split_T,tables/intervals.csv,deep_22 / vote_split_T,107,pp,1.308971148,-0.3768152376,2.9497985,diagnostic or sensitivity
+same_gain,tables/intervals.csv,deep_22 / same_gain,107,pp,27.4662513,24.5642589,30.36731011,diagnostic or sensitivity
+split_gain,tables/intervals.csv,deep_22 / split_gain,107,pp,-0.6749740395,-3.245192308,2.054427083,"legacy, all-run comparator. Use paired_lex and paired_uniform in paper"
+named_usd,tables/intervals.csv,deep_22 / named_usd,107,USD,0.1798064211,0.1529482779,0.2119486236,diagnostic or sensitivity
+anonymous_usd,tables/intervals.csv,deep_22 / anonymous_usd,107,USD,0.169439526,0.1445401966,0.1998376641,diagnostic or sensitivity
+global_usd,tables/intervals.csv,deep_22 / global_usd,107,USD,0.1572862913,0.1340305726,0.1854989915,diagnostic or sensitivity
+primary,tables/intervals.csv,deep_4 / primary,107,pp,-1.246105919,-3.240843166,0.5401234568,diagnostic or sensitivity
+named_gain,tables/intervals.csv,deep_4 / named_gain,107,pp,-1.791277259,-3.80952381,0.2252764128,diagnostic or sensitivity
+mix_diff,tables/intervals.csv,deep_4 / mix_diff,107,pp,-0.3288335064,-1.171084633,0.4910432449,diagnostic or sensitivity
+assignment_diff,tables/intervals.csv,deep_4 / assignment_diff,107,pp,-0.9172724126,-2.626457476,0.6944444444,diagnostic or sensitivity
+equal_diff,tables/intervals.csv,deep_4 / equal_diff,107,pp,-1.246105919,-3.713055457,1.012461059,diagnostic or sensitivity
+equal_gain,tables/intervals.csv,deep_4 / equal_gain,107,pp,-1.791277259,-4.126213592,0.408496732,diagnostic or sensitivity
+half_gain,tables/intervals.csv,deep_4 / half_gain,107,pp,-1.635514019,-4.398148148,1.094276094,diagnostic or sensitivity
+vote_mix,tables/intervals.csv,deep_4 / vote_mix,107,pp,-4.427544642,-6.352482438,-2.460747851,diagnostic or sensitivity
+vote_targeting,tables/intervals.csv,deep_4 / vote_targeting,107,pp,-1.024168754,-3.144779546,1.049936914,diagnostic or sensitivity
+vote_gain,tables/intervals.csv,deep_4 / vote_gain,107,pp,-5.451713396,-8.250020627,-2.751572327,diagnostic or sensitivity
+vote_split_T,tables/intervals.csv,deep_4 / vote_split_T,107,pp,1.133864761,-1.162438012,3.498275229,diagnostic or sensitivity
+same_gain,tables/intervals.csv,deep_4 / same_gain,107,pp,29.20560748,26.28864027,32.18964723,diagnostic or sensitivity
+split_gain,tables/intervals.csv,deep_4 / split_gain,107,pp,-0.3115264798,-3.35960961,2.764449668,"legacy, all-run comparator. Use paired_lex and paired_uniform in paper"
+named_usd,tables/intervals.csv,deep_4 / named_usd,107,USD,0.1477638863,0.1304105055,0.1686042888,diagnostic or sensitivity
+anonymous_usd,tables/intervals.csv,deep_4 / anonymous_usd,107,USD,0.1468303178,0.1289773072,0.1684216528,diagnostic or sensitivity
+global_usd,tables/intervals.csv,deep_4 / global_usd,107,USD,0.1289596379,0.1116745371,0.1499256588,diagnostic or sensitivity
+primary,tables/intervals.csv,hub_tb / primary,86,pp,0.322997416,-0.5050505051,1.944444444,diagnostic or sensitivity
+named_gain,tables/intervals.csv,hub_tb / named_gain,86,pp,0.645994832,-1.212121212,1.932421066,diagnostic or sensitivity
+mix_diff,tables/intervals.csv,hub_tb / mix_diff,86,pp,-0.1900715564,-0.7167641528,0.6451399957,diagnostic or sensitivity
+assignment_diff,tables/intervals.csv,hub_tb / assignment_diff,86,pp,0.5130689724,-0.5017885515,2.034267305,diagnostic or sensitivity
+equal_diff,tables/intervals.csv,hub_tb / equal_diff,86,pp,-1.098191214,-2.521114506,1.328502415,diagnostic or sensitivity
+equal_gain,tables/intervals.csv,hub_tb / equal_gain,86,pp,-0.7751937984,-2.18579235,0.2732240437,diagnostic or sensitivity
+half_gain,tables/intervals.csv,hub_tb / half_gain,86,pp,1.291989664,-1.629738562,3.352511995,diagnostic or sensitivity
+vote_mix,tables/intervals.csv,hub_tb / vote_mix,86,pp,-3.680928245,-5.941382443,-2.064760941,diagnostic or sensitivity
+vote_targeting,tables/intervals.csv,hub_tb / vote_targeting,86,pp,2.647336514,-0.5484567901,5.038433505,diagnostic or sensitivity
+vote_gain,tables/intervals.csv,hub_tb / vote_gain,86,pp,-1.033591731,-5.068226121,1.811655822,diagnostic or sensitivity
+vote_split_T,tables/intervals.csv,hub_tb / vote_split_T,86,pp,4.485626615,2.626766304,6.174538072,diagnostic or sensitivity
+same_gain,tables/intervals.csv,hub_tb / same_gain,86,pp,20.02583979,16.4550603,23.41285104,diagnostic or sensitivity
+split_gain,tables/intervals.csv,hub_tb / split_gain,86,pp,1.146640827,-1.388888889,3.721083186,"legacy, all-run comparator. Use paired_lex and paired_uniform in paper"
+named_usd,tables/intervals.csv,hub_tb / named_usd,86,USD,0.02834943605,0.01736114202,0.03698170738,diagnostic or sensitivity
+anonymous_usd,tables/intervals.csv,hub_tb / anonymous_usd,86,USD,0.02940372158,0.01768698819,0.03870603633,diagnostic or sensitivity
+global_usd,tables/intervals.csv,hub_tb / global_usd,86,USD,0.02810573579,0.01607294073,0.03766951163,diagnostic or sensitivity
+primary,tables/intervals.csv,terminal / primary,89,pp,1.148564295,-0.1833795664,2.698412698,diagnostic or sensitivity
+named_gain,tables/intervals.csv,terminal / named_gain,89,pp,0.9176029963,-0.7744425386,2.905164931,diagnostic or sensitivity
+mix_diff,tables/intervals.csv,terminal / mix_diff,89,pp,-0.611815359,-1.491866073,-0.08969194834,diagnostic or sensitivity
+assignment_diff,tables/intervals.csv,terminal / assignment_diff,89,pp,1.760379654,0.5217901261,3.489152465,diagnostic or sensitivity
+equal_diff,tables/intervals.csv,terminal / equal_diff,89,pp,1.017478152,0.006237108506,2.073726389,diagnostic or sensitivity
+equal_gain,tables/intervals.csv,terminal / equal_gain,89,pp,0.7865168539,-0.5163655789,2.307192487,diagnostic or sensitivity
+half_gain,tables/intervals.csv,terminal / half_gain,89,pp,2.253433208,0.9953280262,4.03248706,diagnostic or sensitivity
+vote_mix,tables/intervals.csv,terminal / vote_mix,89,pp,-1.780386696,-2.851697494,-0.9940341536,diagnostic or sensitivity
+vote_targeting,tables/intervals.csv,terminal / vote_targeting,89,pp,3.45329556,1.821122753,5.32029869,diagnostic or sensitivity
+vote_gain,tables/intervals.csv,terminal / vote_gain,89,pp,1.672908864,-0.5209189163,3.784027778,diagnostic or sensitivity
+vote_split_T,tables/intervals.csv,terminal / vote_split_T,89,pp,4.534796248,2.625764376,6.113336895,diagnostic or sensitivity
+same_gain,tables/intervals.csv,terminal / same_gain,89,pp,9.956304619,8.205058717,12.20142523,diagnostic or sensitivity
+split_gain,tables/intervals.csv,terminal / split_gain,89,pp,2.388680816,0.8501649004,3.479127784,"legacy, all-run comparator. Use paired_lex and paired_uniform in paper"
+primary,tables/intervals.csv,live / primary,402,pp,0.9950248756,0.1587207329,1.917824644,diagnostic or sensitivity
+named_gain,tables/intervals.csv,live / named_gain,402,pp,1.326699834,0,2.682042096,diagnostic or sensitivity
+mix_diff,tables/intervals.csv,live / mix_diff,402,pp,-0.02895603924,-0.1418372703,0.09003714299,diagnostic or sensitivity
+assignment_diff,tables/intervals.csv,live / assignment_diff,402,pp,1.023980915,0.2181243376,1.896976028,diagnostic or sensitivity
+equal_diff,tables/intervals.csv,live / equal_diff,402,pp,1.160862355,0.2762430939,2.095279413,diagnostic or sensitivity
+equal_gain,tables/intervals.csv,live / equal_gain,402,pp,1.492537313,0.23415119,2.820656692,diagnostic or sensitivity
+half_gain,tables/intervals.csv,live / half_gain,402,pp,-2.404643449,-4.549024473,-0.3670872952,diagnostic or sensitivity
+vote_mix,tables/intervals.csv,live / vote_mix,402,pp,-8.016287454,-10.04226023,-6.102062059,diagnostic or sensitivity
+vote_targeting,tables/intervals.csv,live / vote_targeting,402,pp,0.3877634071,-1.593956695,2.458133945,diagnostic or sensitivity
+vote_gain,tables/intervals.csv,live / vote_gain,402,pp,-7.628524046,-10.26894866,-5.202759848,diagnostic or sensitivity
+same_gain,tables/intervals.csv,live / same_gain,402,pp,9.784411277,7.912424242,11.86580382,diagnostic or sensitivity
+primary,tables/intervals.csv,live_orig / primary,231,pp,-0.1443001443,-0.9115029252,0.5899705015,diagnostic or sensitivity
+named_gain,tables/intervals.csv,live_orig / named_gain,231,pp,-0.8658008658,-2.59407359,0.7825186413,diagnostic or sensitivity
+mix_diff,tables/intervals.csv,live_orig / mix_diff,231,pp,-0.06482054101,-0.2198633539,0.06500597655,diagnostic or sensitivity
+assignment_diff,tables/intervals.csv,live_orig / assignment_diff,231,pp,-0.07947960329,-0.855638021,0.6766142542,diagnostic or sensitivity
+equal_diff,tables/intervals.csv,live_orig / equal_diff,231,pp,0.7215007215,-0.3159557662,1.820815391,diagnostic or sensitivity
+equal_gain,tables/intervals.csv,live_orig / equal_gain,231,pp,0,-1.382504414,1.443001443,diagnostic or sensitivity
+half_gain,tables/intervals.csv,live_orig / half_gain,231,pp,-3.463203463,-6.342182891,-0.8473682329,diagnostic or sensitivity
+vote_mix,tables/intervals.csv,live_orig / vote_mix,231,pp,-9.615572406,-12.69073907,-6.930676228,diagnostic or sensitivity
+vote_targeting,tables/intervals.csv,live_orig / vote_targeting,231,pp,0.5246633148,-2.093790285,3.345600845,diagnostic or sensitivity
+vote_gain,tables/intervals.csv,live_orig / vote_gain,231,pp,-9.090909091,-12.85714286,-5.81036583,diagnostic or sensitivity
+same_gain,tables/intervals.csv,live_orig / same_gain,231,pp,8.658008658,6.257970594,11.40350877,diagnostic or sensitivity
+primary,tables/intervals.csv,live_pres / primary,196,pp,-0.3401360544,-0.9090909091,0,diagnostic or sensitivity
+named_gain,tables/intervals.csv,live_pres / named_gain,196,pp,-1.530612245,-3.294626885,0.1736111111,diagnostic or sensitivity
+mix_diff,tables/intervals.csv,live_pres / mix_diff,196,pp,2.360167995e-17,-0.07484932932,0.07326007326,diagnostic or sensitivity
+assignment_diff,tables/intervals.csv,live_pres / assignment_diff,196,pp,-0.3401360544,-0.914073903,0.02583979328,diagnostic or sensitivity
+equal_diff,tables/intervals.csv,live_pres / equal_diff,196,pp,-0.1700680272,-1.621621622,1.310861423,diagnostic or sensitivity
+equal_gain,tables/intervals.csv,live_pres / equal_gain,196,pp,-1.360544218,-3.278688525,0.5208333333,diagnostic or sensitivity
+half_gain,tables/intervals.csv,live_pres / half_gain,196,pp,-3.911564626,-6.980802792,-1.166666667,diagnostic or sensitivity
+vote_mix,tables/intervals.csv,live_pres / vote_mix,196,pp,-10.42637129,-13.59847724,-7.549545414,diagnostic or sensitivity
+vote_targeting,tables/intervals.csv,live_pres / vote_targeting,196,pp,0.3923576829,-2.314396765,3.140047595,diagnostic or sensitivity
+vote_gain,tables/intervals.csv,live_pres / vote_gain,196,pp,-10.03401361,-14.12429379,-6.357388316,diagnostic or sensitivity
+same_gain,tables/intervals.csv,live_pres / same_gain,196,pp,8.333333333,5.747126437,11.17321081,diagnostic or sensitivity
+primary,tables/intervals.csv,pair / primary,100,pp,-1.333333333,-2.98102981,1.025641026,diagnostic or sensitivity
+named_gain,tables/intervals.csv,pair / named_gain,100,pp,-1,-2.53968254,1.492537313,diagnostic or sensitivity
+mix_diff,tables/intervals.csv,pair / mix_diff,100,pp,0.7687534688,-0.1280821151,1.305148266,diagnostic or sensitivity
+assignment_diff,tables/intervals.csv,pair / assignment_diff,100,pp,-2.102086802,-3.943659293,0.6861645299,diagnostic or sensitivity
+equal_diff,tables/intervals.csv,pair / equal_diff,100,pp,1.666666667,-1.063829787,5.426356589,diagnostic or sensitivity
+equal_gain,tables/intervals.csv,pair / equal_gain,100,pp,2,0,4.320987654,diagnostic or sensitivity
+half_gain,tables/intervals.csv,pair / half_gain,100,pp,0.3333333333,-2.676399027,4.273504274,diagnostic or sensitivity
+vote_mix,tables/intervals.csv,pair / vote_mix,100,pp,-19.51736597,-24.6456545,-15.90814924,diagnostic or sensitivity
+vote_targeting,tables/intervals.csv,pair / vote_targeting,100,pp,5.850699301,1.820425574,11.49759298,diagnostic or sensitivity
+vote_gain,tables/intervals.csv,pair / vote_gain,100,pp,-13.66666667,-18.33333333,-10.08403361,diagnostic or sensitivity
+same_gain,tables/intervals.csv,pair / same_gain,100,pp,14.33333333,9.737437578,17.5,diagnostic or sensitivity
+primary,tables/intervals.csv,ht_science / primary,70,pp,-0.9523809524,-2.739726027,0.9803921569,diagnostic or sensitivity
+named_gain,tables/intervals.csv,ht_science / named_gain,70,pp,-1.666666667,-3.233830846,0.2604166667,diagnostic or sensitivity
+mix_diff,tables/intervals.csv,ht_science / mix_diff,70,pp,-0.4571817072,-1.420255296,0.4813325064,diagnostic or sensitivity
+assignment_diff,tables/intervals.csv,ht_science / assignment_diff,70,pp,-0.4951992452,-2.091421934,1.068210021,diagnostic or sensitivity
+equal_diff,tables/intervals.csv,ht_science / equal_diff,70,pp,-0.9523809524,-2.678571429,0.4830917874,diagnostic or sensitivity
+equal_gain,tables/intervals.csv,ht_science / equal_gain,70,pp,-1.666666667,-2.450980392,-0.9132420091,diagnostic or sensitivity
+half_gain,tables/intervals.csv,ht_science / half_gain,70,pp,-0.2380952381,-2.991452991,2.857328869,diagnostic or sensitivity
+vote_mix,tables/intervals.csv,ht_science / vote_mix,70,pp,-1.584526585,-2.954398953,0.2898285903,diagnostic or sensitivity
+vote_targeting,tables/intervals.csv,ht_science / vote_targeting,70,pp,-0.7964257964,-2.634924586,1.148122897,diagnostic or sensitivity
+vote_gain,tables/intervals.csv,ht_science / vote_gain,70,pp,-2.380952381,-4.417670683,0.2688172043,diagnostic or sensitivity
+same_gain,tables/intervals.csv,ht_science / same_gain,70,pp,11.66666667,9.285714286,14.40677966,diagnostic or sensitivity
+primary,tables/intervals.csv,ht_swe / primary,30,pp,-0.1388888889,-0.2906976744,0,diagnostic or sensitivity
+named_gain,tables/intervals.csv,ht_swe / named_gain,30,pp,-1.111111111,-2.529761905,0.2525252525,diagnostic or sensitivity
+mix_diff,tables/intervals.csv,ht_swe / mix_diff,30,pp,0.07575757576,-0.1183712121,0.625,diagnostic or sensitivity
+assignment_diff,tables/intervals.csv,ht_swe / assignment_diff,30,pp,-0.2146464646,-0.641025641,0,diagnostic or sensitivity
+equal_diff,tables/intervals.csv,ht_swe / equal_diff,30,pp,0.5555555556,0,0.8503884508,diagnostic or sensitivity
+equal_gain,tables/intervals.csv,ht_swe / equal_gain,30,pp,-0.4166666667,-2.083333333,0.7938415751,diagnostic or sensitivity
+half_gain,tables/intervals.csv,ht_swe / half_gain,30,pp,-2.361111111,-3.837719298,0.641025641,diagnostic or sensitivity
+vote_mix,tables/intervals.csv,ht_swe / vote_mix,30,pp,-0.585016835,-1.587301587,0.9920634921,diagnostic or sensitivity
+vote_targeting,tables/intervals.csv,ht_swe / vote_targeting,30,pp,-2.053872054,-3.358957219,-0.1984126984,diagnostic or sensitivity
+vote_gain,tables/intervals.csv,ht_swe / vote_gain,30,pp,-2.638888889,-3.776041667,-0.2976190476,diagnostic or sensitivity
+vote_split_T,tables/intervals.csv,ht_swe / vote_split_T,30,pp,0.1570391414,-0.9522159126,2.162612354,diagnostic or sensitivity
+same_gain,tables/intervals.csv,ht_swe / same_gain,30,pp,4.861111111,2.976190476,8.073299632,diagnostic or sensitivity
+split_gain,tables/intervals.csv,ht_swe / split_gain,30,pp,0.4861111111,-1.136363636,3.846153846,"legacy, all-run comparator. Use paired_lex and paired_uniform in paper"
+named_usd,tables/intervals.csv,ht_swe / named_usd,30,USD,0.6632355415,0.5039210448,0.8424814535,diagnostic or sensitivity
+anonymous_usd,tables/intervals.csv,ht_swe / anonymous_usd,30,USD,0.6779149581,0.5046226996,0.8575356543,diagnostic or sensitivity
+global_usd,tables/intervals.csv,ht_swe / global_usd,30,USD,0.7111140314,0.5607068051,0.91269551,diagnostic or sensitivity
+primary,tables/intervals.csv,ht_tb2 / primary,30,pp,0.8333333333,-1.543209877,2.546414399,diagnostic or sensitivity
+named_gain,tables/intervals.csv,ht_tb2 / named_gain,30,pp,0.8333333333,-2.272727273,3.205295139,diagnostic or sensitivity
+mix_diff,tables/intervals.csv,ht_tb2 / mix_diff,30,pp,-0.1041666667,-0.639894731,0.5434782609,diagnostic or sensitivity
+assignment_diff,tables/intervals.csv,ht_tb2 / assignment_diff,30,pp,0.9375,-1.692767519,2.877007198,diagnostic or sensitivity
+equal_diff,tables/intervals.csv,ht_tb2 / equal_diff,30,pp,1.111111111,-0.6944444444,3.776337595,diagnostic or sensitivity
+equal_gain,tables/intervals.csv,ht_tb2 / equal_gain,30,pp,1.111111111,0,2.469135802,diagnostic or sensitivity
+half_gain,tables/intervals.csv,ht_tb2 / half_gain,30,pp,1.25,-1.333333333,3.18627451,diagnostic or sensitivity
+vote_mix,tables/intervals.csv,ht_tb2 / vote_mix,30,pp,-0.9891975309,-2.597903613,0.705355235,diagnostic or sensitivity
+vote_targeting,tables/intervals.csv,ht_tb2 / vote_targeting,30,pp,2.100308642,-1.033333333,4.246976273,diagnostic or sensitivity
+vote_gain,tables/intervals.csv,ht_tb2 / vote_gain,30,pp,1.111111111,-2.717391304,3.779069767,diagnostic or sensitivity
+vote_split_T,tables/intervals.csv,ht_tb2 / vote_split_T,30,pp,0.7395833333,-1.015703125,2.171887601,diagnostic or sensitivity
+same_gain,tables/intervals.csv,ht_tb2 / same_gain,30,pp,6.388888889,4.012345679,8.908045977,diagnostic or sensitivity
+split_gain,tables/intervals.csv,ht_tb2 / split_gain,30,pp,-1.423611111,-3.75,0.5435321774,"legacy, all-run comparator. Use paired_lex and paired_uniform in paper"
+named_usd,tables/intervals.csv,ht_tb2 / named_usd,30,USD,0.6495619786,0.40576711,0.8567735261,diagnostic or sensitivity
+anonymous_usd,tables/intervals.csv,ht_tb2 / anonymous_usd,30,USD,0.6488377911,0.4236226919,0.8386505765,diagnostic or sensitivity
+global_usd,tables/intervals.csv,ht_tb2 / global_usd,30,USD,0.642746615,0.4062294527,0.8363596248,diagnostic or sensitivity
+primary,tables/intervals.csv,ht_tb4 / primary,63,pp,0.7936507937,-0.8064516129,2.708333333,diagnostic or sensitivity
+named_gain,tables/intervals.csv,ht_tb4 / named_gain,63,pp,-1.587301587,-3.448275862,0.4310344828,diagnostic or sensitivity
+mix_diff,tables/intervals.csv,ht_tb4 / mix_diff,63,pp,-0.2555315055,-1.266717613,0.4529926356,diagnostic or sensitivity
+assignment_diff,tables/intervals.csv,ht_tb4 / assignment_diff,63,pp,1.049182299,-0.375333953,2.767373512,diagnostic or sensitivity
+equal_diff,tables/intervals.csv,ht_tb4 / equal_diff,63,pp,0.7936507937,-1.042033451,2.611940299,diagnostic or sensitivity
+equal_gain,tables/intervals.csv,ht_tb4 / equal_gain,63,pp,-1.587301587,-3.225806452,0,diagnostic or sensitivity
+half_gain,tables/intervals.csv,ht_tb4 / half_gain,63,pp,-0.3968253968,-1.666666667,0.8196721311,diagnostic or sensitivity
+vote_mix,tables/intervals.csv,ht_tb4 / vote_mix,63,pp,-2.937409812,-4.974246744,-1.186769837,diagnostic or sensitivity
+vote_targeting,tables/intervals.csv,ht_tb4 / vote_targeting,63,pp,-1.427669553,-4.141095463,1.083580493,diagnostic or sensitivity
+vote_gain,tables/intervals.csv,ht_tb4 / vote_gain,63,pp,-4.365079365,-8.25,-1.102941176,diagnostic or sensitivity
+same_gain,tables/intervals.csv,ht_tb4 / same_gain,63,pp,9.523809524,7.786885246,11.41304348,diagnostic or sensitivity
+primary,tables/intervals.csv,greedy / primary,471,pp,0.04953998585,-0.1851851852,0.270842161,diagnostic or sensitivity
+named_gain,tables/intervals.csv,greedy / named_gain,471,pp,0.007077140835,-0.3082191781,0.2491130919,diagnostic or sensitivity
+mix_diff,tables/intervals.csv,greedy / mix_diff,471,pp,0.05006550055,-0.1119079453,0.243179486,diagnostic or sensitivity
+assignment_diff,tables/intervals.csv,greedy / assignment_diff,471,pp,-0.0005255147066,-0.1972948758,0.1380992689,diagnostic or sensitivity
+equal_diff,tables/intervals.csv,greedy / equal_diff,471,pp,0.03538570418,-0.2994236752,0.2463106986,diagnostic or sensitivity
+equal_gain,tables/intervals.csv,greedy / equal_gain,471,pp,-0.007077140835,-0.3045708022,0.08695652174,diagnostic or sensitivity
+half_gain,tables/intervals.csv,greedy / half_gain,471,pp,-0.8917197452,-1.510190817,-0.5937911184,diagnostic or sensitivity
+vote_mix,tables/intervals.csv,greedy / vote_mix,471,pp,-4.888582163,-6.369253619,-4.297633018,diagnostic or sensitivity
+vote_targeting,tables/intervals.csv,greedy / vote_targeting,471,pp,-0.6386648293,-1.519303585,-0.08235109431,diagnostic or sensitivity
+vote_gain,tables/intervals.csv,greedy / vote_gain,471,pp,-5.527246992,-7.674430568,-4.761904762,diagnostic or sensitivity
+vote_split_T,tables/intervals.csv,greedy / vote_split_T,471,pp,2.737131349,2.435586996,3.111403229,diagnostic or sensitivity
+same_gain,tables/intervals.csv,greedy / same_gain,471,pp,2.186836518,1.337432485,2.64471415,diagnostic or sensitivity
+split_gain,tables/intervals.csv,greedy / split_gain,471,pp,-0.1840056617,-0.6435696681,0.0922004221,"legacy, all-run comparator. Use paired_lex and paired_uniform in paper"
+primary,tables/intervals.csv,recommended / primary,453,pp,0,0,0,diagnostic or sensitivity
+named_gain,tables/intervals.csv,recommended / named_gain,453,pp,-0.007358351729,-0.01297016861,0,diagnostic or sensitivity
+mix_diff,tables/intervals.csv,recommended / mix_diff,453,pp,0,0,0,diagnostic or sensitivity
+assignment_diff,tables/intervals.csv,recommended / assignment_diff,453,pp,0,0,0,diagnostic or sensitivity
+equal_diff,tables/intervals.csv,recommended / equal_diff,453,pp,0.02943340692,0,0.07979255319,diagnostic or sensitivity
+equal_gain,tables/intervals.csv,recommended / equal_gain,453,pp,0.02207505519,0,0.07936507937,diagnostic or sensitivity
+half_gain,tables/intervals.csv,recommended / half_gain,453,pp,-1.02281089,-1.497849546,-0.6470515072,diagnostic or sensitivity
+vote_mix,tables/intervals.csv,recommended / vote_mix,453,pp,-7.054924147,-9.069323336,-5.927761793,diagnostic or sensitivity
+vote_targeting,tables/intervals.csv,recommended / vote_targeting,453,pp,-0.7743620927,-1.118470701,-0.4677155745,diagnostic or sensitivity
+vote_gain,tables/intervals.csv,recommended / vote_gain,453,pp,-7.82928624,-9.747135145,-6.769437951,diagnostic or sensitivity
+vote_split_T,tables/intervals.csv,recommended / vote_split_T,453,pp,3.817249386,3.080174588,4.383520702,diagnostic or sensitivity
+same_gain,tables/intervals.csv,recommended / same_gain,453,pp,1.846946284,1.383217602,2.078126882,diagnostic or sensitivity
+split_gain,tables/intervals.csv,recommended / split_gain,453,pp,-1.140544518,-1.493057657,-0.7598619362,"legacy, all-run comparator. Use paired_lex and paired_uniform in paper"
+pair versus matched usage,tables/transport.csv,deep,107.0,pp,0.01856356093,-0.2014408112,0.2327047151,exploratory or transport
+pair versus matched usage,tables/transport.csv,deep_all,108.0,pp,0.02519517949,-0.1886506399,0.2359155969,exploratory or transport
+pair versus matched usage,tables/transport.csv,deep_22,107.0,pp,-0.1315388642,-0.4047864041,0.1505814055,exploratory or transport
+pair versus matched usage,tables/transport.csv,deep_4,107.0,pp,-0.04123824784,-0.284511586,0.2042328492,exploratory or transport
+pair versus matched usage,tables/transport.csv,hub_tb,86.0,pp,1.289203353,0.6654749218,1.811437408,exploratory or transport
+pair versus matched usage,tables/transport.csv,terminal,89.0,pp,2.315609701,1.419248575,3.324330269,exploratory or transport
+pair versus matched usage,tables/transport.csv,live,402.0,pp,0.2903530991,-0.3871375164,0.9356671504,exploratory or transport
+pair versus matched usage,tables/transport.csv,live_orig,231.0,pp,0.2412290291,-0.5868650809,1.024857923,exploratory or transport
+pair versus matched usage,tables/transport.csv,live_pres,196.0,pp,0.1970388496,-0.665401111,1.00540233,exploratory or transport
+pair versus matched usage,tables/transport.csv,pair,100.0,pp,0.9257777778,0.290024966,1.642179369,exploratory or transport
+pair versus matched usage,tables/transport.csv,ht_science,70.0,pp,-0.8741496599,-1.90500024,0.1262151581,exploratory or transport
+pair versus matched usage,tables/transport.csv,ht_swe,30.0,pp,-0.5709876543,-1.289715335,1.314817554,exploratory or transport
+pair versus matched usage,tables/transport.csv,ht_tb2,30.0,pp,0.3688271605,-0.7199097222,1.159719431,exploratory or transport
+pair versus matched usage,tables/transport.csv,ht_tb4,63.0,pp,-0.01312253296,-1.584805725,1.297594829,exploratory or transport
+pair versus matched usage,tables/transport.csv,greedy,471.0,pp,-0.4281820463,-1.328064771,-0.06109616017,exploratory or transport
+pair versus matched usage,tables/transport.csv,recommended,453.0,pp,-0.2720803344,-0.5870055442,0.04135791574,exploratory or transport
+pair versus matched usage,tables/transport.csv,ripple_deep,108.0,pp,-0.2823570558,-0.6873775934,0.1317393955,exploratory or transport
+pair versus matched usage,tables/transport.csv,deepseek-ai_low_deep,108.0,pp,0.1778942858,-0.2634632458,0.5973814444,exploratory or transport
+pair versus matched usage,tables/transport.csv,zai-org_low_deep,108.0,pp,0.3954880046,-0.0886446007,0.9084475699,exploratory or transport
+pair versus matched usage,tables/transport.csv,ripple_tb,87.0,pp,1.194009819,0.4680667008,1.902769176,exploratory or transport
+pair versus matched usage,tables/transport.csv,deepseek-ai_low_tb,87.0,pp,1.338419979,0.6263527973,1.796856917,exploratory or transport
+pair versus matched usage,tables/transport.csv,zai-org_low_tb,87.0,pp,0.9936661532,0.371231948,1.593976423,exploratory or transport
+pair versus matched usage,tables/transport.csv,Li_ALE-CLI,99.0,reward x 100,0.9666641372,-0.064489461,1.990993299,exploratory or transport
+pair versus matched usage,tables/transport.csv,Li_ALE-CLI_verified,77.0,reward x 100,1.081232064,-0.03891438648,2.246465753,exploratory or transport
+pair versus matched usage,tables/transport.csv,Li_TUA-Bench,120.0,reward x 100,1.004261381,-0.09469086247,2.161419285,exploratory or transport
+pair versus matched usage,tables/transport.csv,Li_TUA-Bench_verified,109.0,reward x 100,1.068428303,-0.08915293578,2.30086065,exploratory or transport
+pair versus matched usage,tables/transport.csv,Li_Terminal-Bench 4,63.0,reward x 100,0.3783488704,-0.9150289746,1.762408667,exploratory or transport
+pair versus matched usage,tables/transport.csv,Li_Terminal-Bench 4_verified,50.0,reward x 100,0.01866666667,-1.24535,1.337366667,exploratory or transport
+pair versus matched usage,tables/transport.csv,HM_corebench_hard,45.0,reward x 100,2.708602783,0.4020122967,5.180288556,exploratory or transport
+pair versus matched usage,tables/transport.csv,HM_corebench_v1.1,39.0,reward x 100,6.607495069,1.742000877,11.51654613,exploratory or transport
+pair versus matched usage,tables/transport.csv,HM_gaia,165.0,reward x 100,0.5104766675,-1.003105435,2.032429669,exploratory or transport
+pair versus matched usage,tables/transport.csv,HM_harness_bench,106.0,reward x 100,1.526290954,0.950913922,2.093191521,exploratory or transport
+pair versus matched usage,tables/transport.csv,HM_online_mind2web,300.0,reward x 100,6.491527778,4.882729167,8.141043403,exploratory or transport
+pair versus matched usage,tables/transport.csv,HM_scicode,65.0,reward x 100,0.2748191979,-0.144371654,0.7631492439,exploratory or transport
+pair versus matched usage,tables/transport.csv,HM_scienceagentbench,102.0,reward x 100,2.522587466,0.551170223,4.459342561,exploratory or transport
+pair versus matched usage,tables/transport.csv,HM_taubench_airline,50.0,reward x 100,3.596666667,-1.0035,8.311958333,exploratory or transport
+pair versus matched usage,tables/transport.csv,HM_workspace_bench_lite,100.0,reward x 100,1.219859935,0.2383976258,2.1889317,exploratory or transport
+"Terminal minus Deep, Ripple",tables/ripple.json,21 harnesses,87 + 108,pp,1.476366874,0.6443610482,2.283395365,"predefined follow-up, shared archive"
+historical agreement override,tables/quota_summary.csv,greedy / 0.05 / increment,1383.0,pp,0.0219329959,-0.0696570414,0.1181527863,development
+historical agreement override,tables/quota_summary.csv,greedy / 0.05 / ridge_increment,1383.0,pp,0.0183446344,-0.2254621389,0.1083955008,development
+historical agreement override,tables/quota_summary.csv,greedy / 0.05 / named,1383.0,pp,-0.6038288056,-0.8047611795,-0.5055726981,development
+historical agreement override,tables/quota_summary.csv,greedy / 0.05 / anonymous,1383.0,pp,-0.6257618015,-0.8338060627,-0.50730403,development
+historical agreement override,tables/quota_summary.csv,greedy / 0.05 / equal,1383.0,pp,-0.5832214303,-0.7535613865,-0.5219623909,development
+historical agreement override,tables/quota_summary.csv,greedy / 0.05 / vote,1383.0,pp,-0.8321282237,-1.234849458,-0.6624411807,development
+historical agreement override,tables/quota_summary.csv,greedy / 0.05 / half,1383.0,pp,-0.8321282237,-1.234849458,-0.6624411807,development
+historical agreement override,tables/quota_summary.csv,greedy / 0.05 / random,1383.0,pp,-0.6142443962,-0.6923554175,-0.565003803,development
+historical agreement override,tables/quota_summary.csv,greedy / 0.05 / d,1383.0,pp,-12.28488792,-13.84710835,-11.30007606,development
+historical agreement override,tables/quota_summary.csv,greedy / 0.05 / latent_square,1383.0,squared rate x 100,6.224150398,5.478537614,7.096774194,development
+historical agreement override,tables/quota_summary.csv,greedy / 0.1 / increment,1383.0,pp,0.02362014943,-0.09235837156,0.1290336171,development
+historical agreement override,tables/quota_summary.csv,greedy / 0.1 / ridge_increment,1383.0,pp,0.03172135168,-0.160919829,0.1738949852,development
+historical agreement override,tables/quota_summary.csv,greedy / 0.1 / named,1383.0,pp,-1.163860483,-1.444764413,-0.9824723883,development
+historical agreement override,tables/quota_summary.csv,greedy / 0.1 / anonymous,1383.0,pp,-1.187480632,-1.464439718,-0.9911758721,development
+historical agreement override,tables/quota_summary.csv,greedy / 0.1 / equal,1383.0,pp,-1.166752746,-1.308692983,-1.08468124,development
+historical agreement override,tables/quota_summary.csv,greedy / 0.1 / vote,1383.0,pp,-1.567820658,-2.366379358,-1.272230261,development
+historical agreement override,tables/quota_summary.csv,greedy / 0.1 / half,1383.0,pp,-1.567820658,-2.366379358,-1.272230261,development
+historical agreement override,tables/quota_summary.csv,greedy / 0.1 / random,1383.0,pp,-1.228488792,-1.384710835,-1.130007606,development
+historical agreement override,tables/quota_summary.csv,greedy / 0.1 / d,1383.0,pp,-12.28488792,-13.84710835,-11.30007606,development
+historical agreement override,tables/quota_summary.csv,greedy / 0.1 / latent_square,1383.0,squared rate x 100,6.224150398,5.478537614,7.096774194,development
+historical agreement override,tables/quota_summary.csv,greedy / 0.2 / increment,1383.0,pp,0.01156905278,-0.2117943225,0.1900328491,development
+historical agreement override,tables/quota_summary.csv,greedy / 0.2 / ridge_increment,1383.0,pp,0.07155570388,-0.09062065707,0.4460010301,development
+historical agreement override,tables/quota_summary.csv,greedy / 0.2 / named,1383.0,pp,-2.32537961,-2.615390173,-2.108551139,development
+historical agreement override,tables/quota_summary.csv,greedy / 0.2 / anonymous,1383.0,pp,-2.336948662,-2.694242859,-1.98996556,development
+historical agreement override,tables/quota_summary.csv,greedy / 0.2 / equal,1383.0,pp,-2.279103398,-2.443794281,-2.11656573,development
+historical agreement override,tables/quota_summary.csv,greedy / 0.2 / vote,1383.0,pp,-3.176496108,-4.314522988,-2.751250595,development
+historical agreement override,tables/quota_summary.csv,greedy / 0.2 / half,1383.0,pp,-3.176496108,-4.314522988,-2.751250595,development
+historical agreement override,tables/quota_summary.csv,greedy / 0.2 / random,1383.0,pp,-2.456977585,-2.76942167,-2.260015212,development
+historical agreement override,tables/quota_summary.csv,greedy / 0.2 / d,1383.0,pp,-12.28488792,-13.84710835,-11.30007606,development
+historical agreement override,tables/quota_summary.csv,greedy / 0.2 / latent_square,1383.0,squared rate x 100,6.224150398,5.478537614,7.096774194,development
+historical agreement override,tables/quota_summary.csv,recommended / 0.05 / increment,1257.0,pp,0.02943516309,0.003358311288,0.0954636524,development
+historical agreement override,tables/quota_summary.csv,recommended / 0.05 / ridge_increment,1257.0,pp,-0.02824184566,-0.09474412172,0.09821428571,development
+historical agreement override,tables/quota_summary.csv,recommended / 0.05 / named,1257.0,pp,-0.6189339698,-0.6887791338,-0.4712961855,development
+historical agreement override,tables/quota_summary.csv,recommended / 0.05 / anonymous,1257.0,pp,-0.6483691329,-0.7284769507,-0.5256381381,development
+historical agreement override,tables/quota_summary.csv,recommended / 0.05 / equal,1257.0,pp,-0.6113762928,-0.6682605281,-0.4666634492,development
+historical agreement override,tables/quota_summary.csv,recommended / 0.05 / vote,1257.0,pp,-0.6619265447,-0.9439001399,-0.4790973761,development
+historical agreement override,tables/quota_summary.csv,recommended / 0.05 / half,1257.0,pp,-0.6619265447,-0.9439001399,-0.4790973761,development
+historical agreement override,tables/quota_summary.csv,recommended / 0.05 / random,1257.0,pp,-0.7124105012,-0.8328424082,-0.6111111111,development
+historical agreement override,tables/quota_summary.csv,recommended / 0.05 / d,1257.0,pp,-14.24821002,-16.65684816,-12.22222222,development
+historical agreement override,tables/quota_summary.csv,recommended / 0.05 / latent_square,1257.0,squared rate x 100,6.730310263,5.228745291,8.05295257,development
+historical agreement override,tables/quota_summary.csv,recommended / 0.1 / increment,1257.0,pp,0.05887032617,0.006716622576,0.1909273048,development
+historical agreement override,tables/quota_summary.csv,recommended / 0.1 / ridge_increment,1257.0,pp,-0.005568814638,-0.05662983425,0.1011904762,development
+historical agreement override,tables/quota_summary.csv,recommended / 0.1 / named,1257.0,pp,-1.23627685,-1.390880434,-0.9428001541,development
+historical agreement override,tables/quota_summary.csv,recommended / 0.1 / anonymous,1257.0,pp,-1.295147176,-1.473127057,-1.053114668,development
+historical agreement override,tables/quota_summary.csv,recommended / 0.1 / equal,1257.0,pp,-1.243436754,-1.362302371,-0.9408271509,development
+historical agreement override,tables/quota_summary.csv,recommended / 0.1 / vote,1257.0,pp,-1.501297496,-1.902126596,-1.161609203,development
+historical agreement override,tables/quota_summary.csv,recommended / 0.1 / half,1257.0,pp,-1.501297496,-1.902126596,-1.161609203,development
+historical agreement override,tables/quota_summary.csv,recommended / 0.1 / random,1257.0,pp,-1.424821002,-1.665684816,-1.222222222,development
+historical agreement override,tables/quota_summary.csv,recommended / 0.1 / d,1257.0,pp,-14.24821002,-16.65684816,-12.22222222,development
+historical agreement override,tables/quota_summary.csv,recommended / 0.1 / latent_square,1257.0,squared rate x 100,6.730310263,5.228745291,8.05295257,development
+historical agreement override,tables/quota_summary.csv,recommended / 0.2 / increment,1257.0,pp,0.1145584726,0.007324510186,0.3762185595,development
+historical agreement override,tables/quota_summary.csv,recommended / 0.2 / ridge_increment,1257.0,pp,-0.09033854857,-0.1479265188,0,development
+historical agreement override,tables/quota_summary.csv,recommended / 0.2 / named,1257.0,pp,-2.440731901,-2.701393849,-1.892061287,development
+historical agreement override,tables/quota_summary.csv,recommended / 0.2 / anonymous,1257.0,pp,-2.555290374,-2.863337302,-2.099158547,development
+historical agreement override,tables/quota_summary.csv,recommended / 0.2 / equal,1257.0,pp,-2.513922037,-2.771936973,-1.892675271,development
+historical agreement override,tables/quota_summary.csv,recommended / 0.2 / vote,1257.0,pp,-3.349721559,-3.950927676,-2.823478918,development
+historical agreement override,tables/quota_summary.csv,recommended / 0.2 / half,1257.0,pp,-3.349721559,-3.950927676,-2.823478918,development
+historical agreement override,tables/quota_summary.csv,recommended / 0.2 / random,1257.0,pp,-2.849642005,-3.331369633,-2.444444444,development
+historical agreement override,tables/quota_summary.csv,recommended / 0.2 / d,1257.0,pp,-14.24821002,-16.65684816,-12.22222222,development
+historical agreement override,tables/quota_summary.csv,recommended / 0.2 / latent_square,1257.0,squared rate x 100,6.730310263,5.228745291,8.05295257,development
+historical decomposition,tables/agreement_repeats.csv,greedy / all / G,1413,pp,0.01415428167,-0.04987593392,0.09405350763,development
+historical decomposition,tables/agreement_repeats.csv,greedy / all / M,1413,pp,-0.05574171265,-0.1162994731,-0.03089851208,development
+historical decomposition,tables/agreement_repeats.csv,greedy / all / T,1413,pp,0.06989599432,0.01031449698,0.1779217382,development
+historical decomposition,tables/agreement_repeats.csv,greedy / stay / pos,1383,pp,1.973969631,1.188220031,2.283299769,development
+historical decomposition,tables/agreement_repeats.csv,greedy / stay / mu,1383,pp,-12.28488792,-13.84710835,-11.30007606,development
+historical decomposition,tables/agreement_repeats.csv,greedy / stay / sq,1383,squared rate x 100,6.224150398,5.478537614,7.096774194,development
+historical decomposition,tables/agreement_repeats.csv,greedy / stay / repeat_gain,1383,pp,0.02892263196,-0.2187637061,0.154849995,development
+historical decomposition,tables/agreement_repeats.csv,greedy / switch / pos,30,pp,5.666666667,3.437383396,15,development
+historical decomposition,tables/agreement_repeats.csv,greedy / switch / mu,30,pp,0.6666666667,-2.727272727,7.857142857,development
+historical decomposition,tables/agreement_repeats.csv,greedy / switch / sq,30,squared rate x 100,-0.2666666667,-2.909090909,1.818181818,development
+historical decomposition,tables/agreement_repeats.csv,greedy / switch / repeat_gain,30,pp,-0.3333333333,-6.153846154,5,development
+historical decomposition,tables/agreement_repeats.csv,recommended / all / G,1359,pp,-0.01471670346,-0.02713796384,0,development
+historical decomposition,tables/agreement_repeats.csv,recommended / all / M,1359,pp,-0.55421338,-1.050601011,0,development
+historical decomposition,tables/agreement_repeats.csv,recommended / all / T,1359,pp,0.5394966766,0,1.023333223,development
+historical decomposition,tables/agreement_repeats.csv,recommended / stay / pos,1257,pp,1.988862371,1.422205882,2.249006516,development
+historical decomposition,tables/agreement_repeats.csv,recommended / stay / mu,1257,pp,-14.24821002,-16.65684816,-12.22222222,development
+historical decomposition,tables/agreement_repeats.csv,recommended / stay / sq,1257,squared rate x 100,6.730310263,5.228745291,8.05295257,development
+historical decomposition,tables/agreement_repeats.csv,recommended / stay / repeat_gain,1257,pp,-0.4057279236,-0.6827344099,0.01832662643,development
+historical decomposition,tables/agreement_repeats.csv,recommended / switch / pos,102,pp,0.09803921569,0,0.2380952381,development
+historical decomposition,tables/agreement_repeats.csv,recommended / switch / mu,102,pp,-0.1960784314,-0.2380952381,-0.1666666667,development
+historical decomposition,tables/agreement_repeats.csv,recommended / switch / sq,102,squared rate x 100,-0.07843137255,-0.1904761905,0,development
+historical decomposition,tables/agreement_repeats.csv,recommended / switch / repeat_gain,102,pp,-0.1960784314,-0.4761904762,0,development
+observed vs conditional reference,tables/null_summary.csv,deep,1024,pp,0.01856356093,-0.1279223655,0.2937073526,"simulation range, not effect CI"
+observed vs conditional reference,tables/null_summary.csv,hub_tb,1024,pp,1.289203353,-0.1118354964,0.3082245581,"simulation range, not effect CI"
+observed vs conditional reference,tables/null_summary.csv,hub_tb_category,1024,pp,1.289203353,0.2637156048,0.6547067937,"simulation range, not effect CI"
+observed vs conditional reference,tables/null_summary.csv,hub_tb_minus_deep,1024,pp,1.270639793,-0.2916334654,0.3344558803,"simulation range, not effect CI"
+tie-uniform best donor over global,tables/shortlists.csv,deep / top 2,107,pp,0.8047767394,-0.8080808081,2.384264381,exploratory shortlist
+tie-uniform best donor over global,tables/shortlists.csv,deep / top 5,107,pp,0.442194531,-1.396538727,2.342607427,exploratory shortlist
+tie-uniform best donor over global,tables/shortlists.csv,deep / top 10,107,pp,-1.074519112,-3.282854052,1.217060765,exploratory shortlist
+tie-uniform best donor over global,tables/shortlists.csv,deep / top 29,107,pp,-3.915659309,-6.930800523,-0.8809377094,exploratory shortlist
+tie-uniform best donor over global,tables/shortlists.csv,hub_tb / top 2,86,pp,0.7751937984,-1.837606838,2.419426523,exploratory shortlist
+tie-uniform best donor over global,tables/shortlists.csv,hub_tb / top 5,86,pp,1.074504737,-1.683239563,3.103265601,exploratory shortlist
+tie-uniform best donor over global,tables/shortlists.csv,hub_tb / top 10,86,pp,2.622354497,-0.2850725064,4.532722904,exploratory shortlist
+tie-uniform best donor over global,tables/shortlists.csv,hub_tb / top 29,86,pp,0.5434452251,-2.801558841,2.787759992,exploratory shortlist
+tie-uniform best donor over global,tables/shortlists.csv,terminal / top 2,89,pp,1.104868914,-0.380130496,2.785548942,exploratory shortlist
+tie-uniform best donor over global,tables/shortlists.csv,terminal / top 3,89,pp,1.556387849,-0.4328336661,3.660977242,exploratory shortlist
+tie-uniform best donor over global,tables/shortlists.csv,greedy / top 2,471,pp,-7.576079264,-9.646497999,-6.748239696,exploratory shortlist
+tie-uniform best donor over global,tables/shortlists.csv,recommended / top 2,453,pp,-9.043414275,-10.78678863,-7.993713951,exploratory shortlist
+tie-uniform best donor over global,tables/shortlists.csv,live / top 2,402,pp,-0.04145936982,-1.61433901,1.593145172,exploratory shortlist
+tie-uniform best donor over global,tables/shortlists.csv,live / top 4,402,pp,-5.666113875,-7.963908178,-3.475814296,exploratory shortlist
+tie-uniform best donor over global,tables/shortlists.csv,pair / top 2,100,pp,-0.3333333333,-2.482269504,1.875,exploratory shortlist
+tie-uniform best donor over global,tables/shortlists.csv,pair / top 5,100,pp,-7.961111111,-10.6742632,-5.555555556,exploratory shortlist
+tie-uniform best donor over global,tables/shortlists.csv,pair / top 6,100,pp,-9.538888889,-12.34358362,-6.561801786,exploratory shortlist
+tie-uniform best donor over global,tables/shortlists.csv,ht_tb2 / top 2,30,pp,-0.2083333333,-2.626811594,1.531943369,exploratory shortlist
+tie-uniform best donor over global,tables/shortlists.csv,ht_tb2 / top 3,30,pp,0.6481481481,-2.590856481,3.047863031,exploratory shortlist
+tie-uniform best donor over global,tables/shortlists.csv,ht_swe / top 2,30,pp,-0.6944444444,-2.135485197,2.916666667,exploratory shortlist
+tie-uniform best donor over global,tables/shortlists.csv,ht_swe / top 3,30,pp,-1.851851852,-3.313267691,1.851851852,exploratory shortlist
+"earlier locked gain, seed 7132026",../scores/summary.csv,"greedy_complete, ALL",471,pp,0.01415428167,-0.04807836943,0.09690098661,original analysis
+uniform donor pair versus Global,tables/shortlists.csv,deep / top 2,107,pp,0.8047767394,-0.8080808081,2.384264381,exploratory
+uniform donor pair versus Global,tables/shortlists.csv,deep / top 5,107,pp,0.3530633437,-1.251427711,1.968823408,exploratory
+uniform donor pair versus Global,tables/shortlists.csv,deep / top 10,107,pp,-0.2319141571,-1.984729155,1.563790816,exploratory
+uniform donor pair versus Global,tables/shortlists.csv,deep / top 29,107,pp,-4.30638041,-6.140838891,-2.393695963,exploratory
+uniform donor pair versus Global,tables/shortlists.csv,hub_tb / top 2,86,pp,0.7751937984,-1.837606838,2.419426523,exploratory
+uniform donor pair versus Global,tables/shortlists.csv,hub_tb / top 5,86,pp,0.826873385,-0.6779834896,1.854749555,exploratory
+uniform donor pair versus Global,tables/shortlists.csv,hub_tb / top 10,86,pp,1.129055412,-0.1568255579,2.2474614,exploratory
+uniform donor pair versus Global,tables/shortlists.csv,hub_tb / top 29,86,pp,-2.663694454,-4.165409516,-1.26280984,exploratory
+uniform donor pair versus Global,tables/shortlists.csv,terminal / top 2,89,pp,1.104868914,-0.380130496,2.785548942,exploratory
+uniform donor pair versus Global,tables/shortlists.csv,terminal / top 3,89,pp,0.3370786517,-1.11345675,1.95143088,exploratory
+uniform donor pair versus Global,tables/shortlists.csv,greedy / top 2,471,pp,-7.576079264,-9.646497999,-6.748239696,exploratory
+uniform donor pair versus Global,tables/shortlists.csv,recommended / top 2,453,pp,-9.043414275,-10.78678863,-7.993713951,exploratory
+uniform donor pair versus Global,tables/shortlists.csv,live / top 2,402,pp,-0.04145936982,-1.61433901,1.593145172,exploratory
+uniform donor pair versus Global,tables/shortlists.csv,live / top 4,402,pp,-6.571310116,-8.374830102,-4.877826636,exploratory
+uniform donor pair versus Global,tables/shortlists.csv,pair / top 2,100,pp,-0.3333333333,-2.482269504,1.875,exploratory
+uniform donor pair versus Global,tables/shortlists.csv,pair / top 5,100,pp,-9.783333333,-12.44444444,-7.923227087,exploratory
+uniform donor pair versus Global,tables/shortlists.csv,pair / top 6,100,pp,-12.54444444,-15.54148629,-10.39672861,exploratory
+uniform donor pair versus Global,tables/shortlists.csv,ht_tb2 / top 2,30,pp,-0.2083333333,-2.626811594,1.531943369,exploratory
+uniform donor pair versus Global,tables/shortlists.csv,ht_tb2 / top 3,30,pp,-0.2314814815,-1.833333333,0.9921305234,exploratory
+uniform donor pair versus Global,tables/shortlists.csv,ht_swe / top 2,30,pp,-0.6944444444,-2.135485197,2.916666667,exploratory
+uniform donor pair versus Global,tables/shortlists.csv,ht_swe / top 3,30,pp,-0.9490740741,-2.251709165,2.246987337,exploratory
+reverse_effect,tables/tie_effect.csv,deep / reverse_effect,107,pp,1.246105919,-0.3145402815,2.806292088,review check
+reverse_global,tables/tie_effect.csv,deep / reverse_global,107,pp,-0.4672897196,-2.336588581,1.594214081,review check
+versus_equal,tables/tie_effect.csv,deep / versus_equal,107,pp,1.609553479,0.2267573696,2.959588093,review check
+reverse_effect,tables/tie_effect.csv,hub_tb / reverse_effect,86,pp,0.5167958656,-0.4320987654,2.314814815,review check
+reverse_global,tables/tie_effect.csv,hub_tb / reverse_global,86,pp,0.8397932817,-0.9107468124,2.098848849,review check
+versus_equal,tables/tie_effect.csv,hub_tb / versus_equal,86,pp,-1.42118863,-2.937514086,0.3267973856,review check
+reverse_effect,tables/tie_effect.csv,terminal / reverse_effect,89,pp,1.148564295,-0.1833795664,2.698412698,review check
+reverse_global,tables/tie_effect.csv,terminal / reverse_global,89,pp,0.9176029963,-0.7744425386,2.905164931,review check
+versus_equal,tables/tie_effect.csv,terminal / versus_equal,89,pp,-0.1310861423,-1.212121212,0.8444896641,review check
+equal_block_global,tables/tie_repeats.csv,deep / equal_block_global,107,pp,50.03894081,45.5603784,54.62130682,review check
+paired_lex,tables/tie_repeats.csv,deep / paired_lex,107,pp,0.2336448598,-2.537973485,3.066037736,review check
+paired_uniform,tables/tie_repeats.csv,deep / paired_uniform,107,pp,-0.8813046078,-3.164381079,1.43974746,review check
+fixed_count_split,tables/tie_repeats.csv,deep / fixed_count_split,107,pp,2.109170593,0.9155352915,3.289617396,review check
+equal_block_global,tables/tie_repeats.csv,deep_all / equal_block_global,108,pp,50.23148148,45.71540881,54.85436893,review check
+paired_lex,tables/tie_repeats.csv,deep_all / paired_lex,108,pp,0.1929012346,-2.561316529,2.981660745,review check
+paired_uniform,tables/tie_repeats.csv,deep_all / paired_uniform,108,pp,-0.9214728725,-3.204403199,1.306115959,review check
+fixed_count_split,tables/tie_repeats.csv,deep_all / fixed_count_split,108,pp,2.250146016,1.061121394,3.408680305,review check
+equal_block_global,tables/tie_repeats.csv,deep_22 / equal_block_global,107,pp,50.27258567,45.79578726,54.72235577,review check
+paired_lex,tables/tie_repeats.csv,deep_22 / paired_lex,107,pp,-0.5841121495,-3.174733709,2.137782744,review check
+paired_uniform,tables/tie_repeats.csv,deep_22 / paired_uniform,107,pp,-1.152351515,-3.288185653,1.086676781,review check
+fixed_count_split,tables/tie_repeats.csv,deep_22 / fixed_count_split,107,pp,1.808812951,0.3658373368,3.140788264,review check
+equal_block_global,tables/tie_repeats.csv,deep_4 / equal_block_global,107,pp,43.80841121,39.46428571,48.28539823,review check
+paired_lex,tables/tie_repeats.csv,deep_4 / paired_lex,107,pp,-0.5841121495,-3.645833333,2.44047619,review check
+paired_uniform,tables/tie_repeats.csv,deep_4 / paired_uniform,107,pp,-1.597793247,-4.066501841,0.8130171234,review check
+fixed_count_split,tables/tie_repeats.csv,deep_4 / fixed_count_split,107,pp,1.951165433,0.4594706823,3.390851517,review check
+equal_block_global,tables/tie_repeats.csv,hub_tb / equal_block_global,86,pp,66.66666667,60.09615385,75.96165459,review check
+paired_lex,tables/tie_repeats.csv,hub_tb / paired_lex,86,pp,0.8236434109,-1.712412705,3.156565657,review check
+paired_uniform,tables/tie_repeats.csv,hub_tb / paired_uniform,86,pp,0.02276601183,-2.110839251,1.603857608,review check
+fixed_count_split,tables/tie_repeats.csv,hub_tb / fixed_count_split,86,pp,3.403080588,2.032061809,4.343127368,review check
+equal_block_global,tables/tie_repeats.csv,terminal / equal_block_global,89,pp,28.54764877,23.92932476,33.6596551,review check
+paired_lex,tables/tie_repeats.csv,terminal / paired_lex,89,pp,2.548897212,0.9070294785,3.692588222,review check
+paired_uniform,tables/tie_repeats.csv,terminal / paired_uniform,89,pp,2.581842142,0.8502099461,4.017235843,review check
+fixed_count_split,tables/tie_repeats.csv,terminal / fixed_count_split,89,pp,4.075246987,2.520959152,5.422572428,review check
+equal_block_global,tables/tie_repeats.csv,ht_swe / equal_block_global,30,pp,75.9375,66.29464286,87.5,review check
+paired_lex,tables/tie_repeats.csv,ht_swe / paired_lex,30,pp,0.5208333333,-1.209677419,4.241071429,review check
+paired_uniform,tables/tie_repeats.csv,ht_swe / paired_uniform,30,pp,1.25,-0.2604166667,5.100483141,review check
+fixed_count_split,tables/tie_repeats.csv,ht_swe / fixed_count_split,30,pp,0.5769610164,-0.4834567864,2.499680292,review check
+equal_block_global,tables/tie_repeats.csv,ht_tb2 / equal_block_global,30,pp,70.3125,56.71875,80.78153582,review check
+paired_lex,tables/tie_repeats.csv,ht_tb2 / paired_lex,30,pp,-1.458333333,-3.75,0.5,review check
+paired_uniform,tables/tie_repeats.csv,ht_tb2 / paired_uniform,30,pp,-0.4340277778,-2.256944444,1.075337194,review check
+fixed_count_split,tables/tie_repeats.csv,ht_tb2 / fixed_count_split,30,pp,0.02506510417,-1.505808644,1.100887319,review check
+equal_block_global,tables/tie_repeats.csv,greedy / equal_block_global,471,pp,36.1358811,30.31632139,39.66588984,review check
+paired_lex,tables/tie_repeats.csv,greedy / paired_lex,471,pp,-0.1840056617,-0.6435696681,0.0922004221,review check
+paired_uniform,tables/tie_repeats.csv,greedy / paired_uniform,471,pp,-0.3821656051,-0.791140722,-0.07271507646,review check
+fixed_count_split,tables/tie_repeats.csv,greedy / fixed_count_split,471,pp,2.819406228,2.49582372,3.183090413,review check
+equal_block_global,tables/tie_repeats.csv,recommended / equal_block_global,453,pp,41.58204562,35.29026645,46.61043668,review check
+paired_lex,tables/tie_repeats.csv,recommended / paired_lex,453,pp,-1.140544518,-1.493057657,-0.7598619362,review check
+paired_uniform,tables/tie_repeats.csv,recommended / paired_uniform,453,pp,-1.199411332,-1.470594932,-0.8557385089,review check
+fixed_count_split,tables/tie_repeats.csv,recommended / fixed_count_split,453,pp,3.759141678,3.058475278,4.348779424,review check
+global_value,tables/binary_summary.csv,deep / global_value,107,pp,47.78382671,43.93578151,51.77628444,review check
+global_total,tables/binary_summary.csv,deep / global_total,107,pp,0,0,0,review check
+global_targeting,tables/binary_summary.csv,deep / global_targeting,107,pp,-0.4946958318,-0.5396897702,-0.4461985241,review check
+global_mix,tables/binary_summary.csv,deep / global_mix,107,pp,0.4946958318,0.4461985241,0.5396897702,review check
+global_usd,tables/binary_summary.csv,deep / global_usd,107,USD,0.1884884816,0.167780053,0.2115111104,review check
+half_total,tables/binary_summary.csv,deep / half_total,107,pp,-0.588971758,-0.7634968867,-0.4119021012,review check
+half_targeting,tables/binary_summary.csv,deep / half_targeting,107,pp,-0.3914297494,-0.5564467239,-0.226235722,review check
+half_mix,tables/binary_summary.csv,deep / half_mix,107,pp,-0.1975420086,-0.2850365321,-0.1079182734,review check
+half_usd,tables/binary_summary.csv,deep / half_usd,107,USD,0.1908065339,0.1702509717,0.2137500391,review check
+anonymous_total,tables/binary_summary.csv,deep / anonymous_total,107,pp,-0.6658303025,-0.8027162014,-0.5251251741,review check
+anonymous_targeting,tables/binary_summary.csv,deep / anonymous_targeting,107,pp,-0.03500089376,-0.1441816619,0.07750847143,review check
+anonymous_mix,tables/binary_summary.csv,deep / anonymous_mix,107,pp,-0.6308294087,-0.7500419414,-0.5083918602,review check
+anonymous_usd,tables/binary_summary.csv,deep / anonymous_usd,107,USD,0.1919465854,0.171181827,0.2151424675,review check
+named_total,tables/binary_summary.csv,deep / named_total,107,pp,-0.8090608679,-0.9687774792,-0.6502267574,review check
+named_targeting,tables/binary_summary.csv,deep / named_targeting,107,pp,-0.06016185723,-0.1954885819,0.07622758784,review check
+named_mix,tables/binary_summary.csv,deep / named_mix,107,pp,-0.7488990106,-0.8760788611,-0.6168245195,review check
+named_usd,tables/binary_summary.csv,deep / named_usd,107,USD,0.1918389715,0.1713386196,0.2145780756,review check
+vote_total,tables/binary_summary.csv,deep / vote_total,107,pp,-2.349812521,-2.676711396,-2.029665553,review check
+vote_targeting,tables/binary_summary.csv,deep / vote_targeting,107,pp,0.01856356093,-0.2048372048,0.2393347336,review check
+vote_mix,tables/binary_summary.csv,deep / vote_mix,107,pp,-2.368376082,-2.627369523,-2.102241519,review check
+vote_usd,tables/binary_summary.csv,deep / vote_usd,107,USD,0.2011684211,0.1804074663,0.2241323134,review check
+labels,tables/binary_summary.csv,deep / labels,107,pp,-0.1432305654,-0.2082139162,-0.07895239339,review check
+global_value,tables/binary_summary.csv,hub_tb / global_value,86,pp,64.53082636,58.19810392,73.51484577,review check
+global_total,tables/binary_summary.csv,hub_tb / global_total,86,pp,0,0,0,review check
+global_targeting,tables/binary_summary.csv,hub_tb / global_targeting,86,pp,-0.5798486319,-0.7655300101,-0.4570604552,review check
+global_mix,tables/binary_summary.csv,hub_tb / global_mix,86,pp,0.5798486319,0.4570604552,0.7655300101,review check
+global_usd,tables/binary_summary.csv,hub_tb / global_usd,86,USD,0.0275768559,0.01825818654,0.0346034956,review check
+half_total,tables/binary_summary.csv,hub_tb / half_total,86,pp,0.4319891549,0.02435371835,0.8520498023,review check
+half_targeting,tables/binary_summary.csv,hub_tb / half_targeting,86,pp,0.6284545811,0.09599201288,1.038520844,review check
+half_mix,tables/binary_summary.csv,hub_tb / half_mix,86,pp,-0.1964654262,-0.3182793228,0.002845424602,review check
+half_usd,tables/binary_summary.csv,hub_tb / half_usd,86,USD,0.02768188305,0.01858973211,0.03437909276,review check
+anonymous_total,tables/binary_summary.csv,hub_tb / anonymous_total,86,pp,-0.334533038,-0.5573857417,-0.07911857272,review check
+anonymous_targeting,tables/binary_summary.csv,hub_tb / anonymous_targeting,86,pp,0.702573959,0.2301600839,1.046333321,review check
+anonymous_mix,tables/binary_summary.csv,hub_tb / anonymous_mix,86,pp,-1.037106997,-1.248741686,-0.6789549063,review check
+anonymous_usd,tables/binary_summary.csv,hub_tb / anonymous_usd,86,USD,0.02809064009,0.01884510434,0.03499760196,review check
+named_total,tables/binary_summary.csv,hub_tb / named_total,86,pp,-0.2169492496,-0.487581392,0.1242660565,review check
+named_targeting,tables/binary_summary.csv,hub_tb / named_targeting,86,pp,0.9282114654,0.387223274,1.364783266,review check
+named_mix,tables/binary_summary.csv,hub_tb / named_mix,86,pp,-1.145160715,-1.370394107,-0.771177326,review check
+named_usd,tables/binary_summary.csv,hub_tb / named_usd,86,USD,0.0280750287,0.01888674476,0.03490872305,review check
+vote_total,tables/binary_summary.csv,hub_tb / vote_total,86,pp,-0.8508515676,-1.256838357,-0.331455239,review check
+vote_targeting,tables/binary_summary.csv,hub_tb / vote_targeting,86,pp,1.289203353,0.6772547916,1.951859051,review check
+vote_mix,tables/binary_summary.csv,hub_tb / vote_mix,86,pp,-2.140054921,-2.439137305,-1.744123071,review check
+vote_usd,tables/binary_summary.csv,hub_tb / vote_usd,86,USD,0.02851474578,0.01924109925,0.03522007319,review check
+labels,tables/binary_summary.csv,hub_tb / labels,86,pp,0.1175837884,0.03870810345,0.2282335742,review check
+global_value,tables/binary_summary.csv,terminal / global_value,89,pp,27.93175198,23.1981982,33.12628115,review check
+global_total,tables/binary_summary.csv,terminal / global_total,89,pp,0,0,0,review check
+global_targeting,tables/binary_summary.csv,terminal / global_targeting,89,pp,-1.016987193,-1.44077625,-0.7471728747,review check
+global_mix,tables/binary_summary.csv,terminal / global_mix,89,pp,1.016987193,0.7471728747,1.44077625,review check
+half_total,tables/binary_summary.csv,terminal / half_total,89,pp,1.683312526,0.9535930605,2.699459877,review check
+half_targeting,tables/binary_summary.csv,terminal / half_targeting,89,pp,1.071822675,0.4217249934,1.978801537,review check
+half_mix,tables/binary_summary.csv,terminal / half_mix,89,pp,0.6114898512,0.3462394819,0.9418103041,review check
+anonymous_total,tables/binary_summary.csv,terminal / anonymous_total,89,pp,-0.2039117769,-0.9773807047,0.467243473,review check
+anonymous_targeting,tables/binary_summary.csv,terminal / anonymous_targeting,89,pp,-0.08491258586,-0.7022848057,0.6061934398,review check
+anonymous_mix,tables/binary_summary.csv,terminal / anonymous_mix,89,pp,-0.1189991911,-0.5856887284,0.224820515,review check
+named_total,tables/binary_summary.csv,terminal / named_total,89,pp,0.303786933,-0.5024579531,1.265948114,review check
+named_targeting,tables/binary_summary.csv,terminal / named_targeting,89,pp,0.5521655982,-0.1364307697,1.412617059,review check
+named_mix,tables/binary_summary.csv,terminal / named_mix,89,pp,-0.2483786652,-0.6793443551,0.09880155593,review check
+vote_total,tables/binary_summary.csv,terminal / vote_total,89,pp,1.113191844,-0.1329062384,2.469152047,review check
+vote_targeting,tables/binary_summary.csv,terminal / vote_targeting,89,pp,2.315609701,1.411792833,3.377658609,review check
+vote_mix,tables/binary_summary.csv,terminal / vote_mix,89,pp,-1.202417858,-1.767898692,-0.7111299599,review check
+labels,tables/binary_summary.csv,terminal / labels,89,pp,0.5076987099,0.1058146399,1.162119532,review check
+global_value,tables/binary_summary.csv,greedy / global_value,471,pp,36.1358811,30.31632139,39.66588984,review check
+global_total,tables/binary_summary.csv,greedy / global_total,471,pp,0,0,0,review check
+global_targeting,tables/binary_summary.csv,greedy / global_targeting,471,pp,0,0,0,review check
+global_mix,tables/binary_summary.csv,greedy / global_mix,471,pp,0,0,0,review check
+half_total,tables/binary_summary.csv,greedy / half_total,471,pp,-0.8917197452,-1.510190817,-0.5937911184,review check
+half_targeting,tables/binary_summary.csv,greedy / half_targeting,471,pp,-0.2611630252,-0.663237483,0.08208229909,review check
+half_mix,tables/binary_summary.csv,greedy / half_mix,471,pp,-0.6305567201,-0.9779542084,-0.475526459,review check
+anonymous_total,tables/binary_summary.csv,greedy / anonymous_total,471,pp,0.1132342534,-0.16050447,0.2713178295,review check
+anonymous_targeting,tables/binary_summary.csv,greedy / anonymous_targeting,471,pp,0.3661180756,0.1727202123,0.5432455264,review check
+anonymous_mix,tables/binary_summary.csv,greedy / anonymous_mix,471,pp,-0.2528838222,-0.3924074383,-0.1905923899,review check
+named_total,tables/binary_summary.csv,greedy / named_total,471,pp,0.04953998585,-0.234741784,0.1648361495,review check
+named_targeting,tables/binary_summary.csv,greedy / named_targeting,471,pp,0.3067211802,0.09402085246,0.4549186347,review check
+named_mix,tables/binary_summary.csv,greedy / named_mix,471,pp,-0.2571811943,-0.3984029379,-0.1950508561,review check
+vote_total,tables/binary_summary.csv,greedy / vote_total,471,pp,-7.576079264,-9.646497999,-6.748239696,review check
+vote_targeting,tables/binary_summary.csv,greedy / vote_targeting,471,pp,-0.4281820463,-1.56219656,-0.04457688381,review check
+vote_mix,tables/binary_summary.csv,greedy / vote_mix,471,pp,-7.147897218,-8.272018491,-6.563022828,review check
+labels,tables/binary_summary.csv,greedy / labels,471,pp,-0.06369426752,-0.1754385965,0.01068548387,review check
+global_value,tables/binary_summary.csv,recommended / global_value,453,pp,41.58204562,35.29026645,46.61043668,review check
+global_total,tables/binary_summary.csv,recommended / global_total,453,pp,0,0,0,review check
+global_targeting,tables/binary_summary.csv,recommended / global_targeting,453,pp,0,0,0,review check
+global_mix,tables/binary_summary.csv,recommended / global_mix,453,pp,0,0,0,review check
+half_total,tables/binary_summary.csv,recommended / half_total,453,pp,-1.02281089,-1.497849546,-0.6470515072,review check
+half_targeting,tables/binary_summary.csv,recommended / half_targeting,453,pp,-0.09002204257,-0.2338603817,0.2998045815,review check
+half_mix,tables/binary_summary.csv,recommended / half_mix,453,pp,-0.9327888478,-1.392412894,-0.6872026735,review check
+anonymous_total,tables/binary_summary.csv,recommended / anonymous_total,453,pp,-0.06622516556,-0.117370892,0.05076142132,review check
+anonymous_targeting,tables/binary_summary.csv,recommended / anonymous_targeting,453,pp,0.4294321074,0.2581092523,0.754377999,review check
+anonymous_mix,tables/binary_summary.csv,recommended / anonymous_mix,453,pp,-0.495657273,-0.7833253464,-0.344603309,review check
+named_total,tables/binary_summary.csv,recommended / named_total,453,pp,-0.04415011038,-0.1348747592,0.09950248756,review check
+named_targeting,tables/binary_summary.csv,recommended / named_targeting,453,pp,0.4829872634,0.2577967619,0.9269059928,review check
+named_mix,tables/binary_summary.csv,recommended / named_mix,453,pp,-0.5271373738,-0.832050785,-0.3669893131,review check
+vote_total,tables/binary_summary.csv,recommended / vote_total,453,pp,-9.043414275,-10.78678863,-7.993713951,review check
+vote_targeting,tables/binary_summary.csv,recommended / vote_targeting,453,pp,-0.2720803344,-0.8344699375,0.04690913377,review check
+vote_mix,tables/binary_summary.csv,recommended / vote_mix,453,pp,-8.771333941,-10.11380678,-7.922429093,review check
+labels,tables/binary_summary.csv,recommended / labels,453,pp,0.02207505519,-0.02551020408,0.1322751323,review check
+global_value,tables/binary_summary.csv,live / global_value,402,pp,16.74958541,13.5341684,20.2723818,review check
+global_total,tables/binary_summary.csv,live / global_total,402,pp,0,0,0,review check
+global_targeting,tables/binary_summary.csv,live / global_targeting,402,pp,-0.1426669857,-0.2598862035,-0.02890888903,review check
+global_mix,tables/binary_summary.csv,live / global_mix,402,pp,0.1426669857,0.02890888903,0.2598862035,review check
+half_total,tables/binary_summary.csv,live / half_total,402,pp,-1.768933112,-2.607709751,-1.026266414,review check
+half_targeting,tables/binary_summary.csv,live / half_targeting,402,pp,-1.002312924,-1.722035969,-0.3612952287,review check
+half_mix,tables/binary_summary.csv,live / half_mix,402,pp,-0.7666201882,-1.039081606,-0.515968414,review check
+anonymous_total,tables/binary_summary.csv,live / anonymous_total,402,pp,0.1934770591,-0.1273859284,0.5132383819,review check
+anonymous_targeting,tables/binary_summary.csv,live / anonymous_targeting,402,pp,0.1824762313,-0.04915344253,0.4239406818,review check
+anonymous_mix,tables/binary_summary.csv,live / anonymous_mix,402,pp,0.01100082781,-0.2462139077,0.2508295395,review check
+named_total,tables/binary_summary.csv,live / named_total,402,pp,0.1381978994,-0.2017817399,0.4789272031,review check
+named_targeting,tables/binary_summary.csv,live / named_targeting,402,pp,0.1681751552,-0.1158485586,0.4616707401,review check
+named_mix,tables/binary_summary.csv,live / named_mix,402,pp,-0.02997725579,-0.2925575205,0.2148215399,review check
+vote_total,tables/binary_summary.csv,live / vote_total,402,pp,-3.752072968,-4.808852244,-2.824634742,review check
+vote_targeting,tables/binary_summary.csv,live / vote_targeting,402,pp,0.2903530991,-0.4081188755,0.9636639305,review check
+vote_mix,tables/binary_summary.csv,live / vote_mix,402,pp,-4.042426068,-4.969963432,-3.201872156,review check
+labels,tables/binary_summary.csv,live / labels,402,pp,-0.05527915976,-0.2505157678,0.1345170837,review check
+global_value,tables/binary_summary.csv,pair / global_value,100,pp,47.73333333,41.7848816,55.43067689,review check
+global_total,tables/binary_summary.csv,pair / global_total,100,pp,0,0,0,review check
+global_targeting,tables/binary_summary.csv,pair / global_targeting,100,pp,-0.2876666667,-0.5093917888,-0.1555555556,review check
+global_mix,tables/binary_summary.csv,pair / global_mix,100,pp,0.2876666667,0.1555555556,0.5093917888,review check
+half_total,tables/binary_summary.csv,pair / half_total,100,pp,-1.377777778,-2.083333333,-0.7592479675,review check
+half_targeting,tables/binary_summary.csv,pair / half_targeting,100,pp,-0.109,-0.8191006156,0.6033275583,review check
+half_mix,tables/binary_summary.csv,pair / half_mix,100,pp,-1.268777778,-1.768559765,-0.7695329871,review check
+anonymous_total,tables/binary_summary.csv,pair / anonymous_total,100,pp,-0.4666666667,-0.8580983098,0.1125175809,review check
+anonymous_targeting,tables/binary_summary.csv,pair / anonymous_targeting,100,pp,0.508,0.1715832764,1.032686655,review check
+anonymous_mix,tables/binary_summary.csv,pair / anonymous_mix,100,pp,-0.9746666667,-1.262973856,-0.6674554912,review check
+named_total,tables/binary_summary.csv,pair / named_total,100,pp,-0.5111111111,-1.075654809,0.1543209877,review check
+named_targeting,tables/binary_summary.csv,pair / named_targeting,100,pp,0.5902222222,0.09635366345,1.19079418,review check
+named_mix,tables/binary_summary.csv,pair / named_mix,100,pp,-1.101333333,-1.38166886,-0.8028985101,review check
+vote_total,tables/binary_summary.csv,pair / vote_total,100,pp,-6.277777778,-7.555555556,-5.315895425,review check
+vote_targeting,tables/binary_summary.csv,pair / vote_targeting,100,pp,0.9257777778,0.09710954676,2.138189248,review check
+vote_mix,tables/binary_summary.csv,pair / vote_mix,100,pp,-7.203555556,-8.831095105,-5.96388775,review check
+labels,tables/binary_summary.csv,pair / labels,100,pp,-0.04444444444,-0.3555555556,0.1826484018,review check
+global_value,tables/binary_summary.csv,ht_swe / global_value,30,pp,75.78703704,66.64608472,86.99107143,review check
+global_total,tables/binary_summary.csv,ht_swe / global_total,30,pp,0,0,0,review check
+global_targeting,tables/binary_summary.csv,ht_swe / global_targeting,30,pp,-1.06867284,-2.25760727,-0.5885416667,review check
+global_mix,tables/binary_summary.csv,ht_swe / global_mix,30,pp,1.06867284,0.5885416667,2.25760727,review check
+global_usd,tables/binary_summary.csv,ht_swe / global_usd,30,USD,0.6319099938,0.5038180809,0.8027906763,review check
+half_total,tables/binary_summary.csv,ht_swe / half_total,30,pp,-0.9722222222,-1.736111111,0.641025641,review check
+half_targeting,tables/binary_summary.csv,ht_swe / half_targeting,30,pp,-1.643518519,-2.734635417,-0.09259259259,review check
+half_mix,tables/binary_summary.csv,ht_swe / half_mix,30,pp,0.6712962963,0.2180406213,1.692711478,review check
+half_usd,tables/binary_summary.csv,ht_swe / half_usd,30,USD,0.5843340892,0.4803174404,0.7085502358,review check
+anonymous_total,tables/binary_summary.csv,ht_swe / anonymous_total,30,pp,-0.4398148148,-1.062091503,1.121794872,review check
+anonymous_targeting,tables/binary_summary.csv,ht_swe / anonymous_targeting,30,pp,-0.7908950617,-1.40510086,0.2670940171,review check
+anonymous_mix,tables/binary_summary.csv,ht_swe / anonymous_mix,30,pp,0.3510802469,-0.03209745847,1.322784392,review check
+anonymous_usd,tables/binary_summary.csv,ht_swe / anonymous_usd,30,USD,0.5715435382,0.4537371929,0.7231838674,review check
+named_total,tables/binary_summary.csv,ht_swe / named_total,30,pp,-0.3009259259,-0.8280403117,0.9982638889,review check
+named_targeting,tables/binary_summary.csv,ht_swe / named_targeting,30,pp,-0.6844135802,-1.301907969,0.08527988215,review check
+named_mix,tables/binary_summary.csv,ht_swe / named_mix,30,pp,0.3834876543,-0.02912925316,1.37345679,review check
+named_usd,tables/binary_summary.csv,ht_swe / named_usd,30,USD,0.5794189812,0.4552766962,0.7349428937,review check
+vote_total,tables/binary_summary.csv,ht_swe / vote_total,30,pp,-0.7638888889,-1.826755258,1.62037037,review check
+vote_targeting,tables/binary_summary.csv,ht_swe / vote_targeting,30,pp,-0.5709876543,-1.328710512,1.294761354,review check
+vote_mix,tables/binary_summary.csv,ht_swe / vote_mix,30,pp,-0.1929012346,-0.7312091503,0.7969612664,review check
+vote_usd,tables/binary_summary.csv,ht_swe / vote_usd,30,USD,0.5463558931,0.4399857308,0.6569632227,review check
+labels,tables/binary_summary.csv,ht_swe / labels,30,pp,0.1388888889,-0.1984126984,0.2583979328,review check
+global_value,tables/binary_summary.csv,ht_tb2 / global_value,30,pp,70.11574074,56.70286081,80,review check
+global_total,tables/binary_summary.csv,ht_tb2 / global_total,30,pp,0,0,0,review check
+global_targeting,tables/binary_summary.csv,ht_tb2 / global_targeting,30,pp,-1.108796296,-1.752081338,-0.6635664683,review check
+global_mix,tables/binary_summary.csv,ht_tb2 / global_mix,30,pp,1.108796296,0.6635664683,1.752081338,review check
+global_usd,tables/binary_summary.csv,ht_tb2 / global_usd,30,USD,0.6424754804,0.4316068707,0.8083464132,review check
+half_total,tables/binary_summary.csv,ht_tb2 / half_total,30,pp,-0.02314814815,-0.5434782609,0.4751461988,review check
+half_targeting,tables/binary_summary.csv,ht_tb2 / half_targeting,30,pp,-0.7291666667,-1.701941486,-0.1125994415,review check
+half_mix,tables/binary_summary.csv,ht_tb2 / half_mix,30,pp,0.7060185185,0.326897019,1.406527194,review check
+half_usd,tables/binary_summary.csv,ht_tb2 / half_usd,30,USD,0.6441403768,0.4371260727,0.8058900421,review check
+anonymous_total,tables/binary_summary.csv,ht_tb2 / anonymous_total,30,pp,0.4861111111,-0.320545393,1.960784314,review check
+anonymous_targeting,tables/binary_summary.csv,ht_tb2 / anonymous_targeting,30,pp,0.3919753086,-0.02018654684,1.078052054,review check
+anonymous_mix,tables/binary_summary.csv,ht_tb2 / anonymous_mix,30,pp,0.09413580247,-0.4372701602,1.054552469,review check
+anonymous_usd,tables/binary_summary.csv,ht_tb2 / anonymous_usd,30,USD,0.6777775396,0.45103082,0.852126717,review check
+named_total,tables/binary_summary.csv,ht_tb2 / named_total,30,pp,0.06944444444,-0.933908046,1.754385965,review check
+named_targeting,tables/binary_summary.csv,ht_tb2 / named_targeting,30,pp,0.08024691358,-0.5195514735,1.01011016,review check
+named_mix,tables/binary_summary.csv,ht_tb2 / named_mix,30,pp,-0.01080246914,-0.5181784495,0.8989248294,review check
+named_usd,tables/binary_summary.csv,ht_tb2 / named_usd,30,USD,0.6758637838,0.4477366409,0.8542033562,review check
+vote_total,tables/binary_summary.csv,ht_tb2 / vote_total,30,pp,-0.06944444444,-0.8522727273,0.6579181661,review check
+vote_targeting,tables/binary_summary.csv,ht_tb2 / vote_targeting,30,pp,0.3688271605,-0.7690421076,1.1412869,review check
+vote_mix,tables/binary_summary.csv,ht_tb2 / vote_mix,30,pp,-0.4382716049,-0.9773984053,0.5176978114,review check
+vote_usd,tables/binary_summary.csv,ht_tb2 / vote_usd,30,USD,0.6392331996,0.4476827407,0.7901250939,review check
+labels,tables/binary_summary.csv,ht_tb2 / labels,30,pp,-0.4166666667,-0.744047619,-0.09259259259,review check
+global_value,tables/binary_summary.csv,ht_tb4 / global_value,63,pp,25.06613757,20.16126447,30.87813936,review check
+global_total,tables/binary_summary.csv,ht_tb4 / global_total,63,pp,0,0,0,review check
+global_targeting,tables/binary_summary.csv,ht_tb4 / global_targeting,63,pp,-0.9044049719,-1.528586097,-0.2282722504,review check
+global_mix,tables/binary_summary.csv,ht_tb4 / global_mix,63,pp,0.9044049719,0.2282722504,1.528586097,review check
+half_total,tables/binary_summary.csv,ht_tb4 / half_total,63,pp,-0.2976190476,-1.515219156,0.8707219949,review check
+half_targeting,tables/binary_summary.csv,ht_tb4 / half_targeting,63,pp,-0.5742420425,-1.433004053,0.2325594285,review check
+half_mix,tables/binary_summary.csv,ht_tb4 / half_mix,63,pp,0.2766229949,-0.4305544016,0.9149029982,review check
+anonymous_total,tables/binary_summary.csv,ht_tb4 / anonymous_total,63,pp,-1.653439153,-2.930823656,-0.5649717514,review check
+anonymous_targeting,tables/binary_summary.csv,ht_tb4 / anonymous_targeting,63,pp,-1.092844545,-1.696028005,-0.4309947503,review check
+anonymous_mix,tables/binary_summary.csv,ht_tb4 / anonymous_mix,63,pp,-0.5605946082,-1.525822069,0.2861368313,review check
+named_total,tables/binary_summary.csv,ht_tb4 / named_total,63,pp,-0.9259259259,-2.673624067,0.625,review check
+named_targeting,tables/binary_summary.csv,ht_tb4 / named_targeting,63,pp,-0.3936759889,-1.495101464,0.8238340304,review check
+named_mix,tables/binary_summary.csv,ht_tb4 / named_mix,63,pp,-0.532249937,-1.439119758,0.2668864451,review check
+vote_total,tables/binary_summary.csv,ht_tb4 / vote_total,63,pp,-1.256613757,-3.422619048,0.5575248365,review check
+vote_targeting,tables/binary_summary.csv,ht_tb4 / vote_targeting,63,pp,-0.01312253296,-1.603581604,1.340109171,review check
+vote_mix,tables/binary_summary.csv,ht_tb4 / vote_mix,63,pp,-1.243491224,-2.506665629,-0.1755798463,review check
+labels,tables/binary_summary.csv,ht_tb4 / labels,63,pp,0.7275132275,-0.08503401361,1.587301587,review check
+global_value,tables/binary_summary.csv,ht_science / global_value,70,pp,21.42857143,17.1992112,26.18465414,review check
+global_total,tables/binary_summary.csv,ht_science / global_total,70,pp,0,0,0,review check
+global_targeting,tables/binary_summary.csv,ht_science / global_targeting,70,pp,-1.108843537,-1.44123821,-0.7936507937,review check
+global_mix,tables/binary_summary.csv,ht_science / global_mix,70,pp,1.108843537,0.7936507937,1.44123821,review check
+half_total,tables/binary_summary.csv,ht_science / half_total,70,pp,-0.5952380952,-1.958689459,0.9645481079,review check
+half_targeting,tables/binary_summary.csv,ht_science / half_targeting,70,pp,-1.116780045,-2.432179861,0.3471341247,review check
+half_mix,tables/binary_summary.csv,ht_science / half_mix,70,pp,0.5215419501,0.1408201814,0.9995958632,review check
+anonymous_total,tables/binary_summary.csv,ht_science / anonymous_total,70,pp,0.3174603175,-0.6633499171,1.251956182,review check
+anonymous_targeting,tables/binary_summary.csv,ht_science / anonymous_targeting,70,pp,0.231292517,-0.6112621297,1.135233383,review check
+anonymous_mix,tables/binary_summary.csv,ht_science / anonymous_mix,70,pp,0.08616780045,-0.4118500163,0.6486834734,review check
+named_total,tables/binary_summary.csv,ht_science / named_total,70,pp,0.5555555556,-0.2645502646,1.435185185,review check
+named_targeting,tables/binary_summary.csv,ht_science / named_targeting,70,pp,0.6247165533,-0.2581941031,1.536512042,review check
+named_mix,tables/binary_summary.csv,ht_science / named_mix,70,pp,-0.06916099773,-0.5195980571,0.4585598318,review check
+vote_total,tables/binary_summary.csv,ht_science / vote_total,70,pp,-2.103174603,-2.925955795,-1.111111111,review check
+vote_targeting,tables/binary_summary.csv,ht_science / vote_targeting,70,pp,-0.8741496599,-1.910096646,0.08960493089,review check
+vote_mix,tables/binary_summary.csv,ht_science / vote_mix,70,pp,-1.229024943,-1.962589102,-0.3412600833,review check
+labels,tables/binary_summary.csv,ht_science / labels,70,pp,0.2380952381,-0.5847953216,1.276276276,review check
+between-archive comparison,tables/binary_external.csv,ht_tb2 / other_archive,30,pp,0.04706790123,-0.6984126471,0.6708912037,exploratory
+between-archive comparison,tables/binary_external.csv,ht_tb2 / within_archive,30,pp,0.3688271605,-0.7199097222,1.159719431,exploratory
+between-archive comparison,tables/binary_external.csv,hub_tb / other_archive,30,pp,0.08024691358,-1.744731558,1.481492491,exploratory
+between-archive comparison,tables/binary_external.csv,hub_tb / within_archive,30,pp,1.198559671,-0.3459963592,3.244607636,exploratory
+adjudication sensitivity,tables/release_stress.csv,main / deep / whole,107.0,pp,0.01856356093,-0.2014408112,0.2327047151,exploratory
+adjudication sensitivity,tables/release_stress.csv,main / deep / raw_both,107.0,pp,0.01856356093,-0.2014408112,0.2327047151,exploratory
+adjudication sensitivity,tables/release_stress.csv,main / deep / raw_target,107.0,pp,0.01856356093,-0.2014408112,0.2327047151,exploratory
+adjudication sensitivity,tables/release_stress.csv,main / deep / drop_adjudicated_tasks,106.0,pp,0.008642391539,-0.2094899947,0.2243943975,exploratory
+adjudication sensitivity,tables/release_stress.csv,main / deep / drop_reused_tasks,60.0,pp,-0.05918361917,-0.3700881992,0.2599272717,exploratory
+adjudication sensitivity,tables/release_stress.csv,main / deep / below_median_exclusions,56.0,pp,-0.08010773069,-0.3714095396,0.2303608493,exploratory
+adjudication sensitivity,tables/release_stress.csv,main / deep / above_median_exclusions,51.0,pp,0.102190602,-0.2237427477,0.4209308605,exploratory
+adjudication sensitivity,tables/release_stress.csv,main / deep / no_flags,42.0,pp,-0.1107296139,-0.4475331781,0.2326577014,exploratory
+adjudication sensitivity,tables/release_stress.csv,main / deep / drop_reused_trials,107.0,pp,-0.002933872083,-0.2265540672,0.2189916924,exploratory
+adjudication sensitivity,tables/release_stress.csv,main / deep / drop_flagged_trials,105.0,pp,-0.006936764854,-0.2377612539,0.2159594294,exploratory
+adjudication sensitivity,tables/release_stress.csv,main / deep / excluded_as_failure,107.0,pp,-0.0435918631,-0.2548889904,0.1759180034,exploratory
+adjudication sensitivity,tables/release_stress.csv,main / deep / excluded_as_pass,107.0,pp,-0.0127144245,-0.2260635843,0.2006808598,exploratory
+adjudication sensitivity,tables/release_stress.csv,main / deep / one_provider_per_model,107.0,pp,-0.04123824784,-0.284511586,0.2042328492,exploratory
+adjudication sensitivity,tables/release_stress.csv,main / deep / hf_endpoint_only,107.0,pp,0.103500338,-0.1706462205,0.3811316545,exploratory
+adjudication sensitivity,tables/release_stress.csv,ripple / deep / whole,108.0,pp,-0.2823570558,-0.6873775934,0.1317393955,exploratory
+adjudication sensitivity,tables/release_stress.csv,ripple / deep / raw_both,108.0,pp,-0.2814384785,-0.686341339,0.1335209685,exploratory
+adjudication sensitivity,tables/release_stress.csv,ripple / deep / raw_target,108.0,pp,-0.2814384785,-0.686341339,0.1335209685,exploratory
+adjudication sensitivity,tables/release_stress.csv,ripple / deep / drop_adjudicated_tasks,106.0,pp,-0.2435270418,-0.6581355368,0.1735671546,exploratory
+adjudication sensitivity,tables/release_stress.csv,ripple / deep / drop_reused_tasks,60.0,pp,0.2483024691,-0.3678930291,0.8320036315,exploratory
+adjudication sensitivity,tables/release_stress.csv,ripple / deep / below_median_exclusions,55.0,pp,-0.3418863964,-0.9196908221,0.2803988698,exploratory
+adjudication sensitivity,tables/release_stress.csv,ripple / deep / above_median_exclusions,53.0,pp,-0.3522690671,-0.9337988343,0.211521027,exploratory
+adjudication sensitivity,tables/release_stress.csv,ripple / deep / no_flags,42.0,pp,0.05326998524,-0.7024967408,0.7745732402,exploratory
+adjudication sensitivity,tables/release_stress.csv,ripple / deep / drop_reused_trials,108.0,pp,-0.2942815501,-0.7176702295,0.138246366,exploratory
+adjudication sensitivity,tables/release_stress.csv,ripple / deep / drop_flagged_trials,106.0,pp,-0.2873169857,-0.7253189689,0.1500611076,exploratory
+adjudication sensitivity,tables/release_stress.csv,ripple / deep / excluded_as_failure,108.0,pp,-0.1861428908,-0.6323926731,0.2706078906,exploratory
+adjudication sensitivity,tables/release_stress.csv,ripple / deep / excluded_as_pass,108.0,pp,0.05791443616,-0.3936409598,0.539484342,exploratory
+adjudication sensitivity,tables/release_stress.csv,main / hub_tb / whole,86.0,pp,1.289203353,0.6464139435,1.813831598,exploratory
+adjudication sensitivity,tables/release_stress.csv,main / hub_tb / raw_both,86.0,pp,1.219756504,0.5360078764,1.719802272,exploratory
+adjudication sensitivity,tables/release_stress.csv,main / hub_tb / raw_target,86.0,pp,1.042663892,0.4375961458,1.556510227,exploratory
+adjudication sensitivity,tables/release_stress.csv,main / hub_tb / drop_adjudicated_tasks,39.0,pp,1.534411327,0.6489385919,2.157456553,exploratory
+adjudication sensitivity,tables/release_stress.csv,main / hub_tb / drop_reused_tasks,36.0,pp,1.141791593,0.5277249368,1.661942039,exploratory
+adjudication sensitivity,tables/release_stress.csv,main / hub_tb / below_median_exclusions,46.0,pp,1.879905673,0.7203102771,2.461518886,exploratory
+adjudication sensitivity,tables/release_stress.csv,main / hub_tb / above_median_exclusions,40.0,pp,0.5567229406,0.09399872573,1.482635435,exploratory
+adjudication sensitivity,tables/release_stress.csv,main / hub_tb / no_flags,13.0,pp,1.119548003,0.4484701745,1.642650225,exploratory
+adjudication sensitivity,tables/release_stress.csv,main / hub_tb / drop_reused_trials,86.0,pp,1.278430452,0.6517158786,1.78396692,exploratory
+adjudication sensitivity,tables/release_stress.csv,main / hub_tb / drop_flagged_trials,70.0,pp,1.307195497,0.5506250694,1.950860245,exploratory
+adjudication sensitivity,tables/release_stress.csv,main / hub_tb / excluded_as_failure,86.0,pp,1.159768901,0.584593777,1.610699628,exploratory
+adjudication sensitivity,tables/release_stress.csv,main / hub_tb / excluded_as_pass,86.0,pp,1.421840102,0.6803571921,1.865415279,exploratory
+adjudication sensitivity,tables/release_stress.csv,main / hub_tb / one_provider_per_model,86.0,pp,0.9870144604,0.4030179301,1.576699161,exploratory
+adjudication sensitivity,tables/release_stress.csv,main / hub_tb / hf_endpoint_only,86.0,pp,0.8192752307,0.1131187018,1.398562996,exploratory
+adjudication sensitivity,tables/release_stress.csv,main / hub_tb / software_engineering,26.0,pp,1.253429005,,,exploratory
+adjudication sensitivity,tables/release_stress.csv,main / hub_tb / other_categories,60.0,pp,1.255099054,0.4742455871,1.935678322,exploratory
+adjudication sensitivity,tables/release_stress.csv,ripple / hub_tb / whole,87.0,pp,1.194009819,0.4680667008,1.902769176,exploratory
+adjudication sensitivity,tables/release_stress.csv,ripple / hub_tb / raw_both,87.0,pp,1.098255835,0.1700549014,1.881551614,exploratory
+adjudication sensitivity,tables/release_stress.csv,ripple / hub_tb / raw_target,87.0,pp,1.104043855,0.3401042201,1.802210372,exploratory
+adjudication sensitivity,tables/release_stress.csv,ripple / hub_tb / drop_adjudicated_tasks,40.0,pp,1.249702381,0.2418739685,2.146736169,exploratory
+adjudication sensitivity,tables/release_stress.csv,ripple / hub_tb / drop_reused_tasks,37.0,pp,1.359467576,0.4568318269,2.266446253,exploratory
+adjudication sensitivity,tables/release_stress.csv,ripple / hub_tb / below_median_exclusions,44.0,pp,1.106601732,0.3852475097,1.541467888,exploratory
+adjudication sensitivity,tables/release_stress.csv,ripple / hub_tb / above_median_exclusions,43.0,pp,1.347961575,0.2013025933,2.884145304,exploratory
+adjudication sensitivity,tables/release_stress.csv,ripple / hub_tb / no_flags,13.0,pp,0.1028458721,-0.6463470805,1.182986206,exploratory
+adjudication sensitivity,tables/release_stress.csv,ripple / hub_tb / drop_reused_trials,87.0,pp,1.210839116,0.4934706548,1.898977693,exploratory
+adjudication sensitivity,tables/release_stress.csv,ripple / hub_tb / drop_flagged_trials,70.0,pp,1.465646259,0.5723828049,2.208596979,exploratory
+adjudication sensitivity,tables/release_stress.csv,ripple / hub_tb / excluded_as_failure,87.0,pp,0.9569282379,0.2718536529,1.6797963,exploratory
+adjudication sensitivity,tables/release_stress.csv,ripple / hub_tb / excluded_as_pass,87.0,pp,1.12195889,0.37664985,1.748677852,exploratory
+adjudication sensitivity,tables/release_stress.csv,main / difference / whole,,pp,1.270639793,0.5915876155,1.839663021,exploratory
+adjudication sensitivity,tables/release_stress.csv,main / difference / raw_both,,pp,1.201192943,0.4962635631,1.73747988,exploratory
+adjudication sensitivity,tables/release_stress.csv,main / difference / raw_target,,pp,1.024100331,0.3784628083,1.57936743,exploratory
+adjudication sensitivity,tables/release_stress.csv,main / difference / drop_adjudicated_tasks,,pp,1.525768935,0.6040691735,2.17957383,exploratory
+adjudication sensitivity,tables/release_stress.csv,main / difference / drop_reused_tasks,,pp,1.200975212,0.5080051742,1.802616986,exploratory
+adjudication sensitivity,tables/release_stress.csv,main / difference / below_median_exclusions,,pp,1.960013404,0.7655486135,2.608471612,exploratory
+adjudication sensitivity,tables/release_stress.csv,main / difference / above_median_exclusions,,pp,0.4545323386,-0.1354524017,1.417453706,exploratory
+adjudication sensitivity,tables/release_stress.csv,main / difference / no_flags,,pp,1.230277617,0.4607841968,1.839179705,exploratory
+adjudication sensitivity,tables/release_stress.csv,main / difference / drop_reused_trials,,pp,1.281364324,0.6104275288,1.835574464,exploratory
+adjudication sensitivity,tables/release_stress.csv,main / difference / drop_flagged_trials,,pp,1.314132262,0.5399731861,1.997323836,exploratory
+adjudication sensitivity,tables/release_stress.csv,main / difference / excluded_as_failure,,pp,1.203360764,0.5944553948,1.703776255,exploratory
+adjudication sensitivity,tables/release_stress.csv,main / difference / excluded_as_pass,,pp,1.434554526,0.6614153593,1.926982073,exploratory
+adjudication sensitivity,tables/release_stress.csv,main / difference / one_provider_per_model,,pp,1.028252708,0.4043387603,1.654419956,exploratory
+adjudication sensitivity,tables/release_stress.csv,main / difference / hf_endpoint_only,,pp,0.7157748927,-0.04076103707,1.350835853,exploratory
+adjudication sensitivity,tables/release_stress.csv,ripple / difference / whole,,pp,1.476366874,0.6443610482,2.283395365,exploratory
+adjudication sensitivity,tables/release_stress.csv,ripple / difference / raw_both,,pp,1.379694313,0.3596870965,2.258844862,exploratory
+adjudication sensitivity,tables/release_stress.csv,ripple / difference / raw_target,,pp,1.385482333,0.5168886507,2.195589782,exploratory
+adjudication sensitivity,tables/release_stress.csv,ripple / difference / drop_adjudicated_tasks,,pp,1.493229423,0.3901431235,2.479903878,exploratory
+adjudication sensitivity,tables/release_stress.csv,ripple / difference / drop_reused_tasks,,pp,1.111165107,0.01603071638,2.215487139,exploratory
+adjudication sensitivity,tables/release_stress.csv,ripple / difference / below_median_exclusions,,pp,1.448488128,0.4953896247,2.160060373,exploratory
+adjudication sensitivity,tables/release_stress.csv,ripple / difference / above_median_exclusions,,pp,1.700230642,0.4149152147,3.311397397,exploratory
+adjudication sensitivity,tables/release_stress.csv,ripple / difference / no_flags,,pp,0.04957588683,-1.021135904,1.355276475,exploratory
+adjudication sensitivity,tables/release_stress.csv,ripple / difference / drop_reused_trials,,pp,1.505120666,0.6691505356,2.302494454,exploratory
+adjudication sensitivity,tables/release_stress.csv,ripple / difference / drop_flagged_trials,,pp,1.752963244,0.7696114669,2.583323585,exploratory
+adjudication sensitivity,tables/release_stress.csv,ripple / difference / excluded_as_failure,,pp,1.143071129,0.3253403321,1.978176448,exploratory
+adjudication sensitivity,tables/release_stress.csv,ripple / difference / excluded_as_pass,,pp,1.064044454,0.1831117019,1.834249252,exploratory
+stable,tables/alignment.csv,deep / stable,107,squared probability x 100,0.8677032165,0.6879396365,1.023023548,exploratory
+cross,tables/alignment.csv,deep / cross,107,squared probability x 100,0.09085162922,0.0367770334,0.144835949,exploratory
+specific,tables/alignment.csv,deep / specific,107,squared probability x 100,0.7768515873,0.5936926951,0.9364586402,exploratory
+linear_gain,tables/alignment.csv,deep / linear_gain,107,pp,0.09409633027,0.03809049888,0.1500086615,exploratory
+stable,tables/alignment.csv,hub_tb / stable,86,squared probability x 100,1.935085263,1.379925643,2.25077586,exploratory
+cross,tables/alignment.csv,hub_tb / cross,86,squared probability x 100,0.6613850014,0.2000228935,0.9634869724,exploratory
+specific,tables/alignment.csv,hub_tb / specific,86,squared probability x 100,1.273700262,1.052360466,1.387341301,exploratory
+linear_gain,tables/alignment.csv,hub_tb / linear_gain,86,pp,0.6850058943,0.2071665682,0.9978972214,exploratory
+stable,tables/alignment.csv,terminal / stable,89,squared probability x 100,1.192875323,0.6578440314,1.597750954,exploratory
+cross,tables/alignment.csv,terminal / cross,89,squared probability x 100,0.2804662672,0.1483524514,0.4327952005,exploratory
+specific,tables/alignment.csv,terminal / specific,89,squared probability x 100,0.9124090556,0.4618104154,1.219877419,exploratory
+linear_gain,tables/alignment.csv,terminal / linear_gain,89,pp,0.4206994008,0.222528677,0.6491928008,exploratory
+stable,tables/alignment.csv,greedy / stable,471,squared probability x 100,0.821559886,0.7464449902,0.9458881156,exploratory
+cross,tables/alignment.csv,greedy / cross,471,squared probability x 100,-0.05982174921,-0.1403835025,-0.0327875186,exploratory
+specific,tables/alignment.csv,greedy / specific,471,squared probability x 100,0.8813816352,0.7914893677,1.039787815,exploratory
+linear_gain,tables/alignment.csv,greedy / linear_gain,471,pp,-0.1196434984,-0.280767005,-0.06557503721,exploratory
+stable,tables/alignment.csv,recommended / stable,453,squared probability x 100,0.8135396921,0.670714291,0.9694951878,exploratory
+cross,tables/alignment.csv,recommended / cross,453,squared probability x 100,-0.01971770244,-0.04934110424,0.002980820528,exploratory
+specific,tables/alignment.csv,recommended / specific,453,squared probability x 100,0.8332573945,0.6914968914,0.9934030786,exploratory
+linear_gain,tables/alignment.csv,recommended / linear_gain,453,pp,-0.03943540488,-0.09868220849,0.005961641057,exploratory
+stable,tables/alignment.csv,ht_swe / stable,30,squared probability x 100,0.5192901235,0.1732155402,1.299170131,exploratory
+cross,tables/alignment.csv,ht_swe / cross,30,squared probability x 100,-0.0257691554,-0.07503634317,0.1052891119,exploratory
+specific,tables/alignment.csv,ht_swe / specific,30,squared probability x 100,0.5450592789,0.2202394413,1.284853836,exploratory
+linear_gain,tables/alignment.csv,ht_swe / linear_gain,30,pp,-0.0386537331,-0.1125545148,0.1579336678,exploratory
+stable,tables/alignment.csv,ht_tb2 / stable,30,squared probability x 100,0.2924382716,-0.2666912616,0.7235815106,exploratory
+cross,tables/alignment.csv,ht_tb2 / cross,30,squared probability x 100,0.03889868705,-0.06495842537,0.124067597,exploratory
+specific,tables/alignment.csv,ht_tb2 / specific,30,squared probability x 100,0.2535395846,-0.2633568086,0.6274579759,exploratory
+linear_gain,tables/alignment.csv,ht_tb2 / linear_gain,30,pp,0.05834803057,-0.09743763806,0.1861013956,exploratory
+vote,tables/apache.csv,all_donors / vote,86,pp,70.9717608,62.78052428,80.56027854,sensitivity
+paired_favorite,tables/apache.csv,all_donors / paired_favorite,86,pp,74.33554817,65.44888055,83.67642301,sensitivity
+global_fixed,tables/apache.csv,all_donors / global_fixed,86,pp,82.55813953,73.74835526,90.32258065,sensitivity
+top5,tables/apache.csv,all_donors / top5,86,pp,83.72093023,75.40983607,91.20927318,sensitivity
+maximum,tables/apache.csv,all_donors / maximum,86,pp,70.49280177,63.02191558,81.16673977,sensitivity
+vs_pair,tables/apache.csv,all_donors / vs_pair,86,pp,-3.363787375,-4.837047661,-1.038143688,sensitivity
+vs_global,tables/apache.csv,all_donors / vs_global,86,pp,-11.58637874,-15.28317966,-4.761904762,sensitivity
+adopt,tables/apache.csv,all_donors / adopt,86,pp,1.162790698,-2.985074627,6.153846154,sensitivity
+maximum_gain,tables/apache.csv,all_donors / maximum_gain,86,pp,-12.06533776,-18.29231664,-1.730603448,sensitivity
+targeting,tables/apache.csv,all_donors / targeting,86,pp,1.631914935,0.3491824447,3.370292366,sensitivity
+shuffle_vs_pair,tables/apache.csv,all_donors / shuffle_vs_pair,86,pp,-4.99570231,-6.530021298,-3.184872529,sensitivity
+vote,tables/apache.csv,four / vote,83,pp,70.48192771,60.36716739,84.25969602,sensitivity
+paired_favorite,tables/apache.csv,four / paired_favorite,83,pp,74.69879518,65.25771294,85.11927656,sensitivity
+global_fixed,tables/apache.csv,four / global_fixed,83,pp,79.51807229,68.42105263,88.88888889,sensitivity
+top5,tables/apache.csv,four / top5,83,pp,79.51807229,67.85714286,87.35632184,sensitivity
+maximum,tables/apache.csv,four / maximum,83,pp,70.68273092,60.27724359,84.42668488,sensitivity
+vs_pair,tables/apache.csv,four / vs_pair,83,pp,-4.21686747,-7.53968254,0.3144654088,sensitivity
+vs_global,tables/apache.csv,four / vs_global,83,pp,-9.036144578,-14.78276179,-0.2644469246,sensitivity
+adopt,tables/apache.csv,four / adopt,83,pp,0,-4.109589041,2.43902439,sensitivity
+maximum_gain,tables/apache.csv,four / maximum_gain,83,pp,-8.835341365,-14.96920119,1.470588235,sensitivity
+targeting,tables/apache.csv,four / targeting,83,pp,0.01209657909,-1.79235373,2.804272168,sensitivity
+shuffle_vs_pair,tables/apache.csv,four / shuffle_vs_pair,83,pp,-4.228964049,-6.81597714,-0.8844953174,sensitivity
+vote,tables/apache.csv,four_zero / vote,86,pp,69.96124031,60.25641026,84.27695418,sensitivity
+paired_favorite,tables/apache.csv,four_zero / paired_favorite,86,pp,73.25581395,64.01515152,84.50704225,sensitivity
+global_fixed,tables/apache.csv,four_zero / global_fixed,86,pp,79.06976744,69.49152542,88.73283451,sensitivity
+top5,tables/apache.csv,four_zero / top5,86,pp,79.06976744,69.23076923,86.84318378,sensitivity
+maximum,tables/apache.csv,four_zero / maximum,86,pp,70.54263566,60.77777778,84.61538462,sensitivity
+vs_pair,tables/apache.csv,four_zero / vs_pair,86,pp,-3.294573643,-6.944444444,1.794871795,sensitivity
+vs_global,tables/apache.csv,four_zero / vs_global,86,pp,-9.108527132,-14.50009542,-0.3963744589,sensitivity
+adopt,tables/apache.csv,four_zero / adopt,86,pp,0,-4,2.339295504,sensitivity
+maximum_gain,tables/apache.csv,four_zero / maximum_gain,86,pp,-8.527131783,-14.41798942,1.428571429,sensitivity
+targeting,tables/apache.csv,four_zero / targeting,86,pp,0.5588606454,-1.585129614,3.836759309,sensitivity
+shuffle_vs_pair,tables/apache.csv,four_zero / shuffle_vs_pair,86,pp,-3.853434289,-6.269104798,-0.668571622,sensitivity
+vote,tables/apache.csv,primary / vote,86,pp,70.49418605,61.98045704,80.38231199,third plan
+paired_favorite,tables/apache.csv,primary / paired_favorite,86,pp,74.33554817,65.44888055,83.67642301,third plan
+global_fixed,tables/apache.csv,primary / global_fixed,86,pp,82.55813953,73.74835526,90.32258065,third plan
+top5,tables/apache.csv,primary / top5,86,pp,82.55813953,73.01480051,91.4893617,third plan
+maximum,tables/apache.csv,primary / maximum,86,pp,69.40753045,60.15827922,81.15679079,third plan
+vs_pair,tables/apache.csv,primary / vs_pair,86,pp,-3.841362126,-5.109183869,-1.73238919,third plan
+vs_global,tables/apache.csv,primary / vs_global,86,pp,-12.06395349,-15.66327917,-5.275807696,third plan
+adopt,tables/apache.csv,primary / adopt,86,pp,0,-5.333333333,7.042253521,third plan
+maximum_gain,tables/apache.csv,primary / maximum_gain,86,pp,-13.15060908,-19.06631557,-3.802798562,third plan
+targeting,tables/apache.csv,primary / targeting,86,pp,1.047380824,-0.05196256256,2.604174661,third plan
+shuffle_vs_pair,tables/apache.csv,primary / shuffle_vs_pair,86,pp,-4.88874295,-6.41349033,-3.057334566,third plan
+vote,tables/apache.csv,same_three / vote,86,pp,71.70542636,65.85750651,79.71044686,sensitivity
+paired_favorite,tables/apache.csv,same_three / paired_favorite,86,pp,77.90697674,69.65174129,85.81560284,sensitivity
+global_fixed,tables/apache.csv,same_three / global_fixed,86,pp,82.55813953,73.74835526,90.32258065,sensitivity
+top5,tables/apache.csv,same_three / top5,86,pp,81.39534884,73.17073171,89.87341772,sensitivity
+maximum,tables/apache.csv,same_three / maximum,86,pp,71.31782946,63.13131313,83.77222617,sensitivity
+vs_pair,tables/apache.csv,same_three / vs_pair,86,pp,-6.201550388,-10.56352342,0.4832693947,sensitivity
+vs_global,tables/apache.csv,same_three / vs_global,86,pp,-10.85271318,-16.00441501,-2.823681733,sensitivity
+adopt,tables/apache.csv,same_three / adopt,86,pp,-1.162790698,-2.5,0,sensitivity
+maximum_gain,tables/apache.csv,same_three / maximum_gain,86,pp,-11.24031008,-19.74116256,1.250196541,sensitivity
+targeting,tables/apache.csv,same_three / targeting,86,pp,2.28952587,-0.6488790427,6.611683958,sensitivity
+shuffle_vs_pair,tables/apache.csv,same_three / shuffle_vs_pair,86,pp,-8.491076257,-11.04004424,-4.835233476,sensitivity
+vote,tables/apache.csv,without_DSH / vote,86,pp,69.6013289,60.82983193,79.7624269,sensitivity
+paired_favorite,tables/apache.csv,without_DSH / paired_favorite,86,pp,73.97563677,65.24797366,83.48466836,sensitivity
+global_fixed,tables/apache.csv,without_DSH / global_fixed,86,pp,82.55813953,73.74835526,90.32258065,sensitivity
+top5,tables/apache.csv,without_DSH / top5,86,pp,80.23255814,70.83333333,90.32355227,sensitivity
+maximum,tables/apache.csv,without_DSH / maximum,86,pp,69.6013289,60.27935049,81.45464015,sensitivity
+vs_pair,tables/apache.csv,without_DSH / vs_pair,86,pp,-4.374307863,-5.980982143,-1.968849206,sensitivity
+vs_global,tables/apache.csv,without_DSH / vs_global,86,pp,-12.95681063,-16.74347158,-5.775913901,sensitivity
+adopt,tables/apache.csv,without_DSH / adopt,86,pp,-2.325581395,-6.172839506,3.225806452,sensitivity
+maximum_gain,tables/apache.csv,without_DSH / maximum_gain,86,pp,-12.95681063,-18.97267907,-3.681082293,sensitivity
+targeting,tables/apache.csv,without_DSH / targeting,86,pp,0.8154343403,-0.6053708454,2.629073184,sensitivity
+shuffle_vs_pair,tables/apache.csv,without_DSH / shuffle_vs_pair,86,pp,-5.189742203,-6.873534111,-3.449526028,sensitivity
+target,tables/calibration_summary.csv,deep / 0 / target,107,pp,43.59222258,40.08324297,47.24590863,exploratory
+target_usd,tables/calibration_summary.csv,deep / 0 / target_usd,107,USD,0.1927165019,0.1733670618,0.2141554088,exploratory
+pooled,tables/calibration_summary.csv,deep / 0 / pooled,107,pp,50.59709242,46.18671086,55.15491453,exploratory
+pooled_usd,tables/calibration_summary.csv,deep / 0 / pooled_usd,107,USD,0.2263033333,0.2009842171,0.2549637184,exploratory
+local,tables/calibration_summary.csv,deep / 0 / local,107,pp,47.50778816,42.56196402,52.56011839,exploratory
+local_usd,tables/calibration_summary.csv,deep / 0 / local_usd,107,USD,0.2072413401,0.1830631048,0.2335955734,exploratory
+donor,tables/calibration_summary.csv,deep / 0 / donor,107,pp,50.59709242,46.18671086,55.15491453,exploratory
+donor_usd,tables/calibration_summary.csv,deep / 0 / donor_usd,107,USD,0.2263033333,0.2009842171,0.2549637184,exploratory
+vote,tables/calibration_summary.csv,deep / 0 / vote,107,pp,45.82473529,41.10782368,50.6896422,exploratory
+vote_usd,tables/calibration_summary.csv,deep / 0 / vote_usd,107,USD,0.203272382,0.1809892584,0.2272075067,exploratory
+borrow,tables/calibration_summary.csv,deep / 0 / borrow,107,pp,7.004869839,5.175179526,8.872417461,exploratory
+increment,tables/calibration_summary.csv,deep / 0 / increment,107,pp,-3.089304258,-5.582795412,-0.4497354497,exploratory
+net,tables/calibration_summary.csv,deep / 0 / net,107,pp,3.915565582,1.489419376,6.40118861,exploratory
+target,tables/calibration_summary.csv,deep / 1 / target,107,pp,46.44169356,42.67667149,50.35758978,exploratory
+target_usd,tables/calibration_summary.csv,deep / 1 / target_usd,107,USD,0.1909110836,0.1704495977,0.2137316916,exploratory
+pooled,tables/calibration_summary.csv,deep / 1 / pooled,107,pp,49.90629868,45.76554927,54.16104583,exploratory
+pooled_usd,tables/calibration_summary.csv,deep / 1 / pooled_usd,107,USD,0.2140599718,0.1899012156,0.241001376,exploratory
+local,tables/calibration_summary.csv,deep / 1 / local,107,pp,47.80613156,43.39188227,52.3399188,exploratory
+local_usd,tables/calibration_summary.csv,deep / 1 / local_usd,107,USD,0.1991129587,0.1766250063,0.224267022,exploratory
+donor,tables/calibration_summary.csv,deep / 1 / donor,107,pp,50.59709242,46.18671086,55.15491453,exploratory
+donor_usd,tables/calibration_summary.csv,deep / 1 / donor_usd,107,USD,0.2263033333,0.2009842171,0.2549637184,exploratory
+vote,tables/calibration_summary.csv,deep / 1 / vote,107,pp,45.82473529,41.10782368,50.6896422,exploratory
+vote_usd,tables/calibration_summary.csv,deep / 1 / vote_usd,107,USD,0.203272382,0.1809892584,0.2272075067,exploratory
+borrow,tables/calibration_summary.csv,deep / 1 / borrow,107,pp,3.46460512,2.32291759,4.624223822,exploratory
+increment,tables/calibration_summary.csv,deep / 1 / increment,107,pp,-2.100167121,-3.690182473,-0.4181856805,exploratory
+net,tables/calibration_summary.csv,deep / 1 / net,107,pp,1.364437999,-0.07597408558,2.833685826,exploratory
+target,tables/calibration_summary.csv,deep / 16 / target,107,pp,48.76533068,44.72779538,52.91500954,exploratory
+target_usd,tables/calibration_summary.csv,deep / 16 / target_usd,107,USD,0.1898967616,0.1675298486,0.2155240388,exploratory
+pooled,tables/calibration_summary.csv,deep / 16 / pooled,107,pp,49.1727106,45.13390067,53.34531132,exploratory
+pooled_usd,tables/calibration_summary.csv,deep / 16 / pooled_usd,107,USD,0.1928401129,0.1698206678,0.2194240022,exploratory
+local,tables/calibration_summary.csv,deep / 16 / local,107,pp,48.65066037,44.5532899,52.89591257,exploratory
+local_usd,tables/calibration_summary.csv,deep / 16 / local_usd,107,USD,0.1919092067,0.1695942862,0.2168347143,exploratory
+donor,tables/calibration_summary.csv,deep / 16 / donor,107,pp,50.59709242,46.18671086,55.15491453,exploratory
+donor_usd,tables/calibration_summary.csv,deep / 16 / donor_usd,107,USD,0.2263033333,0.2009842171,0.2549637184,exploratory
+vote,tables/calibration_summary.csv,deep / 16 / vote,107,pp,45.82473529,41.10782368,50.6896422,exploratory
+vote_usd,tables/calibration_summary.csv,deep / 16 / vote_usd,107,USD,0.203272382,0.1809892584,0.2272075067,exploratory
+borrow,tables/calibration_summary.csv,deep / 16 / borrow,107,pp,0.4073799291,0.170199239,0.6458886318,exploratory
+increment,tables/calibration_summary.csv,deep / 16 / increment,107,pp,-0.5220502336,-1.145182866,0.1392387723,exploratory
+net,tables/calibration_summary.csv,deep / 16 / net,107,pp,-0.1146703045,-0.7330249969,0.5652600929,exploratory
+target,tables/calibration_summary.csv,deep / 32 / target,107,pp,49.5663249,45.45721541,53.79781575,exploratory
+target_usd,tables/calibration_summary.csv,deep / 32 / target_usd,107,USD,0.1939119702,0.1709543293,0.2200521403,exploratory
+pooled,tables/calibration_summary.csv,deep / 32 / pooled,107,pp,49.74871009,45.6206072,54.00639704,exploratory
+pooled_usd,tables/calibration_summary.csv,deep / 32 / pooled_usd,107,USD,0.1961799636,0.1725365272,0.2231617051,exploratory
+local,tables/calibration_summary.csv,deep / 32 / local,107,pp,49.25221476,45.02877831,53.57127405,exploratory
+local_usd,tables/calibration_summary.csv,deep / 32 / local_usd,107,USD,0.1943758189,0.1710777152,0.220614795,exploratory
+donor,tables/calibration_summary.csv,deep / 32 / donor,107,pp,50.59709242,46.18671086,55.15491453,exploratory
+donor_usd,tables/calibration_summary.csv,deep / 32 / donor_usd,107,USD,0.2263033333,0.2009842171,0.2549637184,exploratory
+vote,tables/calibration_summary.csv,deep / 32 / vote,107,pp,45.82473529,41.10782368,50.6896422,exploratory
+vote_usd,tables/calibration_summary.csv,deep / 32 / vote_usd,107,USD,0.203272382,0.1809892584,0.2272075067,exploratory
+borrow,tables/calibration_summary.csv,deep / 32 / borrow,107,pp,0.1823851877,-0.0146714332,0.3755941352,exploratory
+increment,tables/calibration_summary.csv,deep / 32 / increment,107,pp,-0.4964953271,-1.337412383,0.4078239416,exploratory
+net,tables/calibration_summary.csv,deep / 32 / net,107,pp,-0.3141101394,-1.13876135,0.581539233,exploratory
+target,tables/calibration_summary.csv,deep / 4 / target,107,pp,47.80309026,43.9135355,51.85905453,exploratory
+target_usd,tables/calibration_summary.csv,deep / 4 / target_usd,107,USD,0.1877403694,0.1666830936,0.2113515997,exploratory
+pooled,tables/calibration_summary.csv,deep / 4 / pooled,107,pp,49.12646839,45.15063698,53.23187702,exploratory
+pooled_usd,tables/calibration_summary.csv,deep / 4 / pooled_usd,107,USD,0.1966042977,0.173836701,0.2218391114,exploratory
+local,tables/calibration_summary.csv,deep / 4 / local,107,pp,47.78795554,43.73829975,52.00244744,exploratory
+local_usd,tables/calibration_summary.csv,deep / 4 / local_usd,107,USD,0.191711284,0.1700891223,0.2153625506,exploratory
+donor,tables/calibration_summary.csv,deep / 4 / donor,107,pp,50.59709242,46.18671086,55.15491453,exploratory
+donor_usd,tables/calibration_summary.csv,deep / 4 / donor_usd,107,USD,0.2263033333,0.2009842171,0.2549637184,exploratory
+vote,tables/calibration_summary.csv,deep / 4 / vote,107,pp,45.82473529,41.10782368,50.6896422,exploratory
+vote_usd,tables/calibration_summary.csv,deep / 4 / vote_usd,107,USD,0.203272382,0.1809892584,0.2272075067,exploratory
+borrow,tables/calibration_summary.csv,deep / 4 / borrow,107,pp,1.323378131,0.8417204392,1.793082204,exploratory
+increment,tables/calibration_summary.csv,deep / 4 / increment,107,pp,-1.338512856,-2.077628992,-0.5387701521,exploratory
+net,tables/calibration_summary.csv,deep / 4 / net,107,pp,-0.01513472563,-0.6556782511,0.6916281124,exploratory
+target,tables/calibration_summary.csv,deep / all / target,107,pp,50.36344756,45.79205837,54.95685496,exploratory
+target_usd,tables/calibration_summary.csv,deep / all / target_usd,107,USD,0.2138360657,0.1881759769,0.2439389659,exploratory
+pooled,tables/calibration_summary.csv,deep / all / pooled,107,pp,50.5192108,45.9088195,55.18171296,exploratory
+pooled_usd,tables/calibration_summary.csv,deep / all / pooled_usd,107,USD,0.2161416267,0.1897795544,0.2469811537,exploratory
+local,tables/calibration_summary.csv,deep / all / local,107,pp,50.15576324,45.5955956,54.9622438,exploratory
+local_usd,tables/calibration_summary.csv,deep / all / local_usd,107,USD,0.2020363339,0.175250845,0.2332255763,exploratory
+donor,tables/calibration_summary.csv,deep / all / donor,107,pp,50.59709242,46.18671086,55.15491453,exploratory
+donor_usd,tables/calibration_summary.csv,deep / all / donor_usd,107,USD,0.2263033333,0.2009842171,0.2549637184,exploratory
+vote,tables/calibration_summary.csv,deep / all / vote,107,pp,45.82473529,41.10782368,50.6896422,exploratory
+vote_usd,tables/calibration_summary.csv,deep / all / vote_usd,107,USD,0.203272382,0.1809892584,0.2272075067,exploratory
+borrow,tables/calibration_summary.csv,deep / all / borrow,107,pp,0.1557632399,-0.3374870197,0.6565988836,exploratory
+increment,tables/calibration_summary.csv,deep / all / increment,107,pp,-0.3634475597,-2.163287669,1.611111111,exploratory
+net,tables/calibration_summary.csv,deep / all / net,107,pp,-0.2076843198,-1.921129883,1.622662266,exploratory
+target,tables/calibration_summary.csv,deep / full / target,107,pp,49.36829353,44.96698267,53.88500828,exploratory
+target_usd,tables/calibration_summary.csv,deep / full / target_usd,107,USD,0.1650117591,0.142448006,0.1923455433,exploratory
+pooled,tables/calibration_summary.csv,deep / full / pooled,107,pp,49.53271028,45.11926224,54.05566239,exploratory
+pooled_usd,tables/calibration_summary.csv,deep / full / pooled_usd,107,USD,0.1737516251,0.1509649395,0.2005276273,exploratory
+local,tables/calibration_summary.csv,deep / full / local,107,pp,49.53271028,45.00496942,54.22008547,exploratory
+local_usd,tables/calibration_summary.csv,deep / full / local_usd,107,USD,0.1850535119,0.1628273615,0.2101117699,exploratory
+donor,tables/calibration_summary.csv,deep / full / donor,107,pp,50.59709242,46.18671086,55.15491453,exploratory
+donor_usd,tables/calibration_summary.csv,deep / full / donor_usd,107,USD,0.2263033333,0.2009842171,0.2549637184,exploratory
+vote,tables/calibration_summary.csv,deep / full / vote,107,pp,45.82473529,41.10782368,50.6896422,exploratory
+vote_usd,tables/calibration_summary.csv,deep / full / vote_usd,107,USD,0.203272382,0.1809892584,0.2272075067,exploratory
+borrow,tables/calibration_summary.csv,deep / full / borrow,107,pp,0.1644167532,-0.405659486,0.7528705061,exploratory
+increment,tables/calibration_summary.csv,deep / full / increment,107,pp,4.150366447e-16,-2.424242424,2.364120918,exploratory
+net,tables/calibration_summary.csv,deep / full / net,107,pp,0.1644167532,-2.193570893,2.455026275,exploratory
+target,tables/calibration_summary.csv,hub_tb / 0 / target,86,pp,61.21803439,55.11876323,70.14900545,exploratory
+target_usd,tables/calibration_summary.csv,hub_tb / 0 / target_usd,86,USD,0.02835262951,0.01927295033,0.03493284404,exploratory
+pooled,tables/calibration_summary.csv,hub_tb / 0 / pooled,86,pp,65.60077519,58.85839306,75.06331112,exploratory
+pooled_usd,tables/calibration_summary.csv,hub_tb / 0 / pooled_usd,86,USD,0.02793714503,0.01521818037,0.03887238291,exploratory
+local,tables/calibration_summary.csv,hub_tb / 0 / local,86,pp,66.79586563,59.37481531,75.32309242,exploratory
+local_usd,tables/calibration_summary.csv,hub_tb / 0 / local_usd,86,USD,0.02838634884,0.01894328164,0.0355017438,exploratory
+donor,tables/calibration_summary.csv,hub_tb / 0 / donor,86,pp,65.60077519,58.85839306,75.06331112,exploratory
+donor_usd,tables/calibration_summary.csv,hub_tb / 0 / donor_usd,86,USD,0.02793714503,0.01521818037,0.03887238291,exploratory
+vote,tables/calibration_summary.csv,hub_tb / 0 / vote,86,pp,66.88711448,60.16839611,75.26393379,exploratory
+vote_usd,tables/calibration_summary.csv,hub_tb / 0 / vote_usd,86,USD,0.02938428628,0.0195206728,0.03718635134,exploratory
+borrow,tables/calibration_summary.csv,hub_tb / 0 / borrow,86,pp,4.3827408,2.892720307,5.916879902,exploratory
+increment,tables/calibration_summary.csv,hub_tb / 0 / increment,86,pp,1.195090439,-2.579568928,3.520434798,exploratory
+net,tables/calibration_summary.csv,hub_tb / 0 / net,86,pp,5.577831239,2.084706728,7.820714147,exploratory
+target,tables/calibration_summary.csv,hub_tb / 1 / target,86,pp,62.58809725,56.32631621,71.71246406,exploratory
+target_usd,tables/calibration_summary.csv,hub_tb / 1 / target_usd,86,USD,0.02797151973,0.01889133285,0.03460152816,exploratory
+pooled,tables/calibration_summary.csv,hub_tb / 1 / pooled,86,pp,65.57074653,58.91750912,74.94666867,exploratory
+pooled_usd,tables/calibration_summary.csv,hub_tb / 1 / pooled_usd,86,USD,0.02758275371,0.016047397,0.03722592145,exploratory
+local,tables/calibration_summary.csv,hub_tb / 1 / local,86,pp,66.33408026,59.03954582,74.96193243,exploratory
+local_usd,tables/calibration_summary.csv,hub_tb / 1 / local_usd,86,USD,0.02804011444,0.01850075636,0.03535123835,exploratory
+donor,tables/calibration_summary.csv,hub_tb / 1 / donor,86,pp,65.60077519,58.85839306,75.06331112,exploratory
+donor_usd,tables/calibration_summary.csv,hub_tb / 1 / donor_usd,86,USD,0.02793714503,0.01521818037,0.03887238291,exploratory
+vote,tables/calibration_summary.csv,hub_tb / 1 / vote,86,pp,66.88711448,60.16839611,75.26393379,exploratory
+vote_usd,tables/calibration_summary.csv,hub_tb / 1 / vote_usd,86,USD,0.02938428628,0.0195206728,0.03718635134,exploratory
+borrow,tables/calibration_summary.csv,hub_tb / 1 / borrow,86,pp,2.982649281,1.878632461,4.18353244,exploratory
+increment,tables/calibration_summary.csv,hub_tb / 1 / increment,86,pp,0.7633337371,-2.346248639,2.68877976,exploratory
+net,tables/calibration_summary.csv,hub_tb / 1 / net,86,pp,3.745983018,0.9805409133,5.567150661,exploratory
+target,tables/calibration_summary.csv,hub_tb / 16 / target,86,pp,65.11464393,58.56839873,74.20011605,exploratory
+target_usd,tables/calibration_summary.csv,hub_tb / 16 / target_usd,86,USD,0.0278471024,0.01772652441,0.03582627191,exploratory
+pooled,tables/calibration_summary.csv,hub_tb / 16 / pooled,86,pp,65.65326227,59.039898,74.72894671,exploratory
+pooled_usd,tables/calibration_summary.csv,hub_tb / 16 / pooled_usd,86,USD,0.02780123446,0.01732425806,0.03633004948,exploratory
+local,tables/calibration_summary.csv,hub_tb / 16 / local,86,pp,67.33789567,60.70991252,75.81947884,exploratory
+local_usd,tables/calibration_summary.csv,hub_tb / 16 / local_usd,86,USD,0.0279324397,0.01787272611,0.03586044215,exploratory
+donor,tables/calibration_summary.csv,hub_tb / 16 / donor,86,pp,65.60077519,58.85839306,75.06331112,exploratory
+donor_usd,tables/calibration_summary.csv,hub_tb / 16 / donor_usd,86,USD,0.02793714503,0.01521818037,0.03887238291,exploratory
+vote,tables/calibration_summary.csv,hub_tb / 16 / vote,86,pp,66.88711448,60.16839611,75.26393379,exploratory
+vote_usd,tables/calibration_summary.csv,hub_tb / 16 / vote_usd,86,USD,0.02938428628,0.0195206728,0.03718635134,exploratory
+borrow,tables/calibration_summary.csv,hub_tb / 16 / borrow,86,pp,0.5386183458,0.2787962532,0.7850791732,exploratory
+increment,tables/calibration_summary.csv,hub_tb / 16 / increment,86,pp,1.684633398,0.1760515618,2.635061005,exploratory
+net,tables/calibration_summary.csv,hub_tb / 16 / net,86,pp,2.223251744,0.6627410081,3.20422341,exploratory
+target,tables/calibration_summary.csv,hub_tb / 32 / target,86,pp,65.19520495,58.45727415,74.1598636,exploratory
+target_usd,tables/calibration_summary.csv,hub_tb / 32 / target_usd,86,USD,0.02757113933,0.0172943389,0.03582083699,exploratory
+pooled,tables/calibration_summary.csv,hub_tb / 32 / pooled,86,pp,65.40571504,58.71561861,74.46501013,exploratory
+pooled_usd,tables/calibration_summary.csv,hub_tb / 32 / pooled_usd,86,USD,0.02778411905,0.01704316148,0.0365692503,exploratory
+local,tables/calibration_summary.csv,hub_tb / 32 / local,86,pp,67.4988897,60.86999756,75.5981532,exploratory
+local_usd,tables/calibration_summary.csv,hub_tb / 32 / local_usd,86,USD,0.02813174045,0.01804664257,0.03614085513,exploratory
+donor,tables/calibration_summary.csv,hub_tb / 32 / donor,86,pp,65.60077519,58.85839306,75.06331112,exploratory
+donor_usd,tables/calibration_summary.csv,hub_tb / 32 / donor_usd,86,USD,0.02793714503,0.01521818037,0.03887238291,exploratory
+vote,tables/calibration_summary.csv,hub_tb / 32 / vote,86,pp,66.88711448,60.16839611,75.26393379,exploratory
+vote_usd,tables/calibration_summary.csv,hub_tb / 32 / vote_usd,86,USD,0.02938428628,0.0195206728,0.03718635134,exploratory
+borrow,tables/calibration_summary.csv,hub_tb / 32 / borrow,86,pp,0.2105100812,-0.02138797696,0.5352873395,exploratory
+increment,tables/calibration_summary.csv,hub_tb / 32 / increment,86,pp,2.093174661,0.1989057492,3.239102992,exploratory
+net,tables/calibration_summary.csv,hub_tb / 32 / net,86,pp,2.303684742,0.448545216,3.428562071,exploratory
+target,tables/calibration_summary.csv,hub_tb / 4 / target,86,pp,63.86223895,57.45553999,73.00684354,exploratory
+target_usd,tables/calibration_summary.csv,hub_tb / 4 / target_usd,86,USD,0.0277022501,0.01837692389,0.0347565985,exploratory
+pooled,tables/calibration_summary.csv,hub_tb / 4 / pooled,86,pp,65.50614704,58.99082784,74.61443239,exploratory
+pooled_usd,tables/calibration_summary.csv,hub_tb / 4 / pooled_usd,86,USD,0.02767478134,0.01714420311,0.03626326594,exploratory
+local,tables/calibration_summary.csv,hub_tb / 4 / local,86,pp,66.92848304,60.30547405,75.57214706,exploratory
+local_usd,tables/calibration_summary.csv,hub_tb / 4 / local_usd,86,USD,0.02785551241,0.01817672781,0.03538822706,exploratory
+donor,tables/calibration_summary.csv,hub_tb / 4 / donor,86,pp,65.60077519,58.85839306,75.06331112,exploratory
+donor_usd,tables/calibration_summary.csv,hub_tb / 4 / donor_usd,86,USD,0.02793714503,0.01521818037,0.03887238291,exploratory
+vote,tables/calibration_summary.csv,hub_tb / 4 / vote,86,pp,66.88711448,60.16839611,75.26393379,exploratory
+vote_usd,tables/calibration_summary.csv,hub_tb / 4 / vote_usd,86,USD,0.02938428628,0.0195206728,0.03718635134,exploratory
+borrow,tables/calibration_summary.csv,hub_tb / 4 / borrow,86,pp,1.643908091,0.9146659249,2.28462882,exploratory
+increment,tables/calibration_summary.csv,hub_tb / 4 / increment,86,pp,1.422335995,-0.4958536659,2.61389089,exploratory
+net,tables/calibration_summary.csv,hub_tb / 4 / net,86,pp,3.066244086,1.253112049,4.208660993,exploratory
+target,tables/calibration_summary.csv,hub_tb / all / target,86,pp,65.18087855,57.71511814,74.20433408,exploratory
+target_usd,tables/calibration_summary.csv,hub_tb / all / target_usd,86,USD,0.02638742054,0.01568539635,0.03544527151,exploratory
+pooled,tables/calibration_summary.csv,hub_tb / all / pooled,86,pp,63.88888889,56.52447759,73.29069201,exploratory
+pooled_usd,tables/calibration_summary.csv,hub_tb / all / pooled_usd,86,USD,0.02840986305,0.01582445627,0.03956828469,exploratory
+local,tables/calibration_summary.csv,hub_tb / all / local,86,pp,67.7002584,60.79357448,75.46314103,exploratory
+local_usd,tables/calibration_summary.csv,hub_tb / all / local_usd,86,USD,0.02882419251,0.0184909995,0.03683287262,exploratory
+donor,tables/calibration_summary.csv,hub_tb / all / donor,86,pp,65.60077519,58.85839306,75.06331112,exploratory
+donor_usd,tables/calibration_summary.csv,hub_tb / all / donor_usd,86,USD,0.02793714503,0.01521818037,0.03887238291,exploratory
+vote,tables/calibration_summary.csv,hub_tb / all / vote,86,pp,66.88711448,60.16839611,75.26393379,exploratory
+vote_usd,tables/calibration_summary.csv,hub_tb / all / vote_usd,86,USD,0.02938428628,0.0195206728,0.03718635134,exploratory
+borrow,tables/calibration_summary.csv,hub_tb / all / borrow,86,pp,-1.291989664,-2.280107822,0.04410948967,exploratory
+increment,tables/calibration_summary.csv,hub_tb / all / increment,86,pp,3.811369509,0.08957017694,6.014290313,exploratory
+net,tables/calibration_summary.csv,hub_tb / all / net,86,pp,2.519379845,-0.6890905176,4.639355067,exploratory
+target,tables/calibration_summary.csv,hub_tb / full / target,86,pp,66.02067183,59.625323,74.79211853,exploratory
+target_usd,tables/calibration_summary.csv,hub_tb / full / target_usd,86,USD,0.02822266118,0.01635060014,0.03773383792,exploratory
+pooled,tables/calibration_summary.csv,hub_tb / full / pooled,86,pp,66.60206718,60.40551557,75.43045163,exploratory
+pooled_usd,tables/calibration_summary.csv,hub_tb / full / pooled_usd,86,USD,0.02797113243,0.0160002833,0.03756138662,exploratory
+local,tables/calibration_summary.csv,hub_tb / full / local,86,pp,67.73255814,61.42448617,75.50932018,exploratory
+local_usd,tables/calibration_summary.csv,hub_tb / full / local_usd,86,USD,0.02883181848,0.01856503418,0.03685616608,exploratory
+donor,tables/calibration_summary.csv,hub_tb / full / donor,86,pp,65.60077519,58.85839306,75.06331112,exploratory
+donor_usd,tables/calibration_summary.csv,hub_tb / full / donor_usd,86,USD,0.02793714503,0.01521818037,0.03887238291,exploratory
+vote,tables/calibration_summary.csv,hub_tb / full / vote,86,pp,66.88711448,60.16839611,75.26393379,exploratory
+vote_usd,tables/calibration_summary.csv,hub_tb / full / vote_usd,86,USD,0.02938428628,0.0195206728,0.03718635134,exploratory
+borrow,tables/calibration_summary.csv,hub_tb / full / borrow,86,pp,0.5813953488,0.05393743258,1.374327957,exploratory
+increment,tables/calibration_summary.csv,hub_tb / full / increment,86,pp,1.130490956,-1.633986928,3.086491866,exploratory
+net,tables/calibration_summary.csv,hub_tb / full / net,86,pp,1.711886305,-0.8418935114,3.507563931,exploratory
+target,tables/calibration_summary.csv,terminal / 0 / target,89,pp,26.8227216,22.38578143,31.69903399,exploratory
+pooled,tables/calibration_summary.csv,terminal / 0 / pooled,89,pp,24.96878901,20.57037659,30.7325875,exploratory
+local,tables/calibration_summary.csv,terminal / 0 / local,89,pp,29.63171036,25.42792295,34.4693198,exploratory
+donor,tables/calibration_summary.csv,terminal / 0 / donor,89,pp,24.96878901,20.57037659,30.7325875,exploratory
+vote,tables/calibration_summary.csv,terminal / 0 / vote,89,pp,30.26425302,26.076451,34.93201646,exploratory
+borrow,tables/calibration_summary.csv,terminal / 0 / borrow,89,pp,-1.853932584,-3.325281804,0.0999679333,exploratory
+increment,tables/calibration_summary.csv,terminal / 0 / increment,89,pp,4.662921348,2.51733558,5.913188918,exploratory
+net,tables/calibration_summary.csv,terminal / 0 / net,89,pp,2.808988764,1.200705783,4.469624169,exploratory
+target,tables/calibration_summary.csv,terminal / 1 / target,89,pp,27.04172681,22.64207656,31.9665369,exploratory
+pooled,tables/calibration_summary.csv,terminal / 1 / pooled,89,pp,25.6282674,21.2841833,31.23969701,exploratory
+local,tables/calibration_summary.csv,terminal / 1 / local,89,pp,29.45190582,25.19367753,34.25887114,exploratory
+donor,tables/calibration_summary.csv,terminal / 1 / donor,89,pp,24.96878901,20.57037659,30.7325875,exploratory
+vote,tables/calibration_summary.csv,terminal / 1 / vote,89,pp,30.26425302,26.076451,34.93201646,exploratory
+borrow,tables/calibration_summary.csv,terminal / 1 / borrow,89,pp,-1.413459413,-2.49046486,0.002308449724,exploratory
+increment,tables/calibration_summary.csv,terminal / 1 / increment,89,pp,3.823638421,2.230614636,4.738794858,exploratory
+net,tables/calibration_summary.csv,terminal / 1 / net,89,pp,2.410179008,1.171644828,3.576186122,exploratory
+target,tables/calibration_summary.csv,terminal / 16 / target,89,pp,27.78011047,23.32220815,32.94596836,exploratory
+pooled,tables/calibration_summary.csv,terminal / 16 / pooled,89,pp,27.50229206,22.9769743,32.73538408,exploratory
+local,tables/calibration_summary.csv,terminal / 16 / local,89,pp,29.55485331,25.29031778,34.65043202,exploratory
+donor,tables/calibration_summary.csv,terminal / 16 / donor,89,pp,24.96878901,20.57037659,30.7325875,exploratory
+vote,tables/calibration_summary.csv,terminal / 16 / vote,89,pp,30.26425302,26.076451,34.93201646,exploratory
+borrow,tables/calibration_summary.csv,terminal / 16 / borrow,89,pp,-0.2778184171,-0.4531841104,-0.08112862115,exploratory
+increment,tables/calibration_summary.csv,terminal / 16 / increment,89,pp,2.052561252,1.406242517,3.000516956,exploratory
+net,tables/calibration_summary.csv,terminal / 16 / net,89,pp,1.774742834,1.107544983,2.785433069,exploratory
+target,tables/calibration_summary.csv,terminal / 32 / target,89,pp,27.93936778,23.39560172,33.17326195,exploratory
+pooled,tables/calibration_summary.csv,terminal / 32 / pooled,89,pp,27.73071746,23.18542441,32.9885292,exploratory
+local,tables/calibration_summary.csv,terminal / 32 / local,89,pp,29.7167603,25.55545515,34.85854887,exploratory
+donor,tables/calibration_summary.csv,terminal / 32 / donor,89,pp,24.96878901,20.57037659,30.7325875,exploratory
+vote,tables/calibration_summary.csv,terminal / 32 / vote,89,pp,30.26425302,26.076451,34.93201646,exploratory
+borrow,tables/calibration_summary.csv,terminal / 32 / borrow,89,pp,-0.2086503199,-0.3030530174,-0.110893056,exploratory
+increment,tables/calibration_summary.csv,terminal / 32 / increment,89,pp,1.986042837,1.246607134,3.272294868,exploratory
+net,tables/calibration_summary.csv,terminal / 32 / net,89,pp,1.777392517,1.01169851,3.089358324,exploratory
+target,tables/calibration_summary.csv,terminal / 4 / target,89,pp,27.39228146,22.93617326,32.42824832,exploratory
+pooled,tables/calibration_summary.csv,terminal / 4 / pooled,89,pp,26.70207163,22.25511082,32.02459749,exploratory
+local,tables/calibration_summary.csv,terminal / 4 / local,89,pp,29.19623583,24.94561228,34.01707606,exploratory
+donor,tables/calibration_summary.csv,terminal / 4 / donor,89,pp,24.96878901,20.57037659,30.7325875,exploratory
+vote,tables/calibration_summary.csv,terminal / 4 / vote,89,pp,30.26425302,26.076451,34.93201646,exploratory
+borrow,tables/calibration_summary.csv,terminal / 4 / borrow,89,pp,-0.6902098289,-1.185724259,-0.05262374523,exploratory
+increment,tables/calibration_summary.csv,terminal / 4 / increment,89,pp,2.494164196,1.713423324,3.143966327,exploratory
+net,tables/calibration_summary.csv,terminal / 4 / net,89,pp,1.803954367,1.024001795,2.801637783,exploratory
+target,tables/calibration_summary.csv,terminal / all / target,89,pp,28.16479401,23.51660709,33.58564815,exploratory
+pooled,tables/calibration_summary.csv,terminal / all / pooled,89,pp,28.22721598,23.33993902,33.7170902,exploratory
+local,tables/calibration_summary.csv,terminal / all / local,89,pp,30.20599251,26.05128205,35.48169843,exploratory
+donor,tables/calibration_summary.csv,terminal / all / donor,89,pp,24.96878901,20.57037659,30.7325875,exploratory
+vote,tables/calibration_summary.csv,terminal / all / vote,89,pp,30.26425302,26.076451,34.93201646,exploratory
+borrow,tables/calibration_summary.csv,terminal / all / borrow,89,pp,0.06242197253,-0.4239805383,0.462962963,exploratory
+increment,tables/calibration_summary.csv,terminal / all / increment,89,pp,1.978776529,1.025622605,3.628292181,exploratory
+net,tables/calibration_summary.csv,terminal / all / net,89,pp,2.041198502,1.152628072,3.531697834,exploratory
+target,tables/calibration_summary.csv,terminal / full / target,89,pp,28.59550562,24.00899548,33.72650463,exploratory
+pooled,tables/calibration_summary.csv,terminal / full / pooled,89,pp,28.48314607,23.9652542,33.66703481,exploratory
+local,tables/calibration_summary.csv,terminal / full / local,89,pp,30.9113608,26.52567797,36.23094807,exploratory
+donor,tables/calibration_summary.csv,terminal / full / donor,89,pp,24.96878901,20.57037659,30.7325875,exploratory
+vote,tables/calibration_summary.csv,terminal / full / vote,89,pp,30.26425302,26.076451,34.93201646,exploratory
+borrow,tables/calibration_summary.csv,terminal / full / borrow,89,pp,-0.1123595506,-0.2459016393,0,exploratory
+increment,tables/calibration_summary.csv,terminal / full / increment,89,pp,2.428214732,1.37680625,3.927907026,exploratory
+net,tables/calibration_summary.csv,terminal / full / net,89,pp,2.315855181,1.203671994,3.925925926,exploratory
+target,tables/calibration_summary.csv,greedy / 0 / target,471,pp,30.26539278,23.91072796,34.20032971,exploratory
+pooled,tables/calibration_summary.csv,greedy / 0 / pooled,471,pp,24.70629866,17.94387508,28.86276515,exploratory
+local,tables/calibration_summary.csv,greedy / 0 / local,471,pp,26.39773531,18.97267451,30.36849796,exploratory
+donor,tables/calibration_summary.csv,greedy / 0 / donor,471,pp,24.70629866,17.94387508,28.86276515,exploratory
+vote,tables/calibration_summary.csv,greedy / 0 / vote,471,pp,28.55980184,21.25778575,32.42322673,exploratory
+borrow,tables/calibration_summary.csv,greedy / 0 / borrow,471,pp,-5.559094126,-6.240169986,-5.163222166,exploratory
+increment,tables/calibration_summary.csv,greedy / 0 / increment,471,pp,1.69143666,0.6891701828,2.040489253,exploratory
+net,tables/calibration_summary.csv,greedy / 0 / net,471,pp,-3.867657466,-5.281390223,-3.364647431,exploratory
+target,tables/calibration_summary.csv,greedy / 1 / target,471,pp,31.58798877,25.48317538,35.41172676,exploratory
+pooled,tables/calibration_summary.csv,greedy / 1 / pooled,471,pp,27.67609917,21.49027548,31.65592381,exploratory
+local,tables/calibration_summary.csv,greedy / 1 / local,471,pp,28.81795161,22.05677859,32.77186848,exploratory
+donor,tables/calibration_summary.csv,greedy / 1 / donor,471,pp,24.70629866,17.94387508,28.86276515,exploratory
+vote,tables/calibration_summary.csv,greedy / 1 / vote,471,pp,28.55980184,21.25778575,32.42322673,exploratory
+borrow,tables/calibration_summary.csv,greedy / 1 / borrow,471,pp,-3.911889597,-4.250883509,-3.520390762,exploratory
+increment,tables/calibration_summary.csv,greedy / 1 / increment,471,pp,1.141852442,0.4307341618,1.405994579,exploratory
+net,tables/calibration_summary.csv,greedy / 1 / net,471,pp,-2.770037155,-3.71873122,-2.399415009,exploratory
+target,tables/calibration_summary.csv,greedy / 16 / target,471,pp,35.31634267,29.33153433,38.87588286,exploratory
+pooled,tables/calibration_summary.csv,greedy / 16 / pooled,471,pp,35.03665738,29.00236469,38.5761787,exploratory
+local,tables/calibration_summary.csv,greedy / 16 / local,471,pp,34.62308696,28.18516591,38.15081661,exploratory
+donor,tables/calibration_summary.csv,greedy / 16 / donor,471,pp,24.70629866,17.94387508,28.86276515,exploratory
+vote,tables/calibration_summary.csv,greedy / 16 / vote,471,pp,28.55980184,21.25778575,32.42322673,exploratory
+borrow,tables/calibration_summary.csv,greedy / 16 / borrow,471,pp,-0.2796852884,-0.4148971393,-0.2286138619,exploratory
+increment,tables/calibration_summary.csv,greedy / 16 / increment,471,pp,-0.4135704176,-0.9698966302,-0.2057599958,exploratory
+net,tables/calibration_summary.csv,greedy / 16 / net,471,pp,-0.6932557059,-1.351611181,-0.4582465453,exploratory
+target,tables/calibration_summary.csv,greedy / 32 / target,471,pp,35.72361001,29.67246615,39.23693483,exploratory
+pooled,tables/calibration_summary.csv,greedy / 32 / pooled,471,pp,35.6441304,29.54542805,39.1382016,exploratory
+local,tables/calibration_summary.csv,greedy / 32 / local,471,pp,35.02913792,28.59783421,38.55361888,exploratory
+donor,tables/calibration_summary.csv,greedy / 32 / donor,471,pp,24.70629866,17.94387508,28.86276515,exploratory
+vote,tables/calibration_summary.csv,greedy / 32 / vote,471,pp,28.55980184,21.25778575,32.42322673,exploratory
+borrow,tables/calibration_summary.csv,greedy / 32 / borrow,471,pp,-0.07947960899,-0.1864154901,-0.04330541917,exploratory
+increment,tables/calibration_summary.csv,greedy / 32 / increment,471,pp,-0.6149924805,-1.069759136,-0.4140769993,exploratory
+net,tables/calibration_summary.csv,greedy / 32 / net,471,pp,-0.6944720895,-1.222366495,-0.4908188995,exploratory
+target,tables/calibration_summary.csv,greedy / 4 / target,471,pp,33.81596116,27.58946102,37.44677474,exploratory
+pooled,tables/calibration_summary.csv,greedy / 4 / pooled,471,pp,32.36271453,25.89796404,35.97149038,exploratory
+local,tables/calibration_summary.csv,greedy / 4 / local,471,pp,32.77523443,26.12778593,36.31316272,exploratory
+donor,tables/calibration_summary.csv,greedy / 4 / donor,471,pp,24.70629866,17.94387508,28.86276515,exploratory
+vote,tables/calibration_summary.csv,greedy / 4 / vote,471,pp,28.55980184,21.25778575,32.42322673,exploratory
+borrow,tables/calibration_summary.csv,greedy / 4 / borrow,471,pp,-1.453246638,-1.824808772,-1.31679897,exploratory
+increment,tables/calibration_summary.csv,greedy / 4 / increment,471,pp,0.4125199045,0.0120133329,0.5834635412,exploratory
+net,tables/calibration_summary.csv,greedy / 4 / net,471,pp,-1.040726734,-1.749121874,-0.7995030513,exploratory
+target,tables/calibration_summary.csv,greedy / all / target,471,pp,36.1358811,30.31632139,39.66588984,exploratory
+pooled,tables/calibration_summary.csv,greedy / all / pooled,471,pp,36.1358811,30.31632139,39.66588984,exploratory
+local,tables/calibration_summary.csv,greedy / all / local,471,pp,35.23000708,29.05012791,38.79881508,exploratory
+donor,tables/calibration_summary.csv,greedy / all / donor,471,pp,24.70629866,17.94387508,28.86276515,exploratory
+vote,tables/calibration_summary.csv,greedy / all / vote,471,pp,28.55980184,21.25778575,32.42322673,exploratory
+borrow,tables/calibration_summary.csv,greedy / all / borrow,471,pp,0,0,0,exploratory
+increment,tables/calibration_summary.csv,greedy / all / increment,471,pp,-0.9058740269,-1.510190817,-0.6018518519,exploratory
+net,tables/calibration_summary.csv,greedy / all / net,471,pp,-0.9058740269,-1.510190817,-0.6018518519,exploratory
+target,tables/calibration_summary.csv,greedy / full / target,471,pp,36.1358811,30.31632139,39.66588984,exploratory
+pooled,tables/calibration_summary.csv,greedy / full / pooled,471,pp,36.1358811,30.31632139,39.66588984,exploratory
+local,tables/calibration_summary.csv,greedy / full / local,471,pp,35.24416136,29.05012791,38.80561492,exploratory
+donor,tables/calibration_summary.csv,greedy / full / donor,471,pp,24.70629866,17.94387508,28.86276515,exploratory
+vote,tables/calibration_summary.csv,greedy / full / vote,471,pp,28.55980184,21.25778575,32.42322673,exploratory
+borrow,tables/calibration_summary.csv,greedy / full / borrow,471,pp,0,0,0,exploratory
+increment,tables/calibration_summary.csv,greedy / full / increment,471,pp,-0.8917197452,-1.510190817,-0.5937911184,exploratory
+net,tables/calibration_summary.csv,greedy / full / net,471,pp,-0.8917197452,-1.510190817,-0.5937911184,exploratory
+common strict support,tables/common_flags.csv,deep / primary,40,pp,-0.09708966201,-0.449545233,0.2620723777,exploratory
+common strict support,tables/common_flags.csv,deep / matched_arms,40,pp,-0.286698082,-0.702323082,0.1355032655,exploratory
+common strict support,tables/common_flags.csv,deep / ripple,40,pp,0.2314980159,-0.5056076389,0.9433500252,exploratory
+common strict support,tables/common_flags.csv,hub_tb / primary,12,pp,0.8914792769,0.2801458935,1.417960277,exploratory
+common strict support,tables/common_flags.csv,hub_tb / matched_arms,12,pp,1.178534685,0.4447761922,1.726245135,exploratory
+common strict support,tables/common_flags.csv,hub_tb / ripple,12,pp,0.02094356261,-0.8481309648,1.184573003,exploratory

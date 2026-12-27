@@ -1,0 +1,63 @@
+\section{Data and chronology}
+\begin{table*}[t]
+\centering
+\caption{Matched samples. Trials count recorded executions in each analysis. Suites overlap across sources. The final two rows use deterministic task partitions in place of project metadata.}
+\label{data}
+\small
+\begin{tabular}{@{}llrrrrrl@{}}
+\toprule
+Source & Suite & Tasks & Groups & Models & Harnesses & Trials & Repeats per cell\\
+\midrule
+ASSERT \cite{random}& SWE-bench Verified, temperature zero &471&12&3&2&28,260&10\\
+ASSERT \cite{random}& SWE-bench Verified, recommended &453&12&3&2&27,180&10\\
+Harness Leaderboard \cite{hub}& DeepSWE \cite{deep}&107&86&6&29&55,854&3\\
+Harness Leaderboard \cite{hub}& Terminal-Bench 2.1 &86&16&6&29&44,892&3\\
+Messing \cite{messing}& Terminal-Bench 2.0 \cite{terminal}&89&16&9&3&11,950&3--5\\
+Zarzycki \cite{live}& SWE-bench-Live MultiLang&402&229&3&4&4,824&1\\
+Zhao et al.\ \cite{pair}& SWE-bench Verified&100&12&3&6&1,800&1\\
+HarnessTax (HT) \cite{ht}& SWE Lite&30&9&8&3&2,160&3\\
+HT \cite{ht}& Terminal-Bench 2.0&30&13&8&3&2,160&3\\
+HT \cite{ht}& Terminal-Bench 4&63&12&8&3&1,512&1\\
+HT \cite{ht}& Terminal-Bench Science&70&12&6&3&1,260&1\\
+\bottomrule
+\end{tabular}
+\end{table*}
+\subsection{Development study}
+The original internal protocol used 120 evaluator summaries for Qwen3-32B, DeepSWE-Preview and Devstral-2-123B with nano-agent and r2e-gym \cite{random}. We joined by official issue ID. A recorded resolution scores one. An explicit failure or submitted empty patch scores zero. Absent results and evaluator errors are missing. Each eligible issue has ten outcomes in every model--harness cell. Twenty filenames conflict with their parent directories. The directory mapping reproduces the paper's configuration summaries but cannot certify execution settings. Interchanging the disputed groups changes the estimated gain from $+0.014$ to $+0.035$ percentage points (pp).
+
+In this study both decoding settings provide development evidence. At temperature zero the earlier rule predicted the target difference (r2e-gym minus nano-agent) by ridge regression on two donors' smoothed means, their quadratic terms and their signed gaps. Its comparator selected among a global favorite, difficulty-only ridge and additive logistic success prediction. Each outer fold omitted one repository. Learning used the other repositories, with grouped inner selection. This is the source of the 273 missed improvements. Its original choices remain fixed.
+
+\subsection{External archives}
+We selected the DeepSWE block of Harness Leaderboard v0.1.24 by coverage before computing its policy effects \cite{hub}. We took every harness configuration shared by the six models covering the full roster, including the separately listed FreeHand and FreeHand-013 versions. These were Qwen4-35B-A3B-FP8, Flint, DeepSeek-V4.1-Flash, NemoChonk-Nano-95B-A7B-Preview, Inkling-2-Mini and GLM-5.3-Flash. We discarded duplicate low-effort settings. The board marks infrastructure exclusions separately and assigns chronological indices to up to three retained trials. We used its pass/fail adjudication. Some provider or validation failures count as failures under its rules. Table~\ref{data} requires three attempts throughout each board block. One task per suite fell short. The 108-task DeepSWE release is itself a subset of 113 tasks. We joined its IDs to the upstream provenance manifest.
+
+The second board block keeps the same six models and 29 harnesses on Terminal-Bench 2.1. The older Terminal-Bench 2.0 archive uses the nine-model intersection of Terminus 2, mini-SWE-agent and OpenHands from the original experiment subset in Messing's deduplicated trial release \cite{messing}. All retained rewards count, with equal task weights. This is a different source of executions on overlapping tasks. We preserve the 2.0 task categories in both versions.
+
+The MultiLang analysis follows the author's three-model four-harness common cohort \cite{live}. Of 4,956 slots, 13 lack eligible outcomes. We retain all 12 configurations on complete issues. The release includes 782 selected replacement executions, so we also require original executions throughout an issue in a sensitivity analysis. Zhao et al.\ provide independent single runs on 100 Verified issues \cite{pair}. In HarnessTax we use only end-to-end rows \cite{ht}. Its small Terminal-Bench sample includes task replacements. These sources check the decision under different task selection, settings and model families. Single trials cannot identify within-cell stability.
+
+\subsection{Exposure and decision rules}
+We first analyzed ASSERT. We then recorded an internal protocol with source and fold hashes before computing the new selectors' effects. Coverage checks and published summaries were visible. After writing and hashing selected actions we scored all policies. The all-pairs diagnostic was motivated by those results. A second timestamped plan fixed it before opening results for Ripple-65B-Preview and the additional evaluation-only matrices. Ripple supports 21 harnesses shared by all six donors on 108 DeepSWE and 87 terminal tasks using all available trial means. Its parser changed during evaluation and the setting was deprecated \cite{hub}. It shares donor histories and tasks with the discovery panel. These are retrospective internal splits of public evidence.
+
+\section{Selection and inference}
+\subsection{Grouped predictions}
+Except for the original repository folds, we assign whole projects or categories to six disjoint folds, largest first into the lightest fold with fixed hashed tie order. This gives enough tasks to compare assignments within one withheld batch even when projects have only one issue. Every validation step holds out another fold internal to training. The global policy chooses the target's best mean harness on training tasks.
+
+For each target, the \emph{Anonymous} menu adds multi-output ridge, Gaussian kernel ridge and an extremely randomized tree ensemble to Global. Inputs are the sorted donor matrix and each donor's mean and standard deviation. The response vector is the target's empirical rates centered across harnesses on that task. Training centers and scales inputs. Ridge penalties are 0.1, 1, 10 and 100. The Gaussian exponent uses twice the median nonzero training squared distance as denominator. We fit 32 trees of maximum depth five with at least four training tasks per leaf. The predicted maximum determines the action.
+
+\emph{Named} keeps all these candidates. It adds the same learners with the centered donor vectors in original harness order appended. It can also choose the donor maximum or an update
+\[
+  \bar Y^{\,\mathrm{train}}_{ma}+
+  \lambda(\bar D_{ia}-\bar D^{\,\mathrm{train}}_a),
+\qquad\lambda\in\{0.1,0.25,0.5,1,2\},
+\]
+where $\bar D$ averages donor rates. Each menu selects the largest inner held-out policy value, pooling tasks. Global wins ties followed by the anonymous candidates. Harness ties use lexical order. We separately restrict Named to Global and the nine augmented learners, matching the anonymous menu size. This check addresses different selection variance with 25 versus ten candidates.
+
+\subsection{Uncertainty and costs}
+Our primary estimate is $100[V(\mathrm{Named})-V(\mathrm{Anonymous})]$ on DeepSWE. We chose two points, or 20 additional successes per 1,000 attempts, as a practical hurdle. The comparison with Global addresses adoption for a team that already chooses its best training harness. We require the lower endpoint to clear that margin before calling the policy worthwhile. The threshold applies to actual adoption gains. We report 95\% paired percentile intervals from 10,000 draws of projects or categories with replacement. Each draw keeps all tasks of each sampled group, all targets and all actions together. We weight tasks equally within each fixed target. No inference extends to a random population of models. Intervals condition on the learned policies. Overlapping training folds, few groups on several suites and shared execution jobs limit their interpretation. The remaining comparisons diagnose the decision and carry no family-wide coverage guarantee. We identify the separate Apache execution check below and label the small-calibration study exploratory.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=.94\textwidth]{choice.pdf}
+\caption{Two different comparisons. A shows the change in measured success from adding harness identity and candidates. The dashed line shows two points for scale. Adoption requires comparison with Global. B shows whether the donor-preferred member of a uniformly drawn pair beats the same usage randomly allocated to tasks. Whiskers are paired 95\% cluster intervals. HT denotes HarnessTax. The ASSERT rows here use the new selectors on the earlier samples.}
+\label{choices}
+\end{figure*}
+

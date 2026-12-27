@@ -1,0 +1,341 @@
+panel,model,tasks,arms,pair,within,soft,top,harnesses
+deep,Qwen/Qwen4-35B-A3B-FP8,107,29,0.00036049068037997,-0.0011657893350895,0.0014218119593984,0.0097383636863067,antigravity;bionic;claude-code;cline;codex;copilot-cli;crush;deepseek-harness;freehand;freehand-013;fx;goose;grok-build;hermes;kimi-code;mini-swe-agent;minimax-code;mistral-vibe;oh-my-pi;openclaw;opencode;openhands-sdk;oppi;pi;prime-agent;qwen-code;reasonix;rlm;zcode
+deep,RecursiveSI/flint,107,29,-0.0021652029755433,-0.0028043914909383,-0.00035004479301677,-0.014052338709514,antigravity;bionic;claude-code;cline;codex;copilot-cli;crush;deepseek-harness;freehand;freehand-013;fx;goose;grok-build;hermes;kimi-code;mini-swe-agent;minimax-code;mistral-vibe;oh-my-pi;openclaw;opencode;openhands-sdk;oppi;pi;prime-agent;qwen-code;reasonix;rlm;zcode
+deep,deepseek-ai/DeepSeek-V4.1-Flash,107,29,0.0024078367963242,0.0018959506673009,0.0016113319089636,-0.019275926226315,antigravity;bionic;claude-code;cline;codex;copilot-cli;crush;deepseek-harness;freehand;freehand-013;fx;goose;grok-build;hermes;kimi-code;mini-swe-agent;minimax-code;mistral-vibe;oh-my-pi;openclaw;opencode;openhands-sdk;oppi;pi;prime-agent;qwen-code;reasonix;rlm;zcode
+deep,mistralai/NemoChonk-Nano-95B-A7B-Preview,107,29,0.00035428768776963,-0.0019242088001644,0.00092912941106266,0.0047393507040638,antigravity;bionic;claude-code;cline;codex;copilot-cli;crush;deepseek-harness;freehand;freehand-013;fx;goose;grok-build;hermes;kimi-code;mini-swe-agent;minimax-code;mistral-vibe;oh-my-pi;openclaw;opencode;openhands-sdk;oppi;pi;prime-agent;qwen-code;reasonix;rlm;zcode
+deep,thinkingmachines/Inkling-2-Mini,107,29,0.00077074872343843,-0.00026628866217971,0.00089550417135115,-0.00070408866373582,antigravity;bionic;claude-code;cline;codex;copilot-cli;crush;deepseek-harness;freehand;freehand-013;fx;goose;grok-build;hermes;kimi-code;mini-swe-agent;minimax-code;mistral-vibe;oh-my-pi;openclaw;opencode;openhands-sdk;oppi;pi;prime-agent;qwen-code;reasonix;rlm;zcode
+deep,zai-org/GLM-5.3-Flash,107,29,-0.00061434725657786,-0.00092299988030215,0.001138047158329,-0.008214395294053,antigravity;bionic;claude-code;cline;codex;copilot-cli;crush;deepseek-harness;freehand;freehand-013;fx;goose;grok-build;hermes;kimi-code;mini-swe-agent;minimax-code;mistral-vibe;oh-my-pi;openclaw;opencode;openhands-sdk;oppi;pi;prime-agent;qwen-code;reasonix;rlm;zcode
+deep_all,Qwen/Qwen4-35B-A3B-FP8,108,29,5.7015143220934e-06,-0.0015711033228936,0.0012845183285619,0.0083005785937885,antigravity;bionic;claude-code;cline;codex;copilot-cli;crush;deepseek-harness;freehand;freehand-013;fx;goose;grok-build;hermes;kimi-code;mini-swe-agent;minimax-code;mistral-vibe;oh-my-pi;openclaw;opencode;openhands-sdk;oppi;pi;prime-agent;qwen-code;reasonix;rlm;zcode
+deep_all,RecursiveSI/flint,108,29,-0.002102239836382,-0.0027283782773421,-0.00033905943690249,-0.013981929516909,antigravity;bionic;claude-code;cline;codex;copilot-cli;crush;deepseek-harness;freehand;freehand-013;fx;goose;grok-build;hermes;kimi-code;mini-swe-agent;minimax-code;mistral-vibe;oh-my-pi;openclaw;opencode;openhands-sdk;oppi;pi;prime-agent;qwen-code;reasonix;rlm;zcode
+deep_all,deepseek-ai/DeepSeek-V4.1-Flash,108,29,0.0024067781291599,0.0018406080546885,0.0016126486898624,-0.023366225205217,antigravity;bionic;claude-code;cline;codex;copilot-cli;crush;deepseek-harness;freehand;freehand-013;fx;goose;grok-build;hermes;kimi-code;mini-swe-agent;minimax-code;mistral-vibe;oh-my-pi;openclaw;opencode;openhands-sdk;oppi;pi;prime-agent;qwen-code;reasonix;rlm;zcode
+deep_all,mistralai/NemoChonk-Nano-95B-A7B-Preview,108,29,0.00056117682634287,-0.0017340539713282,0.00097341038965123,0.005424793066254,antigravity;bionic;claude-code;cline;codex;copilot-cli;crush;deepseek-harness;freehand;freehand-013;fx;goose;grok-build;hermes;kimi-code;mini-swe-agent;minimax-code;mistral-vibe;oh-my-pi;openclaw;opencode;openhands-sdk;oppi;pi;prime-agent;qwen-code;reasonix;rlm;zcode
+deep_all,thinkingmachines/Inkling-2-Mini,108,29,0.0010889188464752,4.8012670705584e-05,0.00094742743919698,-0.0036398795915257,antigravity;bionic;claude-code;cline;codex;copilot-cli;crush;deepseek-harness;freehand;freehand-013;fx;goose;grok-build;hermes;kimi-code;mini-swe-agent;minimax-code;mistral-vibe;oh-my-pi;openclaw;opencode;openhands-sdk;oppi;pi;prime-agent;qwen-code;reasonix;rlm;zcode
+deep_all,zai-org/GLM-5.3-Flash,108,29,-0.00044862471027874,-0.00089191516647774,0.0011528837367846,-0.0088805515567347,antigravity;bionic;claude-code;cline;codex;copilot-cli;crush;deepseek-harness;freehand;freehand-013;fx;goose;grok-build;hermes;kimi-code;mini-swe-agent;minimax-code;mistral-vibe;oh-my-pi;openclaw;opencode;openhands-sdk;oppi;pi;prime-agent;qwen-code;reasonix;rlm;zcode
+deep_22,Qwen/Qwen4-35B-A3B-FP8,107,22,-0.0016405649648727,-0.0029086709660809,0.001487555640757,-0.006275899884512,antigravity;bionic;cline;codex;copilot-cli;crush;deepseek-harness;freehand;freehand-013;fx;goose;grok-build;minimax-code;mistral-vibe;oh-my-pi;opencode;openhands-sdk;oppi;prime-agent;reasonix;rlm;zcode
+deep_22,RecursiveSI/flint,107,22,-0.0035364185508303,-0.0037202390317655,-0.00063127899620167,-0.013797420444289,antigravity;bionic;cline;codex;copilot-cli;crush;deepseek-harness;freehand;freehand-013;fx;goose;grok-build;minimax-code;mistral-vibe;oh-my-pi;opencode;openhands-sdk;oppi;prime-agent;reasonix;rlm;zcode
+deep_22,deepseek-ai/DeepSeek-V4.1-Flash,107,22,0.0013647952769273,0.00073100513687964,0.0016034091586541,-0.022274281943249,antigravity;bionic;cline;codex;copilot-cli;crush;deepseek-harness;freehand;freehand-013;fx;goose;grok-build;minimax-code;mistral-vibe;oh-my-pi;opencode;openhands-sdk;oppi;prime-agent;reasonix;rlm;zcode
+deep_22,mistralai/NemoChonk-Nano-95B-A7B-Preview,107,22,-0.0017441676538542,-0.0025783464256984,0.00097052528705907,-0.0051121352064666,antigravity;bionic;cline;codex;copilot-cli;crush;deepseek-harness;freehand;freehand-013;fx;goose;grok-build;minimax-code;mistral-vibe;oh-my-pi;opencode;openhands-sdk;oppi;prime-agent;reasonix;rlm;zcode
+deep_22,thinkingmachines/Inkling-2-Mini,107,22,-0.00036632751280327,-0.00031719380851557,0.00086359941369113,-0.013525131487399,antigravity;bionic;cline;codex;copilot-cli;crush;deepseek-harness;freehand;freehand-013;fx;goose;grok-build;minimax-code;mistral-vibe;oh-my-pi;opencode;openhands-sdk;oppi;prime-agent;reasonix;rlm;zcode
+deep_22,zai-org/GLM-5.3-Flash,107,22,-0.0019696484453232,-0.0029975963615037,0.001311027750018,0.0050449342003189,antigravity;bionic;cline;codex;copilot-cli;crush;deepseek-harness;freehand;freehand-013;fx;goose;grok-build;minimax-code;mistral-vibe;oh-my-pi;opencode;openhands-sdk;oppi;prime-agent;reasonix;rlm;zcode
+deep_4,Qwen/Qwen4-35B-A3B-FP8,107,29,-0.00044245623591512,-0.0008082794042058,0.00056444443998233,-0.0088127706700543,antigravity;bionic;claude-code;cline;codex;copilot-cli;crush;deepseek-harness;freehand;freehand-013;fx;goose;grok-build;hermes;kimi-code;mini-swe-agent;minimax-code;mistral-vibe;oh-my-pi;openclaw;opencode;openhands-sdk;oppi;pi;prime-agent;qwen-code;reasonix;rlm;zcode
+deep_4,RecursiveSI/flint,107,29,-0.00069527300410288,-0.0016973095257551,0.00015506286344577,-0.0056331798896652,antigravity;bionic;claude-code;cline;codex;copilot-cli;crush;deepseek-harness;freehand;freehand-013;fx;goose;grok-build;hermes;kimi-code;mini-swe-agent;minimax-code;mistral-vibe;oh-my-pi;openclaw;opencode;openhands-sdk;oppi;pi;prime-agent;qwen-code;reasonix;rlm;zcode
+deep_4,mistralai/NemoChonk-Nano-95B-A7B-Preview,107,29,-0.00054450084267489,-0.0024474858721287,0.00038490027300971,-0.0022231940299534,antigravity;bionic;claude-code;cline;codex;copilot-cli;crush;deepseek-harness;freehand;freehand-013;fx;goose;grok-build;hermes;kimi-code;mini-swe-agent;minimax-code;mistral-vibe;oh-my-pi;openclaw;opencode;openhands-sdk;oppi;pi;prime-agent;qwen-code;reasonix;rlm;zcode
+deep_4,thinkingmachines/Inkling-2-Mini,107,29,3.270016913728e-05,-0.00092939200195748,0.0010840098101146,-0.00067305360248057,antigravity;bionic;claude-code;cline;codex;copilot-cli;crush;deepseek-harness;freehand;freehand-013;fx;goose;grok-build;hermes;kimi-code;mini-swe-agent;minimax-code;mistral-vibe;oh-my-pi;openclaw;opencode;openhands-sdk;oppi;pi;prime-agent;qwen-code;reasonix;rlm;zcode
+hub_tb,Qwen/Qwen4-35B-A3B-FP8,86,29,0.012911219484903,0.012551436597072,0.0071737026745326,0.047637021056559,antigravity;bionic;claude-code;cline;codex;copilot-cli;crush;deepseek-harness;freehand;freehand-013;fx;goose;grok-build;hermes;kimi-code;mini-swe-agent;minimax-code;mistral-vibe;oh-my-pi;openclaw;opencode;openhands-sdk;oppi;pi;prime-agent;qwen-code;reasonix;rlm;zcode
+hub_tb,RecursiveSI/flint,86,29,0.01003371546862,0.008850751182347,0.0052589189322001,0.02245754361826,antigravity;bionic;claude-code;cline;codex;copilot-cli;crush;deepseek-harness;freehand;freehand-013;fx;goose;grok-build;hermes;kimi-code;mini-swe-agent;minimax-code;mistral-vibe;oh-my-pi;openclaw;opencode;openhands-sdk;oppi;pi;prime-agent;qwen-code;reasonix;rlm;zcode
+hub_tb,deepseek-ai/DeepSeek-V4.1-Flash,86,29,0.018110186485217,0.017201450523112,0.0084692335062993,0.071183203073431,antigravity;bionic;claude-code;cline;codex;copilot-cli;crush;deepseek-harness;freehand;freehand-013;fx;goose;grok-build;hermes;kimi-code;mini-swe-agent;minimax-code;mistral-vibe;oh-my-pi;openclaw;opencode;openhands-sdk;oppi;pi;prime-agent;qwen-code;reasonix;rlm;zcode
+hub_tb,mistralai/NemoChonk-Nano-95B-A7B-Preview,86,29,0.011516787577006,0.011672293033274,0.006754035451048,0.021140933441787,antigravity;bionic;claude-code;cline;codex;copilot-cli;crush;deepseek-harness;freehand;freehand-013;fx;goose;grok-build;hermes;kimi-code;mini-swe-agent;minimax-code;mistral-vibe;oh-my-pi;openclaw;opencode;openhands-sdk;oppi;pi;prime-agent;qwen-code;reasonix;rlm;zcode
+hub_tb,thinkingmachines/Inkling-2-Mini,86,29,0.012361394922565,0.0099222931389774,0.0064567549790224,0.037722907263647,antigravity;bionic;claude-code;cline;codex;copilot-cli;crush;deepseek-harness;freehand;freehand-013;fx;goose;grok-build;hermes;kimi-code;mini-swe-agent;minimax-code;mistral-vibe;oh-my-pi;openclaw;opencode;openhands-sdk;oppi;pi;prime-agent;qwen-code;reasonix;rlm;zcode
+hub_tb,zai-org/GLM-5.3-Flash,86,29,0.012418897269282,0.012107608487921,0.0069877081148318,0.032614446533904,antigravity;bionic;claude-code;cline;codex;copilot-cli;crush;deepseek-harness;freehand;freehand-013;fx;goose;grok-build;hermes;kimi-code;mini-swe-agent;minimax-code;mistral-vibe;oh-my-pi;openclaw;opencode;openhands-sdk;oppi;pi;prime-agent;qwen-code;reasonix;rlm;zcode
+terminal,claude-haiku-4-5-20251001@anthropic,89,3,0.02505365484156,0.02456782744973,0.004721139481547,0.044119008542692,mini-swe-agent;openhands;terminus-2
+terminal,claude-opus-4-1-20250805@anthropic,89,3,0.025144131633211,0.024103497374435,0.0066579872070026,0.034477969953289,mini-swe-agent;openhands;terminus-2
+terminal,claude-sonnet-4-5-20250929@anthropic,89,3,0.021886967133779,0.020848034208576,0.004959791745571,0.024138366367883,mini-swe-agent;openhands;terminus-2
+terminal,gemini-2.5-flash@gemini,89,3,0.02051508647898,0.021257686432332,0.0034664709843034,0.036695703404452,mini-swe-agent;openhands;terminus-2
+terminal,gemini-2.5-pro@gemini,89,3,0.025797458233388,0.026438195298548,0.0052507443294198,0.041333165004419,mini-swe-agent;openhands;terminus-2
+terminal,gpt-5-mini@openai,89,3,0.025775365063334,0.026168448254272,0.0041136167571436,0.043054328157219,mini-swe-agent;openhands;terminus-2
+terminal,gpt-5-nano@openai,89,3,0.0036316963346379,0.0030598656441353,-0.000987748811177,0.016904431258679,mini-swe-agent;openhands;terminus-2
+terminal,gpt-5@openai,89,3,0.035767790262172,0.03823847055388,0.0060410420085849,0.051437108109245,mini-swe-agent;openhands;terminus-2
+terminal,grok-4-0709@xai,89,3,0.024832723141018,0.025213607104594,0.0036399023692295,0.031561671506123,mini-swe-agent;openhands;terminus-2
+live,gpt-oss-20b,402,4,0.00078277765401842,0.005262669398498,0.00216088916941,0.0043955182627493,codex-cli;mini-swe-agent;opencode-cli;swe-agent
+live,nemotron-nano-3-30b,402,4,0.003287872412399,0.0075927251472758,0.0034271016393984,0.010294712177091,codex-cli;mini-swe-agent;opencode-cli;swe-agent
+live,qwen3-coder-30b-a3b,402,4,0.0046399429057036,0.0010369591184841,0.004318426524096,0.013725423463116,codex-cli;mini-swe-agent;opencode-cli;swe-agent
+live_orig,gpt-oss-20b,231,4,-0.0014320696138878,0.0044379021651749,0.0011384719176927,0.0050801771580992,codex-cli;mini-swe-agent;opencode-cli;swe-agent
+live_orig,nemotron-nano-3-30b,231,4,0.0041150528163516,0.010500173123141,0.0043758550252057,0.012963587638912,codex-cli;mini-swe-agent;opencode-cli;swe-agent
+live_orig,qwen3-coder-30b-a3b,231,4,0.0045538876707708,0.00022789720014279,0.0043336893986244,0.015441989467963,codex-cli;mini-swe-agent;opencode-cli;swe-agent
+live_pres,gpt-oss-20b,196,4,-0.00069849368318755,0.0052992827565809,0.0013752950159655,0.0093450645564348,codex-cli;mini-swe-agent;opencode-cli;swe-agent
+live_pres,nemotron-nano-3-30b,196,4,0.0044707934194086,0.010788684407188,0.0042365160349854,0.013820196445925,codex-cli;mini-swe-agent;opencode-cli;swe-agent
+live_pres,qwen3-coder-30b-a3b,196,4,0.0021388657503818,-0.0022383276533053,0.0027744516173816,0.01092426766625,codex-cli;mini-swe-agent;opencode-cli;swe-agent
+pair,devstral,100,6,0.01141,0.0068853853853854,0.0092983333333335,0.034928333333333,acr;agentless;mini-swe-agent;opencode;openhands;sweagent
+pair,glm,100,6,0.01081,0.0010284780578898,0.0087500000000001,0.028871666666667,acr;agentless;mini-swe-agent;opencode;openhands;sweagent
+pair,qwen,100,6,0.0055533333333336,-0.0021071428571429,0.0038083333333334,0.010205,acr;agentless;mini-swe-agent;opencode;openhands;sweagent
+ht_science,fable,70,3,-0.018333333333333,-0.017998866213152,-0.0050680272108844,-0.035068027210884,cc;codex;pi
+ht_science,kimi,70,3,-0.021428571428571,-0.022163382594417,-0.0047619047619048,-0.028639455782313,cc;codex;pi
+ht_science,luna,70,3,-0.019047619047619,-0.013586545729403,-0.0057142857142857,-0.019047619047619,cc;codex;pi
+ht_science,opus48,70,3,0.00098639455782313,-0.0009230588787239,0.0011768707482993,-0.00023809523809522,cc;codex;pi
+ht_science,opus55,70,3,0.011904761904762,0.012042124542124,0.0035034013605443,0.018843537414966,cc;codex;pi
+ht_science,sol,70,3,-0.006530612244898,-0.0099340180516651,-0.00065986394557827,-0.012619047619048,cc;codex;pi
+ht_swe,fable,30,3,0.0020370370370368,-0.0026234567901233,7.3486184597168e-05,0.0019753086419751,cc;codex;pi
+ht_swe,haiku,30,3,-0.0058024691358026,-0.0076234567901234,0.00018518518518509,-0.013333333333333,cc;codex;pi
+ht_swe,kimi,30,3,0.0086419753086419,0.0093228031953523,0.0011581422692533,0.0030864197530863,cc;codex;pi
+ht_swe,luna,30,3,-0.015061728395062,-0.013888888888889,-0.0011522633744856,-0.025432098765432,cc;codex;pi
+ht_swe,opus48,30,3,-0.01,-0.012523148148148,-0.0010288065843623,-0.012592592592593,cc;codex;pi
+ht_swe,opus55,30,3,-0.0081481481481485,-0.0058256172839505,-0.0012874779541447,-0.019012345679013,cc;codex;pi
+ht_swe,sol,30,3,-0.0075925925925927,2.3148148148243e-05,-0.00056437389770725,-0.028148148148148,cc;codex;pi
+ht_swe,sonnet,30,3,-0.0097530864197533,-0.012505446623094,-0.0004761904761906,-0.018888888888889,cc;codex;pi
+ht_tb2,fable,30,3,-0.0091975308641975,-0.0063657407407408,-0.00089065255731927,-0.0046913580246913,cc;codex;pi
+ht_tb2,haiku,30,3,0.0087037037037037,0.0092592592592593,0.0013139329805996,0.020555555555556,cc;codex;pi
+ht_tb2,kimi,30,3,0.0050000000000001,0.012962962962963,0.00042328042328031,0.0044444444444444,cc;codex;pi
+ht_tb2,luna,30,3,0.022962962962963,0.025717592592593,0.0035273368606701,0.048518518518519,cc;codex;pi
+ht_tb2,opus48,30,3,-0.017592592592592,-0.012037037037037,-0.0013580246913582,0.0048148148148148,cc;codex;pi
+ht_tb2,opus55,30,3,-0.0003703703703704,-0.0022685185185185,5.2910052909923e-05,-0.0011111111111112,cc;codex;pi
+ht_tb2,sol,30,3,0.015308641975309,0.01266339869281,0.0026807760141093,0.023827160493827,cc;codex;pi
+ht_tb2,sonnet,30,3,0.0046913580246914,0.0084362139917696,-0.0010817166372723,-0.00012345679012346,cc;codex;pi
+ht_tb4,fable,63,3,-0.018896447467876,-0.009598631820854,-0.0032033977612209,-0.029226505416982,cc;codex;pi
+ht_tb4,haiku,63,3,0,0,0,0,cc;codex;pi
+ht_tb4,kimi,63,3,0.033635676492819,0.033386659872229,0.0078645214699635,0.039808515998992,cc;codex;pi
+ht_tb4,luna,63,3,-0.010330057949106,-0.0079633770109961,-0.0025495206901103,-0.023305618543714,cc;codex;pi
+ht_tb4,opus48,63,3,-0.011505836902662,-0.0056016514349848,-0.0016916819637909,-0.020408163265306,cc;codex;pi
+ht_tb4,opus55,63,3,0.0034433526497017,0.0038810959353595,0.0011877766979806,-0.0031914000167968,cc;codex;pi
+ht_tb4,sol,63,3,0.0040732342319644,0.0041366041366041,0.0010677992537403,-0.0036953052826068,cc;codex;pi
+ht_tb4,sonnet,63,3,-0.0014697236919459,-0.00044841808974363,-0.00017996616636073,-0.0088603342571597,cc;codex;pi
+greedy,Qwen/Qwen3-32B,471,2,-0.0046461204195798,0.00069923293764821,-0.0016450746255201,-0.0046461204195798,nano-agent;r2e-gym
+greedy,agentica-org/DeepSWE-Preview,471,2,-0.0014287259794177,-0.0013028713468322,-0.00076693442600779,-0.0014287259794177,nano-agent;r2e-gym
+greedy,mistralai/Devstral-2-123B-Instruct-2512,471,2,-0.0067706149900154,-0.005831302363288,-0.0011772959011184,-0.0067706149900154,nano-agent;r2e-gym
+recommended,Qwen/Qwen3-32B,453,2,-0.00025364384603015,0.00012676930410715,-0.00019896788152567,-0.00025364384603015,nano-agent;r2e-gym
+recommended,agentica-org/DeepSWE-Preview,453,2,0.0044269500850353,0.002960050465596,0.00038693478356212,0.0044269500850353,nano-agent;r2e-gym
+recommended,mistralai/Devstral-2-123B-Instruct-2512,453,2,-0.012335716269754,-0.0066621838332203,-0.0013710290484335,-0.012335716269754,nano-agent;r2e-gym
+ripple_deep,ricursiveAI/Ripple-65B-Preview,108,21,-0.0028235705576236,-0.00297913502383,-0.00038501997735537,-0.022922382258802,antigravity;claude-code;cline;codex;copilot-cli;deepseek-harness;fx;grok-build;hermes;kimi-code;mini-swe-agent;mistral-vibe;oh-my-pi;openclaw;opencode;openhands-sdk;oppi;pi;qwen-code;reasonix;zcode
+deepseek-ai_low_deep,deepseek-ai/DeepSeek-V4.1-Flash,108,29,0.0017789428575933,0.0010265978896247,0.0014937967524174,-3.1265649835619e-05,antigravity;bionic;claude-code;cline;codex;copilot-cli;crush;deepseek-harness;freehand;freehand-013;fx;goose;grok-build;hermes;kimi-code;mini-swe-agent;minimax-code;mistral-vibe;oh-my-pi;openclaw;opencode;openhands-sdk;oppi;pi;prime-agent;qwen-code;reasonix;rlm;zcode
+zai-org_low_deep,zai-org/GLM-5.3-Flash,108,29,0.0039548800457697,0.0032543246602544,0.0020158442971342,0.026687968238894,antigravity;bionic;claude-code;cline;codex;copilot-cli;crush;deepseek-harness;freehand;freehand-013;fx;goose;grok-build;hermes;kimi-code;mini-swe-agent;minimax-code;mistral-vibe;oh-my-pi;openclaw;opencode;openhands-sdk;oppi;pi;prime-agent;qwen-code;reasonix;rlm;zcode
+ripple_tb,ricursiveAI/Ripple-65B-Preview,87,21,0.01194009818663,0.012096676796549,0.0063893426799141,0.013378684044733,antigravity;claude-code;cline;codex;copilot-cli;deepseek-harness;fx;grok-build;hermes;kimi-code;mini-swe-agent;mistral-vibe;oh-my-pi;openclaw;opencode;openhands-sdk;oppi;pi;qwen-code;reasonix;zcode
+deepseek-ai_low_tb,deepseek-ai/DeepSeek-V4.1-Flash,87,29,0.013384199789956,0.012240943796448,0.0072081603851393,0.026307569672683,antigravity;bionic;claude-code;cline;codex;copilot-cli;crush;deepseek-harness;freehand;freehand-013;fx;goose;grok-build;hermes;kimi-code;mini-swe-agent;minimax-code;mistral-vibe;oh-my-pi;openclaw;opencode;openhands-sdk;oppi;pi;prime-agent;qwen-code;reasonix;rlm;zcode
+zai-org_low_tb,zai-org/GLM-5.3-Flash,87,29,0.0099366615316427,0.0086541051761028,0.0065187666281738,0.025373952116996,antigravity;bionic;claude-code;cline;codex;copilot-cli;crush;deepseek-harness;freehand;freehand-013;fx;goose;grok-build;hermes;kimi-code;mini-swe-agent;minimax-code;mistral-vibe;oh-my-pi;openclaw;opencode;openhands-sdk;oppi;pi;prime-agent;qwen-code;reasonix;rlm;zcode
+Li_ALE-CLI,Claude Opus 5,99,4,0.013530997173549,0.013475723306781,0.0079715376528828,0.01493422230655,DSH;OpenHands;PI;openJiuwen
+Li_ALE-CLI,DeepSeek V4 Pro,99,4,0.010435540157044,0.0096332596630617,0.0084266304641822,0.018090894766068,DSH;OpenHands;PI;openJiuwen
+Li_ALE-CLI,GLM-5.3,99,4,0.01025689816298,0.0087854011268015,0.0058929988507602,-0.013076831931639,DSH;OpenHands;PI;openJiuwen
+Li_ALE-CLI,GPT-6 Astra,99,4,0.0084323871046254,0.0079891380332483,0.0070249050132656,0.0057058211884835,DSH;OpenHands;PI;openJiuwen
+Li_ALE-CLI,Kimi K3,99,4,0.005677384263223,0.00473716449833,0.0076719473375794,-0.01001777986437,DSH;OpenHands;PI;openJiuwen
+Li_ALE-CLI_verified,Claude Opus 5,77,4,0.019763434196509,0.020488787623197,0.0077640688916087,0.04397431201475,DSH;OpenHands;PI;openJiuwen
+Li_ALE-CLI_verified,DeepSeek V4 Pro,77,4,0.012889176473697,0.012536196177242,0.0068851173923211,0.024249360803763,DSH;OpenHands;PI;openJiuwen
+Li_ALE-CLI_verified,GLM-5.3,77,4,0.011201635591914,0.011081356143685,0.0045911541843542,-0.0067451985723753,DSH;OpenHands;PI;openJiuwen
+Li_ALE-CLI_verified,GPT-6 Astra,77,4,0.0055426430315384,0.0069529065106789,0.0032226367481579,0.0065195283678342,DSH;OpenHands;PI;openJiuwen
+Li_ALE-CLI_verified,Kimi K3,77,4,0.0046647139300306,0.0053258323391473,0.0050207197977861,-0.0014461069907681,DSH;OpenHands;PI;openJiuwen
+Li_TUA-Bench,Claude Opus 5,120,4,0.011490466787129,0.011897114884772,0.0062048592919297,0.021810769451737,DSH;OpenHands;PI;openJiuwen
+Li_TUA-Bench,DeepSeek V4 Pro,120,4,0.015783941447323,0.013020808227423,0.0058268700352122,0.024191628395615,DSH;OpenHands;PI;openJiuwen
+Li_TUA-Bench,GLM-5.3,120,4,0.010491779322126,0.0099463708519801,0.0056755540638036,0.012758016022443,DSH;OpenHands;PI;openJiuwen
+Li_TUA-Bench,GPT-6 Astra,120,4,0.0092926951062753,0.010047723912027,0.0058269030547999,0.014358973802788,DSH;OpenHands;PI;openJiuwen
+Li_TUA-Bench,Kimi K3,120,4,0.0031541863945151,0.0046796775864007,0.0032057975633765,0.0025127379890326,DSH;OpenHands;PI;openJiuwen
+Li_TUA-Bench_verified,Claude Opus 5,109,4,0.014972821413411,0.017342010336975,0.0078668044728707,0.027792758494301,DSH;OpenHands;PI;openJiuwen
+Li_TUA-Bench_verified,DeepSeek V4 Pro,109,4,0.018553490483481,0.016488082572267,0.0069717622969577,0.028290845668045,DSH;OpenHands;PI;openJiuwen
+Li_TUA-Bench_verified,GLM-5.3,109,4,0.009221432613599,0.0083818980423911,0.0056847882808218,0.014535023034194,DSH;OpenHands;PI;openJiuwen
+Li_TUA-Bench_verified,GPT-6 Astra,109,4,0.008732178653266,0.0094879346183033,0.0059125945276222,0.014314576018557,DSH;OpenHands;PI;openJiuwen
+Li_TUA-Bench_verified,Kimi K3,109,4,0.0019414920059857,0.0051564896449299,0.0029616709608753,0.0010221817903411,DSH;OpenHands;PI;openJiuwen
+Li_Terminal-Bench 4,Claude Opus 5,63,4,0.0090073066263542,0.0060523816664168,0.0038475266649869,0.020072226421433,DSH;OpenHands;PI;openJiuwen
+Li_Terminal-Bench 4,DeepSeek V4 Pro,63,4,0.0093012513647434,0.0062610229276896,0.0030864197530864,0.017174771143025,DSH;OpenHands;PI;openJiuwen
+Li_Terminal-Bench 4,GLM-5.3,63,4,-0.0011337868480725,-0.0067402174545031,0.00019946250104976,-0.019715293524817,DSH;OpenHands;PI;openJiuwen
+Li_Terminal-Bench 4,GPT-6 Astra,63,4,0.0035273368606702,0.011255983875032,0.0016586881666246,0.0095112118921643,DSH;OpenHands;PI;openJiuwen
+Li_Terminal-Bench 4,Kimi K3,63,4,-0.0017846644830772,-0.0012575630996684,0.00020471151423532,-0.010393046107332,DSH;OpenHands;PI;openJiuwen
+Li_Terminal-Bench 4_verified,Claude Opus 5,50,4,0.0073666666666666,0.0044006734006734,0.0031333333333333,0.024066666666667,DSH;OpenHands;PI;openJiuwen
+Li_Terminal-Bench 4_verified,DeepSeek V4 Pro,50,4,0.0086,0.0060606060606061,0.0030166666666667,0.019766666666667,DSH;OpenHands;PI;openJiuwen
+Li_Terminal-Bench 4_verified,GLM-5.3,50,4,-0.0056666666666667,-0.0085714285714286,-0.0019333333333334,-0.0172,DSH;OpenHands;PI;openJiuwen
+Li_Terminal-Bench 4_verified,GPT-6 Astra,50,4,-0.0073666666666666,-0.00066239316239314,-0.0023166666666666,-0.004,DSH;OpenHands;PI;openJiuwen
+Li_Terminal-Bench 4_verified,Kimi K3,50,4,-0.002,-0.001989417989418,-0.00013333333333336,-0.0086666666666667,DSH;OpenHands;PI;openJiuwen
+HM_corebench_hard,claude-opus-4-1,45,2,0.00024691358024692,0.013086419753086,0.00072016460905353,0.00024691358024692,CORE-Agent;Claude Code
+HM_corebench_hard,claude-opus-4-5,45,2,0.015308641975309,0.0098575498575499,0.01238683127572,0.015308641975309,CORE-Agent;Claude Code
+HM_corebench_hard,claude-sonnet-4,45,2,0.0081481481481482,0.014401709401709,-0.0033539094650206,0.0081481481481482,CORE-Agent;Claude Code
+HM_corebench_hard,claude-sonnet-4-5,45,2,0.027654320987654,0.023386243386243,0.011358024691358,0.027654320987654,CORE-Agent;Claude Code
+HM_corebench_hard,claude-opus-4-1,45,2,0.043703703703704,0.024938271604938,0.0052184235517569,0.043703703703704,CORE-Agent;HAL Generalist Agent
+HM_corebench_hard,claude-opus-4-5,45,2,0.0098765432098765,-0.003052503052503,0.00040360873694204,0.0098765432098765,CORE-Agent;HAL Generalist Agent
+HM_corebench_hard,claude-sonnet-3-7,45,2,0.014197530864198,0.0082304526748971,0.0042497625830959,0.014197530864198,CORE-Agent;HAL Generalist Agent
+HM_corebench_hard,claude-sonnet-4-5,45,2,0.02,0.033012345679012,0.0017236467236467,0.02,CORE-Agent;HAL Generalist Agent
+HM_corebench_hard,deepseek-r1,45,2,-0.015802469135802,-0.0060185185185185,-0.0062559354226021,-0.015802469135802,CORE-Agent;HAL Generalist Agent
+HM_corebench_hard,deepseek-v3,45,2,0.037777777777778,0.005050505050505,0.0066856600189933,0.037777777777778,CORE-Agent;HAL Generalist Agent
+HM_corebench_hard,gemini-2-0-flash,45,2,-0.0049382716049383,-0.020987654320988,0.0021130104463438,-0.0049382716049383,CORE-Agent;HAL Generalist Agent
+HM_corebench_hard,gemini-2-5-pro-preview-03-25,45,2,0.055308641975309,0.020061728395062,0.0097056030389363,0.055308641975309,CORE-Agent;HAL Generalist Agent
+HM_corebench_hard,gemini-3-pro-preview,45,2,-0.04320987654321,-0.049777777777778,-0.0093399810066477,-0.04320987654321,CORE-Agent;HAL Generalist Agent
+HM_corebench_hard,gpt-4-1,45,2,0.032098765432099,-0.0045173961840629,0.0084662867996201,0.032098765432099,CORE-Agent;HAL Generalist Agent
+HM_corebench_hard,gpt-5,45,2,0.013333333333333,-0.0029461279461279,0.0046913580246913,0.013333333333333,CORE-Agent;HAL Generalist Agent
+HM_corebench_hard,gpt-oss-120b,45,2,0.017530864197531,0.0125,0.0014363722697056,0.017530864197531,CORE-Agent;HAL Generalist Agent
+HM_corebench_hard,o3,45,2,0.016049382716049,-0.0018518518518518,-0.00023741690408358,0.016049382716049,CORE-Agent;HAL Generalist Agent
+HM_corebench_hard,o4-mini,45,2,-0.018148148148148,-0.023722222222222,0.0006172839506173,-0.018148148148148,CORE-Agent;HAL Generalist Agent
+HM_corebench_hard,claude-opus-4-1,45,2,0.033086419753086,0.02636684303351,0.014043209876543,0.033086419753086,Claude Code;HAL Generalist Agent
+HM_corebench_hard,claude-opus-4-5,45,2,0.072592592592593,0.051706349206349,0.026851851851852,0.072592592592593,Claude Code;HAL Generalist Agent
+HM_corebench_hard,claude-sonnet-4-5,45,2,0.061481481481481,0.036984126984127,0.031265432098765,0.061481481481481,Claude Code;HAL Generalist Agent
+HM_corebench_v1.1,claude-opus-4-5,39,2,0.08974358974359,0.053525641025641,0.044871794871795,0.08974358974359,CORE-Agent;OpenCode
+HM_corebench_v1.1,claude-opus-4-6,39,2,0.074293228139382,0.065384615384615,0.040598290598291,0.074293228139382,CORE-Agent;OpenCode
+HM_corebench_v1.1,gpt-5-4,39,2,0.034188034188034,0.032051282051282,0.021367521367521,0.034188034188034,CORE-Agent;OpenCode
+HM_gaia,claude-opus-4,165,2,0.003030303030303,-0.00032314161513489,0.00052020202020203,0.003030303030303,HAL Generalist Agent;HF Open Deep Research
+HM_gaia,claude-opus-4-1,165,2,0.017906336088154,0.018097602121064,0.010757575757576,0.017906336088154,HAL Generalist Agent;HF Open Deep Research
+HM_gaia,claude-sonnet-3-7,165,2,-0.014949494949495,-0.02269144648455,0.0036244260789716,-0.014949494949495,HAL Generalist Agent;HF Open Deep Research
+HM_gaia,claude-sonnet-4-5,165,2,0.045316804407714,0.037664061695069,0.010902203856749,0.045316804407714,HAL Generalist Agent;HF Open Deep Research
+HM_gaia,deepseek-r1,165,2,0.0090358126721763,0.0073617123617124,0.0064876033057851,0.0090358126721763,HAL Generalist Agent;HF Open Deep Research
+HM_gaia,deepseek-v3,165,2,0.01208448117539,0.0051805114753465,0.0061331496786042,0.01208448117539,HAL Generalist Agent;HF Open Deep Research
+HM_gaia,gemini-2-0-flash,165,2,0.0006060606060606,0.00092206605831093,0.0021919191919192,0.0006060606060606,HAL Generalist Agent;HF Open Deep Research
+HM_gaia,gpt-4-1,165,2,-0.010413223140496,-0.0070198772713279,0.0027318640955004,-0.010413223140496,HAL Generalist Agent;HF Open Deep Research
+HM_gaia,o3,165,2,-0.015831037649219,-0.0067716385885033,-0.0037291092745638,-0.015831037649219,HAL Generalist Agent;HF Open Deep Research
+HM_gaia,o3-mini,165,2,0.030082644628099,0.025030824665713,0.013371900826446,0.030082644628099,HAL Generalist Agent;HF Open Deep Research
+HM_gaia,o4-mini,165,2,-0.020716253443526,-0.021103129553604,-0.00039118457300285,-0.020716253443526,HAL Generalist Agent;HF Open Deep Research
+HM_harness_bench,claude-opus-4-6,106,2,-0.004796907262371,-0.0052523349056604,0.0011874568906067,-0.004796907262371,hermes;moltis-local
+HM_harness_bench,claude-sonnet-4-6,106,2,-0.0045141286934853,-0.0069332471089471,0.00047583342966489,-0.0045141286934853,hermes;moltis-local
+HM_harness_bench,deepseek-v4-flash,106,2,0.010028350836597,0.0051196991957933,3.5342329374919e-05,0.010028350836597,hermes;moltis-local
+HM_harness_bench,gemini-3-1-pro,106,2,0.011622783908864,0.0085919867475292,0.0022916700703097,0.011622783908864,hermes;moltis-local
+HM_harness_bench,glm-5-1,106,2,0.0044461863652545,0.0015419672336381,0.0013723783076082,0.0044461863652545,hermes;moltis-local
+HM_harness_bench,gpt-5-4,106,2,0.013743071377714,0.014467085397795,0.002341551687179,0.013743071377714,hermes;moltis-local
+HM_harness_bench,kimi-k2-5,106,2,0.013878203987184,0.012081255255489,0.0020277919127294,0.013878203987184,hermes;moltis-local
+HM_harness_bench,qwen-3-6-plus,106,2,0.015267684229263,0.011581888388424,0.0027866527654732,0.015267684229263,hermes;moltis-local
+HM_harness_bench,claude-opus-4-6,106,2,0.012202616589534,0.012891410724597,0.0023953576012054,0.012202616589534,hermes;nanobot
+HM_harness_bench,claude-sonnet-4-6,106,2,0.027010524207903,0.027272953041397,0.0016567991995118,0.027010524207903,hermes;nanobot
+HM_harness_bench,deepseek-v4-flash,106,2,0.013013358846565,0.016124823368455,0.00064526038104565,0.013013358846565,hermes;nanobot
+HM_harness_bench,gemini-3-1-pro,106,2,0.0061135991456034,0.0044216490224537,0.00085391306120637,0.0061135991456034,hermes;nanobot
+HM_harness_bench,glm-5-1,106,2,-0.0011327296190816,-0.0017575373427673,0.00070647491888323,-0.0011327296190816,hermes;nanobot
+HM_harness_bench,gpt-5-4,106,2,0.0059459149163403,0.0084425253991292,0.0018495683522352,0.0059459149163403,hermes;nanobot
+HM_harness_bench,kimi-k2-5,106,2,0.0036646760412958,0.0044136202830189,0.0016632321610385,0.0036646760412958,hermes;nanobot
+HM_harness_bench,qwen-3-6-plus,106,2,0.0052468583125667,0.0051254076374095,0.00094594923396744,0.0052468583125667,hermes;nanobot
+HM_harness_bench,claude-opus-4-6,106,2,0.0096241011035956,0.010949318267519,0.0039227501411534,0.0096241011035956,hermes;nullclaw
+HM_harness_bench,claude-sonnet-4-6,106,2,0.02009021003916,0.019354804249758,0.0045633902686898,0.02009021003916,hermes;nullclaw
+HM_harness_bench,gemini-3-1-pro,106,2,0.015719161623354,0.016404071402146,0.0057722296603773,0.015719161623354,hermes;nullclaw
+HM_harness_bench,gpt-5-4,106,2,0.017630491278035,0.018619491959822,0.0051616240403169,0.017630491278035,hermes;nullclaw
+HM_harness_bench,kimi-k2-5,106,2,0.025462998398006,0.022841598808342,0.0056264045860626,0.025462998398006,hermes;nullclaw
+HM_harness_bench,qwen-3-6-plus,106,2,0.0188880250979,0.01495510073901,0.0041142964383233,0.0188880250979,hermes;nullclaw
+HM_harness_bench,claude-opus-4-6,106,2,0.021502411890352,0.025794868653968,0.0025357778025987,0.021502411890352,hermes;openclaw-local
+HM_harness_bench,claude-sonnet-4-6,106,2,0.015653355286579,0.014342264532925,0.004625246354723,0.015653355286579,hermes;openclaw-local
+HM_harness_bench,deepseek-v4-flash,106,2,0.020245518867925,0.01919623309354,0.0055406540611278,0.020245518867925,hermes;openclaw-local
+HM_harness_bench,gemini-3-1-pro,106,2,0.0010384300462798,0.0022677104049965,0.0005615925490241,0.0010384300462798,hermes;openclaw-local
+HM_harness_bench,glm-5-1,106,2,0.025931176575294,0.019994287380908,0.0070739489843658,0.025931176575294,hermes;openclaw-local
+HM_harness_bench,gpt-5-4,106,2,0.0046293787824849,0.0048714280279976,0.002437525700279,0.0046293787824849,hermes;openclaw-local
+HM_harness_bench,qwen-3-6-plus,106,2,0.022433018867925,0.016869368666291,0.0049290635141509,0.022433018867925,hermes;openclaw-local
+HM_harness_bench,claude-opus-4-6,106,2,-0.012965850836597,-0.011519937398991,0.0010966221389794,-0.012965850836597,hermes;zeroclaw-local
+HM_harness_bench,claude-sonnet-4-6,106,2,0.037368195977216,0.03595386416513,0.010849841919278,0.037368195977216,hermes;zeroclaw-local
+HM_harness_bench,deepseek-v4-flash,106,2,0.031904992880029,0.027925099731857,0.0070917053687129,0.031904992880029,hermes;zeroclaw-local
+HM_harness_bench,gemini-3-1-pro,106,2,0.013457831968672,0.014889361393324,0.0054589464325129,0.013457831968672,hermes;zeroclaw-local
+HM_harness_bench,glm-5-1,106,2,0.012074590601638,0.0075663295304958,0.0057646411610005,0.012074590601638,hermes;zeroclaw-local
+HM_harness_bench,gpt-5-4,106,2,0.035171226415094,0.034700879499532,0.010412086927224,0.035171226415094,hermes;zeroclaw-local
+HM_harness_bench,kimi-k2-5,106,2,0.0098571288714845,0.0094148789991797,0.0058133551649673,0.0098571288714845,hermes;zeroclaw-local
+HM_harness_bench,qwen-3-6-plus,106,2,0.01538501245995,0.014814272420887,0.00071817637072176,0.01538501245995,hermes;zeroclaw-local
+HM_harness_bench,claude-opus-4-6,106,2,0.026237958348167,0.024495596725981,0.0030708926170982,0.026237958348167,moltis-local;nanobot
+HM_harness_bench,claude-sonnet-4-6,106,2,0.00036089355642575,-0.00051121417636936,0.0023728938010476,0.00036089355642575,moltis-local;nanobot
+HM_harness_bench,deepseek-v4-flash,106,2,0.010904659131363,0.0087526056364005,0.0017695014647435,0.010904659131363,moltis-local;nanobot
+HM_harness_bench,gemini-3-1-pro,106,2,0.0055616278034888,0.0057014608347627,0.0010978177027285,0.0055616278034888,moltis-local;nanobot
+HM_harness_bench,glm-5-1,106,2,0.0032457102171591,0.00096224479922594,0.0013026535256575,0.0032457102171591,moltis-local;nanobot
+HM_harness_bench,gpt-5-4,106,2,0.0057216758632965,0.0074012978510303,0.0014147205039288,0.0057216758632965,moltis-local;nanobot
+HM_harness_bench,kimi-k2-5,106,2,-0.001797730509078,-0.0019115234035765,0.0013414386374155,-0.001797730509078,moltis-local;nanobot
+HM_harness_bench,qwen-3-6-plus,106,2,0.018695834816661,0.016418988707833,0.0025148280681357,0.018695834816661,moltis-local;nanobot
+HM_harness_bench,claude-opus-4-6,106,2,-0.0075813501245995,-0.0067500850957219,0.0025090250183339,-0.0075813501245995,moltis-local;nullclaw
+HM_harness_bench,claude-sonnet-4-6,106,2,-0.016272588109648,-0.010343709262436,0.0035345851600213,-0.016272588109648,moltis-local;nullclaw
+HM_harness_bench,gemini-3-1-pro,106,2,0.009865970986116,0.010644227313567,0.0045700950320399,0.009865970986116,moltis-local;nullclaw
+HM_harness_bench,gpt-5-4,106,2,0.01693078497686,0.016081165940977,0.0064046895539338,0.01693078497686,moltis-local;nullclaw
+HM_harness_bench,kimi-k2-5,106,2,0.027269535421858,0.026972652039045,0.0074300686320756,0.027269535421858,moltis-local;nullclaw
+HM_harness_bench,qwen-3-6-plus,106,2,0.022660849056604,0.028898064429142,0.0081705985646137,0.022660849056604,moltis-local;nullclaw
+HM_harness_bench,claude-opus-4-6,106,2,0.0012559585261659,-0.0014323616271775,0.0014467789825857,0.0012559585261659,moltis-local;openclaw-local
+HM_harness_bench,claude-sonnet-4-6,106,2,0.015794304022784,0.010468458466397,0.0054425902939953,0.015794304022784,moltis-local;openclaw-local
+HM_harness_bench,deepseek-v4-flash,106,2,0.017335813456746,0.01501694250373,0.0062380738646612,0.017335813456746,moltis-local;openclaw-local
+HM_harness_bench,gemini-3-1-pro,106,2,0.0066276521893912,0.0074747789945903,0.001342970927673,0.0066276521893912,moltis-local;openclaw-local
+HM_harness_bench,glm-5-1,106,2,0.046071226415094,0.040631686511633,0.010591784787736,0.046071226415094,moltis-local;openclaw-local
+HM_harness_bench,gpt-5-4,106,2,0.012487388750445,0.0092506994096388,0.0040050987284918,0.012487388750445,moltis-local;openclaw-local
+HM_harness_bench,qwen-3-6-plus,106,2,0.029253252936988,0.025860601295979,0.0093005001026462,0.029253252936988,moltis-local;openclaw-local
+HM_harness_bench,claude-opus-4-6,106,2,-0.0047729352082592,-0.011802165880503,0.0011786146354829,-0.0047729352082592,moltis-local;zeroclaw-local
+HM_harness_bench,claude-sonnet-4-6,106,2,0.036655411178355,0.033855313834375,0.012207944283171,0.036655411178355,moltis-local;zeroclaw-local
+HM_harness_bench,deepseek-v4-flash,106,2,0.037799590601638,0.042870362611821,0.0070905006293547,0.037799590601638,moltis-local;zeroclaw-local
+HM_harness_bench,gemini-3-1-pro,106,2,0.021810751156995,0.02340539406772,0.0059896530023394,0.021810751156995,moltis-local;zeroclaw-local
+HM_harness_bench,glm-5-1,106,2,0.019801601993592,0.017387091102072,0.0064205575171641,0.019801601993592,moltis-local;zeroclaw-local
+HM_harness_bench,gpt-5-4,106,2,0.037426490744037,0.037854152329046,0.011205713532014,0.037426490744037,moltis-local;zeroclaw-local
+HM_harness_bench,kimi-k2-5,106,2,0.019702727839089,0.019709541334097,0.0072831216637847,0.019702727839089,moltis-local;zeroclaw-local
+HM_harness_bench,qwen-3-6-plus,106,2,0.012552095941616,0.015065378451794,0.0023017108374866,0.012552095941616,moltis-local;zeroclaw-local
+HM_harness_bench,claude-opus-4-6,106,2,0.019161334104664,0.016351945373937,0.0062183614333393,0.019161334104664,nanobot;nullclaw
+HM_harness_bench,claude-sonnet-4-6,106,2,0.019677420790317,0.019723137486127,0.0032068017244571,0.019677420790317,nanobot;nullclaw
+HM_harness_bench,gemini-3-1-pro,106,2,0.014849830900676,0.017090555377892,0.0042544646429333,0.014849830900676,nanobot;nullclaw
+HM_harness_bench,gpt-5-4,106,2,0.021605869526522,0.021714240246814,0.0061256591709684,0.021605869526522,nanobot;nullclaw
+HM_harness_bench,kimi-k2-5,106,2,0.027484781060876,0.027537813638843,0.0074928238076719,0.027484781060876,nanobot;nullclaw
+HM_harness_bench,qwen-3-6-plus,106,2,0.014924065503738,0.013465861921098,0.0052792139005874,0.014924065503738,nanobot;nullclaw
+HM_harness_bench,claude-opus-4-6,106,2,0.0032942150231399,0.0079243564813746,0.00065738394921075,0.0032942150231399,nanobot;openclaw-local
+HM_harness_bench,claude-sonnet-4-6,106,2,-0.0026711107155571,-0.0035889165430439,0.0024478886691585,-0.0026711107155571,nanobot;openclaw-local
+HM_harness_bench,deepseek-v4-flash,106,2,0.03280311498754,0.030528209661223,0.0064345612204819,0.03280311498754,nanobot;openclaw-local
+HM_harness_bench,gemini-3-1-pro,106,2,0.0071092693129228,0.0050081193334967,0.0016895870682037,0.0071092693129228,nanobot;openclaw-local
+HM_harness_bench,glm-5-1,106,2,0.014011325204699,0.0091976683692454,0.0055968545462502,0.014011325204699,nanobot;openclaw-local
+HM_harness_bench,gpt-5-4,106,2,0.0073472766108935,0.0063281432105661,0.0040326998043488,0.0073472766108935,nanobot;openclaw-local
+HM_harness_bench,qwen-3-6-plus,106,2,0.017860724457102,0.01190958482067,0.0056921279647264,0.017860724457102,nanobot;openclaw-local
+HM_harness_bench,claude-opus-4-6,106,2,0.0040485048059807,0.0045152535377358,0.0024513182666685,0.0040485048059807,nanobot;zeroclaw-local
+HM_harness_bench,claude-sonnet-4-6,106,2,0.021628284086864,0.023567679608128,0.0068055587532421,0.021628284086864,nanobot;zeroclaw-local
+HM_harness_bench,deepseek-v4-flash,106,2,0.027574225703097,0.030366096518897,0.0065648116670904,0.027574225703097,nanobot;zeroclaw-local
+HM_harness_bench,gemini-3-1-pro,106,2,0.023240441438234,0.020565919811321,0.005566307899227,0.023240441438234,nanobot;zeroclaw-local
+HM_harness_bench,glm-5-1,106,2,0.0052923104307582,0.0052687950882892,0.0045230006083763,0.0052923104307582,nanobot;zeroclaw-local
+HM_harness_bench,gpt-5-4,106,2,0.019777518689925,0.018813097815293,0.0067806723363678,0.019777518689925,nanobot;zeroclaw-local
+HM_harness_bench,kimi-k2-5,106,2,0.0042458303666786,0.0034119434843485,0.004410573165209,0.0042458303666786,nanobot;zeroclaw-local
+HM_harness_bench,qwen-3-6-plus,106,2,0.0061315503737984,0.0081451952610794,-7.6028904287146e-05,0.0061315503737984,nanobot;zeroclaw-local
+HM_harness_bench,claude-opus-4-6,106,2,0.0026877358490566,0.0025435534591195,-0.00049682136280708,0.0026877358490566,nullclaw;openclaw-local
+HM_harness_bench,claude-sonnet-4-6,106,2,0.020200471698113,0.019352604567277,0.00024942076061316,0.020200471698113,nullclaw;openclaw-local
+HM_harness_bench,gemini-3-1-pro,106,2,0.015929196333215,0.015985343665768,0.0035922435656594,0.015929196333215,nullclaw;openclaw-local
+HM_harness_bench,gpt-5-4,106,2,0.0071202251690993,0.0046812761304923,0.0036763384977974,0.0071202251690993,nullclaw;openclaw-local
+HM_harness_bench,qwen-3-6-plus,106,2,0.023510043609826,0.021880183129856,0.0035075877430803,0.023510043609826,nullclaw;openclaw-local
+HM_harness_bench,claude-opus-4-6,106,2,0.039374007653969,0.035221135468305,0.0043019534339623,0.039374007653969,nullclaw;zeroclaw-local
+HM_harness_bench,claude-sonnet-4-6,106,2,0.028914916340335,0.025974176500284,0.007625945487362,0.028914916340335,nullclaw;zeroclaw-local
+HM_harness_bench,gemini-3-1-pro,106,2,0.018086997152011,0.020090659995417,0.0059947055877536,0.018086997152011,nullclaw;zeroclaw-local
+HM_harness_bench,gpt-5-4,106,2,0.026545474368102,0.023393413483663,0.0062896833378427,0.026545474368102,nullclaw;zeroclaw-local
+HM_harness_bench,kimi-k2-5,106,2,0.011387815948736,0.010180374239299,0.0037369334578142,0.011387815948736,nullclaw;zeroclaw-local
+HM_harness_bench,qwen-3-6-plus,106,2,0.0032834238163047,0.0059216979333074,0.00085543445051619,0.0032834238163047,nullclaw;zeroclaw-local
+HM_harness_bench,claude-opus-4-6,106,2,-0.0004568707725169,0.0089447968765848,-0.0026226633388217,-0.0004568707725169,openclaw-local;zeroclaw-local
+HM_harness_bench,claude-sonnet-4-6,106,2,0.021678208437166,0.016631684284202,0.0081732707422569,0.021678208437166,openclaw-local;zeroclaw-local
+HM_harness_bench,deepseek-v4-flash,106,2,0.032034509611962,0.029076559130728,0.0089746648322356,0.032034509611962,openclaw-local;zeroclaw-local
+HM_harness_bench,gemini-3-1-pro,106,2,0.013310662157351,0.011144911562578,0.0089562768096594,0.013310662157351,openclaw-local;zeroclaw-local
+HM_harness_bench,glm-5-1,106,2,0.035087397650409,0.031842810020655,0.010920688732942,0.035087397650409,openclaw-local;zeroclaw-local
+HM_harness_bench,gpt-5-4,106,2,0.030309166963332,0.028921599881102,0.014975889558117,0.030309166963332,openclaw-local;zeroclaw-local
+HM_harness_bench,qwen-3-6-plus,106,2,0.023862059451762,0.021146888195747,0.0054859326852676,0.023862059451762,openclaw-local;zeroclaw-local
+HM_online_mind2web,claude-sonnet-3-7,300,2,0.044383333333333,0.045597572362278,0.022911904761905,0.044383333333333,Browser-Use;SeeAct
+HM_online_mind2web,claude-sonnet-4,300,2,0.053288888888889,0.056175963858665,0.02708253968254,0.053288888888889,Browser-Use;SeeAct
+HM_online_mind2web,gemini-2-0-flash,300,2,0.046316666666667,0.045323040324722,0.023007142857143,0.046316666666667,Browser-Use;SeeAct
+HM_online_mind2web,gemini-2-5-pro-preview-03-25,300,2,0.096666666666667,0.094362778331672,0.038409523809524,0.096666666666667,Browser-Use;SeeAct
+HM_online_mind2web,gpt-4-1,300,2,0.0451,0.042211576588588,0.0234,0.0451,Browser-Use;SeeAct
+HM_online_mind2web,gpt-5,300,2,0.0699,0.062952182793732,0.03092380952381,0.0699,Browser-Use;SeeAct
+HM_online_mind2web,o3,300,2,0.075,0.068260295157299,0.031428571428571,0.075,Browser-Use;SeeAct
+HM_online_mind2web,o4-mini,300,2,0.088666666666667,0.082849040055172,0.035933333333333,0.088666666666667,Browser-Use;SeeAct
+HM_scicode,claude-sonnet-3-7,65,2,0.011538461538462,0.0076923076923077,0.0025180802103879,0.011538461538462,HAL Generalist Agent;SciCode Tool Calling Agent
+HM_scicode,deepseek-r1,65,2,0,0,0,0,HAL Generalist Agent;SciCode Tool Calling Agent
+HM_scicode,deepseek-v3,65,2,0,0,0,0,HAL Generalist Agent;SciCode Tool Calling Agent
+HM_scicode,gemini-2-0-flash,65,2,0.0074556213017751,0,0.0029092702169625,0.0074556213017751,HAL Generalist Agent;SciCode Tool Calling Agent
+HM_scicode,gpt-4-1,65,2,0.0076923076923077,0.00012210012210012,0.002991452991453,0.0076923076923077,HAL Generalist Agent;SciCode Tool Calling Agent
+HM_scicode,o3,65,2,0.022721893491124,0.019230769230769,0.0041452991452991,0.022721893491124,HAL Generalist Agent;SciCode Tool Calling Agent
+HM_scicode,o4-mini,65,2,0.0099408284023669,0.0075721153846154,0.0025049309664694,0.0099408284023669,HAL Generalist Agent;SciCode Tool Calling Agent
+HM_scicode,claude-sonnet-3-7,65,2,0.00094674556213018,0.00062034739454094,0.00027777777777778,0.00094674556213018,HAL Generalist Agent;SciCode Zero Shot Agent
+HM_scicode,deepseek-r1,65,2,0,0,0,0,HAL Generalist Agent;SciCode Zero Shot Agent
+HM_scicode,deepseek-v3,65,2,0.006508875739645,0.0052648171500631,0.0016995397764629,0.006508875739645,HAL Generalist Agent;SciCode Zero Shot Agent
+HM_scicode,gemini-2-0-flash,65,2,-0.00059171597633136,-0.0030769230769231,-0.00013149243918475,-0.00059171597633136,HAL Generalist Agent;SciCode Zero Shot Agent
+HM_scicode,gpt-4-1,65,2,-0.016449704142012,-0.015384615384615,-0.0024128862590401,-0.016449704142012,HAL Generalist Agent;SciCode Zero Shot Agent
+HM_scicode,o3,65,2,0.0038461538461538,0.0073870573870574,-0.00096153846153846,0.0038461538461538,HAL Generalist Agent;SciCode Zero Shot Agent
+HM_scicode,o4-mini,65,2,0.021499013806706,0.021064240419079,0.0031558185404339,0.021499013806706,HAL Generalist Agent;SciCode Zero Shot Agent
+HM_scicode,claude-sonnet-3-7,65,2,0.0047337278106509,-0.0052564102564103,0.00075936883629191,0.0047337278106509,SciCode Tool Calling Agent;SciCode Zero Shot Agent
+HM_scicode,deepseek-r1,65,2,0,0,0,0,SciCode Tool Calling Agent;SciCode Zero Shot Agent
+HM_scicode,deepseek-v3,65,2,-0.016094674556213,-0.0096153846153846,-0.0049342537804076,-0.016094674556213,SciCode Tool Calling Agent;SciCode Zero Shot Agent
+HM_scicode,gemini-2-0-flash,65,2,0,0,0,0,SciCode Tool Calling Agent;SciCode Zero Shot Agent
+HM_scicode,gpt-4-1,65,2,-0.0080473372781065,-0.014880201765448,-0.00082511505588429,-0.0080473372781065,SciCode Tool Calling Agent;SciCode Zero Shot Agent
+HM_scicode,o3,65,2,-0.005207100591716,-0.0068376068376068,-0.0022386587771203,-0.005207100591716,SciCode Tool Calling Agent;SciCode Zero Shot Agent
+HM_scicode,o4-mini,65,2,0.0072189349112426,0.0014571948998179,0.0012623274161736,0.0072189349112426,SciCode Tool Calling Agent;SciCode Zero Shot Agent
+HM_scienceagentbench,claude-sonnet-3-7,102,2,0.049956747404844,0.030496783693715,0.022851787773933,0.049956747404844,HAL Generalist Agent;SAB Self-Debug
+HM_scienceagentbench,deepseek-v3,102,2,0.018166089965398,-0.0022267264677132,0.017607410611303,0.018166089965398,HAL Generalist Agent;SAB Self-Debug
+HM_scienceagentbench,gpt-4-1,102,2,0.029411764705882,0.0059511926942723,0.020184544405998,0.029411764705882,HAL Generalist Agent;SAB Self-Debug
+HM_scienceagentbench,o3,102,2,0.030565167243368,-5.8224647324986e-05,0.018634659746251,0.030565167243368,HAL Generalist Agent;SAB Self-Debug
+HM_scienceagentbench,o4-mini,102,2,-0.0019703960015379,-0.0030265142494245,0.0023969146482122,-0.0019703960015379,HAL Generalist Agent;SAB Self-Debug
+HM_taubench_airline,claude-opus-4-1,50,2,0.0096,0.010913461538462,0.01908,0.0096,HAL Generalist;Taubench ToolCalling
+HM_taubench_airline,claude-sonnet-3-7,50,2,0.0798,0.083166666666667,0.03528,0.0798,HAL Generalist;Taubench ToolCalling
+HM_taubench_airline,gemini-2-0-flash,50,2,0.0674,0.056363636363636,0.03214,0.0674,HAL Generalist;Taubench ToolCalling
+HM_taubench_airline,gpt-4-1,50,2,-0.03,-0.030730158730159,0.0076,-0.03,HAL Generalist;Taubench ToolCalling
+HM_taubench_airline,gpt-5,50,2,0.0158,0.019166666666667,0.01658,0.0158,HAL Generalist;Taubench ToolCalling
+HM_taubench_airline,o4-mini,50,2,0.0732,0.075714285714286,0.04064,0.0732,HAL Generalist;Taubench ToolCalling
+HM_workspace_bench_lite,gemini-3.1-pro,100,2,0.015321275250376,0.0096579556784686,0.0057405936596089,0.015321275250376,Codex;DeepAgent
+HM_workspace_bench_lite,glm-5.1,100,2,0.028429791065447,0.016618214916706,0.004559248370214,0.028429791065447,Codex;DeepAgent
+HM_workspace_bench_lite,gpt-5.4,100,2,0.0054958060923705,-0.0025933020468731,0.0003654138426718,0.0054958060923705,Codex;DeepAgent
+HM_workspace_bench_lite,grok-4.3,100,2,0.016778486688621,0.005373049692773,0.0050355779458399,0.016778486688621,Codex;DeepAgent
+HM_workspace_bench_lite,minimax-m2.7,100,2,0.019697251794529,0.011067660331122,0.0053434708717275,0.019697251794529,Codex;DeepAgent
+HM_workspace_bench_lite,qwen-3.6-plus,100,2,0.0018798230628105,-0.01892506640385,-0.0014014105120451,0.0018798230628105,Codex;DeepAgent
+HM_workspace_bench_lite,gemini-3.1-pro,100,2,0.0099501617387152,0.012526669984042,0.0081876026369633,0.0099501617387152,Codex;Hermes
+HM_workspace_bench_lite,glm-5.1,100,2,0.024383265262046,0.02151979102254,0.0092054850424222,0.024383265262046,Codex;Hermes
+HM_workspace_bench_lite,gpt-5.4,100,2,-0.0057594094316416,-0.0050093297638552,0.0052657020161375,-0.0057594094316416,Codex;Hermes
+HM_workspace_bench_lite,grok-4.3,100,2,0.0065240832487908,0.012067090887006,0.0039158407570617,0.0065240832487908,Codex;Hermes
+HM_workspace_bench_lite,minimax-m2.7,100,2,0.0044624558971599,0.0035088143858326,0.0067582694690425,0.0044624558971599,Codex;Hermes
+HM_workspace_bench_lite,qwen-3.6-plus,100,2,-0.02151186358196,-0.02089187829369,0.006908015961637,-0.02151186358196,Codex;Hermes
+HM_workspace_bench_lite,gemini-3.1-pro,100,2,0.024049435975288,0.019926935014714,0.0050611579063678,0.024049435975288,Codex;OpenClaw
+HM_workspace_bench_lite,glm-5.1,100,2,0.019362954296704,0.017124319949857,0.0045185277463172,0.019362954296704,Codex;OpenClaw
+HM_workspace_bench_lite,gpt-5.4,100,2,-0.011537718383217,-0.01088000329696,-0.0025435114720174,-0.011537718383217,Codex;OpenClaw
+HM_workspace_bench_lite,grok-4.3,100,2,0.013660631425648,0.014862122033981,0.00040114121339346,0.013660631425648,Codex;OpenClaw
+HM_workspace_bench_lite,minimax-m2.7,100,2,0.013465038495224,0.013752974322828,0.0040476590439493,0.013465038495224,Codex;OpenClaw
+HM_workspace_bench_lite,qwen-3.6-plus,100,2,0.010536504228596,0.011848348078001,0.00046946593298111,0.010536504228596,Codex;OpenClaw
+HM_workspace_bench_lite,gemini-3.1-pro,100,2,0.016400072249388,0.019518475983081,0.0021278854683933,0.016400072249388,DeepAgent;Hermes
+HM_workspace_bench_lite,glm-5.1,100,2,0.0073001738852038,0.0090173766169556,0.00026455977652931,0.0073001738852038,DeepAgent;Hermes
+HM_workspace_bench_lite,gpt-5.4,100,2,0.016708454062287,0.00707866207411,0.0032645053811718,0.016708454062287,DeepAgent;Hermes
+HM_workspace_bench_lite,grok-4.3,100,2,0.035285136496981,0.013350640651845,0.0055048523065843,0.035285136496981,DeepAgent;Hermes
+HM_workspace_bench_lite,kimi-2.5,100,2,-0.0005882500818755,0.0052727628237504,-0.0015591592930186,-0.0005882500818755,DeepAgent;Hermes
+HM_workspace_bench_lite,minimax-m2.7,100,2,0.031409713028422,0.021563994660664,0.0055358921207587,0.031409713028422,DeepAgent;Hermes
+HM_workspace_bench_lite,qwen-3.6-plus,100,2,-0.0090021230968894,-0.023867766015088,0.00071439398092766,-0.0090021230968894,DeepAgent;Hermes
+HM_workspace_bench_lite,gemini-3.1-pro,100,2,-0.0051563705481656,-0.0073395431752621,0.0023608432087921,-0.0051563705481656,DeepAgent;OpenClaw
+HM_workspace_bench_lite,glm-5.1,100,2,0.013323597804823,0.01161330586267,0.0057800699050052,0.013323597804823,DeepAgent;OpenClaw
+HM_workspace_bench_lite,gpt-5.4,100,2,0.024183200406136,0.010744392998176,0.006009395189772,0.024183200406136,DeepAgent;OpenClaw
+HM_workspace_bench_lite,grok-4.3,100,2,0.051699524655285,0.024490124614675,0.0082009663879103,0.051699524655285,DeepAgent;OpenClaw
+HM_workspace_bench_lite,kimi-2.5,100,2,-0.00044265777584764,-0.0091265795655466,0.0024635860021828,-0.00044265777584764,DeepAgent;OpenClaw
+HM_workspace_bench_lite,minimax-m2.7,100,2,-0.013000714143965,-0.017986212316932,-0.0019623303171203,-0.013000714143965,DeepAgent;OpenClaw
+HM_workspace_bench_lite,qwen-3.6-plus,100,2,0.010231289221681,0.0034928170276517,0.0010386314206929,0.010231289221681,DeepAgent;OpenClaw
+HM_workspace_bench_lite,gemini-3.1-pro,100,2,0.031302438132062,0.026416625262612,0.005332500428697,0.031302438132062,Hermes;OpenClaw
+HM_workspace_bench_lite,glm-5.1,100,2,0.026760449748947,0.02842409694405,0.0071583860603022,0.026760449748947,Hermes;OpenClaw
+HM_workspace_bench_lite,gpt-5.4,100,2,0.027593081676445,0.02423909613759,0.006333805222622,0.027593081676445,Hermes;OpenClaw
+HM_workspace_bench_lite,grok-4.3,100,2,0.021508521604299,0.023599513245749,0.0034962999849786,0.021508521604299,Hermes;OpenClaw
+HM_workspace_bench_lite,kimi-2.5,100,2,0.0095503918874084,0.010325001938808,-0.00035691124382162,0.0095503918874084,Hermes;OpenClaw
+HM_workspace_bench_lite,minimax-m2.7,100,2,0.0060500301895947,0.0040094969792167,0.00037260735855711,0.0060500301895947,Hermes;OpenClaw
+HM_workspace_bench_lite,qwen-3.6-plus,100,2,0.0068392447230721,0.0065121957890762,0.0017978417924141,0.0068392447230721,Hermes;OpenClaw

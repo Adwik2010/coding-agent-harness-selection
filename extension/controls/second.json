@@ -1,0 +1,11 @@
+{
+  "timestamp": "2026-12-26T07:54:00.410020+00:00",
+  "sha256": {
+    "sources.json": "f6ba03c77128a58643d235e3f218ac7a93daef431c32a002a27c4a5fa7c68c4d",
+    "controls/second.md": "708861413189e32b9c4493c1e00b7ec0e57c393159ef3636d28033713b9cc93d",
+    "controls/lock.json": "b7e938514a0396677d2737a36409724773c406ee43122434d870ab39c015378a",
+    "tables/actions.csv": "a11d631a4317a059ac9c1ddb4dd2a7df8ed69f75e9dcd45ce162bf4d6fde3d92",
+    "tables/intervals.csv": "bf56aff045c34e4c60c1fa7f777763f7250a34db8588578106a65f8fbb641758",
+    "tables/quota_summary.csv": "ffe33166274dc2fd09799b5cd139487a91caac3ef7d24b949a287cb3764ff9db"
+  }
+}

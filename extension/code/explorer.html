@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Harness choices · archived pair comparisons</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f7f7f3;color:#192e3e;font:15px/1.5 system-ui,sans-serif}main{max-width:1160px;margin:auto;padding:36px 36px 56px}
+header{border-top:4px solid #12394a;padding-top:14px;display:flex;align-items:center;justify-content:space-between;gap:16px}a{color:#057367;text-decoration-thickness:1px;text-underline-offset:4px}
+.overline,th,label{font-size:11px;color:#526573;text-transform:uppercase;letter-spacing:1px;font-weight:700}.overline{color:#137061}
+h1,h2,p{margin:0}h1{font:clamp(32px,4.3vw,52px)/1.12 Georgia,serif;letter-spacing:-1.4px;margin:18px 0 12px}h2{font:25px/1.15 Georgia,serif}p{max-width:830px}
+section{margin-top:24px}.row,.stats{display:flex;gap:16px;flex-wrap:wrap;align-items:center}.row{background:white;border:1px solid #dbe0df;padding:15px 18px}.row label{display:flex;flex:1;min-width:162px;flex-direction:column;gap:5px}
+select,button{color:inherit;background:#fff;border:1px solid #bdc9ce;padding:8px 9px;font:14px system-ui;border-radius:4px;min-width:0;max-width:100%}button{cursor:pointer;align-self:end}button:hover{background:#eaf3ef}
+.stats{gap:0;margin:16px 0;border-bottom:1px solid #bccbc9;padding-bottom:16px}.stats div{flex:1;min-width:140px;padding:6px 0}.stats strong{display:block;font:32px Georgia,serif;margin-bottom:3px}.stats span{color:#425667;font-size:13px}
+.figure{display:grid;grid-template-columns:1.45fr 1fr;gap:24px;align-items:start}.plot,.detail{min-width:0}svg{display:block;width:100%;height:auto;overflow:visible}svg circle{cursor:pointer;transition:r .15s}svg circle:hover{r:5;opacity:1;stroke:#10253c}svg text{font:12px system-ui;fill:#506273}
+.detail{border-left:1px solid #b5c5c6;padding-left:22px}.detail h2{margin:6px 0 12px;overflow-wrap:anywhere}.gain{font:bold 28px Georgia,serif}
+table{width:100%;border-collapse:collapse;font-size:13px;font-variant-numeric:tabular-nums;margin:12px 0}th{text-align:left}td,th{padding:8px 5px;border-bottom:1px solid #d8dedf}td + td,th + th{text-align:right}
+small,.hint{font-size:12px;color:#516776;line-height:1.5}.note{font-size:14px;color:#425561;border-top:1px solid #bccbc9;padding-top:14px}details{padding-top:16px;font-size:14px}summary{font-weight:650;cursor:pointer}
+@media(max-width:780px){main{padding:18px}.figure{grid-template-columns:1fr}.detail{border-left:0;padding:0}.stats div{min-width:50%}header{align-items:flex-start}.row{gap:10px;padding:12px}}
+</style>
+<main>
+<header><span class="overline">Coding agents &nbsp; / &nbsp; Harness Leaderboard v0.1.24</span><a href="paper/paper.pdf">Read the paper</a></header>
+<h1>Which harness would you choose?</h1>
+<p>Each dot is one of 406 pairs. The donor rule picks whichever harness worked better for the other five models on the same task. The training favorite picks the target model’s better harness on other projects or categories.</p>
+<section class="row"><label>Benchmark<select id="suite"><option value="hub_tb">Terminal-Bench 2.1</option><option value="deep">DeepSWE</option></select></label><label>Target model<select id="model"></select></label><label>First harness<select id="a"></select></label><label>Second harness<select id="b"></select></label><button id="reset">Reset</button></section>
+<div class="stats" id="metrics"></div>
+<section class="figure"><div class="plot"><h2>Assignment and adoption</h2><p class="hint">Right of zero, donors improve task assignment. Above zero, they beat the training favorite. Choose a dot or use the menus.</p>
+<svg id="plot" viewBox="0 0 610 420" role="img" aria-label="Paired gains relative to shuffled usage and the training favorite"></svg>
+<p class="hint" id="hint"></p></div>
+<div class="detail" aria-live="polite"><div class="overline">Selected pair</div><h2 id="pair"></h2><div class="gain" id="gain"></div><div class="hint">Donor rule minus the training favorite</div>
+<table><thead><tr><th>Rule</th><th>Success</th><th>USD / run</th></tr></thead><tbody id="value"></tbody></table>
+<div id="use"></div>
+<table><thead><tr><th>Target</th><th>vs. shuffle</th><th>vs. favorite</th></tr></thead><tbody id="breakdown"></tbody></table>
+</div></section>
+<section class="note"><p><b>Read these as descriptions of this archive.</b> Selecting a pair after examining its score can exaggerate gains. Pairs share tasks and harnesses. Dollar amounts use reported trial prices and exclude collecting histories. A single configuration may have different versions or budgets elsewhere.</p>
+<details><summary>How these numbers are computed</summary><p>The archive supplies three attempts per task, harness and model. Target outcomes are held out by project on DeepSWE and task category on Terminal-Bench. For each pair the training favorite is learned separately inside each of six folds. A tie splits choice probability equally. The shuffle holds each target’s overall harness usage fixed and averages over task assignments. Results average over tasks and selected models. The horizontal reference is panel-wide, so a within-fold mix decomposition uses a slightly different shuffle. Here pp means percentage points. All computation in this page is local.</p><p><a href="tables/explorer.csv">Underlying table</a> · <a href="evidence/sources.md">Source notes</a> · <a href="README.md">Reproduction guide</a></p></details></section>
+</main>
+<script>
+const data=/*PAYLOAD*/null;
+const $=id=>document.getElementById(id),short=['Qwen4','Flint','DeepSeek','NemoChonk','Inkling','GLM'],mean=rows=>rows[0].map((_,j)=>rows.reduce((a,r)=>a+r[j],0)/rows.length);
+const num=(x,n=2)=>Number(x).toFixed(n),pp=x=>(x>0.0000001?'+':'')+num(Math.abs(x)<1e-7?0:x*100)+' pp',pc=x=>num(x*100,2)+'%',color=x=>x>1e-7?'#007668':x< -1e-7?'#b14623':'#526574';
+const option=(t,k)=>new Option(t,k);
+function init(){
+  $('model').replaceChildren(option('All six models',-1),...data.deep.models.map(option));
+  for(let name of ['a','b'])$(name).replaceChildren(...data.deep.arms.map(option));
+  $('suite').value='hub_tb';$('a').value=data.deep.arms.indexOf('claude-code');$('b').value=data.deep.arms.indexOf('codex');
+  draw()
+}
+function draw(ev){
+ const D=data[$('suite').value],m=+$('model').value,N=D.arms.length;
+ if($('a').value===$('b').value){let target=ev&&ev.target.id==='a'?'b':'a';$(target).value=(+$(target).value+1)%N}
+ let ids=[+$('a').value,+$('b').value],key=[...ids].sort((u,v)=>u-v).join('-'),cells=Object.entries(D.cells).map(([k,rows])=>{let v=m<0?mean(rows):rows[m];return {k,v,x:100*(v[0]-v[2]),y:100*(v[0]-v[1])}});
+ const curr=cells.find(c=>c.k===key),v=curr.v,all=mean(cells.map(c=>c.v)),wins=cells.filter(c=>c.y>1e-5).length;
+ const metric=(n,t)=>'<div><strong>'+n+'</strong><span>'+t+'</span></div>';
+ $('metrics').innerHTML=metric(D.tasks,'Tasks · '+D.groups+' groups')+metric(wins+' / 406','Pairs beating their favorite')+metric(pp(all[0]-all[2]),'Mean gain vs. shuffle')+metric(pp(all[0]-all[1]),'Mean gain vs. pair favorite');
+ const range=(val,step)=>[Math.floor(Math.min(0,...val)/step)*step-step*.25,Math.ceil(Math.max(0,...val)/step)*step+step*.25];
+ const step=m<0?5:10,rx=range(cells.map(c=>c.x),step),ry=range(cells.map(c=>c.y),step),
+ X=x=>60+530*(x-rx[0])/(rx[1]-rx[0]),Y=y=>365-338*(y-ry[0])/(ry[1]-ry[0]);
+ const txt=(x,y,t,anc='middle')=>'<text x="'+x+'" y="'+y+'" text-anchor="'+anc+'">'+t+'</text>';
+ let chart='<rect x="60" y="27" width="530" height="338" fill="white"/><rect x="60" y="27" width="530" height="'+(Y(0)-27)+'" fill="#e6f3ef"/>';
+ for(let j=0;j<2;j++){let r=j?ry:rx;for(let u=Math.ceil(r[0]/step)*step;u<=r[1];u+=step){
+ let x=j?60:X(u),y=j?Y(u):27;
+ chart+='<line x1="'+x+'" x2="'+(j?590:x)+'" y1="'+y+'" y2="'+(j?y:365)+'" stroke="'+(u===0?'#607685':'#dfe6e7')+'"/>'+ (j?txt(x-8,y+4,u,'end'):txt(x,383,u))}}
+ chart+=txt(325,411,'Donor gain over shuffled usage (pp)')+'<text transform="translate(17,196) rotate(-90)" text-anchor="middle">Donor gain over pair favorite (pp)</text>';
+ for(let c of [...cells.filter(u=>u.k!==key),curr]){
+ let selected=c.k===key,label=c.k.split('-').map(i=>D.arms[+i]).join(' / ');
+ chart+='<circle cx="'+X(c.x)+'" cy="'+Y(c.y)+'" r="'+(selected?6:3.4)+'" stroke="'+(selected?'#0f2e44':'white')+'" stroke-width="'+(selected?2:0.5)+'" opacity="'+(selected?1:.68)+'" fill="'+(selected?'#ffcb6a':color(c.y))+'" data-pair="'+c.k+'"><title>'+label+' · '+pp(c.y/100)+' vs. favorite</title></circle>'
+ }
+ $('plot').innerHTML=chart;
+ $('hint').textContent='Highlighted in gold · '+ids.map(i=>D.arms[i]).join(' / ')+' · '+pp(curr.x/100)+' vs. shuffled usage';
+ $('pair').textContent=ids.map(i=>D.arms[i]).join(' / ');
+ $('gain').textContent=pp(v[0]-v[1]);$('gain').style.color=color(v[0]-v[1]);
+ $('value').innerHTML=[['Donor choice',pc(v[0]),'$'+num(v[3],3)],['Pair favorite',pc(v[1]),'$'+num(v[4],3)],['Shuffled use',pc(v[2]),'—']].map(r=>'<tr>'+r.map(x=>'<td>'+x+'</td>').join('')+'</tr>').join('');
+ let prob=ids[0]<ids[1]?v[5]:1-v[5];$('use').textContent='Donors chose '+D.arms[ids[0]]+' for '+pc(prob)+' of decisions, counting ties as half.';
+ $('breakdown').innerHTML=D.cells[key].map((r,i)=>'<tr style="font-weight:'+(m===i?'700':'400')+'"><td>'+short[i]+'</td><td>'+pp(r[0]-r[2])+'</td><td style="color:'+color(r[0]-r[1])+'">'+pp(r[0]-r[1])+'</td></tr>').join('');
+}
+$('plot').addEventListener('click',e=>{if(e.target.dataset.pair){let [a,b]=e.target.dataset.pair.split('-');$('a').value=a;$('b').value=b;draw()}});
+for(let z of ['model','a','b','suite'])$(z).addEventListener('change',draw);
+$('reset').addEventListener('click',init);init();
+</script></html>

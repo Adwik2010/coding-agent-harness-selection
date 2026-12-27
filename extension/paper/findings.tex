@@ -1,0 +1,110 @@
+\section{Expanded selection and matched learners}
+On DeepSWE the primary gain was \textbf{+0.363 pp} with a 95\% project interval of $[-1.088,1.890]$. Named achieved 48.39\%, Anonymous 48.03\% and Global 49.74\%. The first two chose different harnesses on 215 of 642 decisions. Of these changes, 50 helped, 38 hurt and 127 tied. Gains worth 62 recorded passes offset 55 losses across 1,926 selected attempts. Changing the features and the candidate menu yielded seven net passes. The interval permits effects in either direction.
+
+Named lost 1.35 pp to Global $[-3.31,0.80]$. Their respective recorded mean prices were \$0.183 and \$0.155 per chosen attempt. Anonymous cost \$0.179. Restricted Named cost \$0.180, about 16\% more than Global. On this board a full archive for one target contains $5\times29\times3=435$ donor trials per task. In each fold all methods can access 7,743--7,830 target calibration trials (89--90 tasks, 29 harnesses, three repetitions) before choosing on 17--18 held-out tasks. This is a decision for a benchmark maintainer with extensive existing histories. Even Global uses calibration. A team purchasing new histories would face a different decision.
+
+\begin{table}[t]
+\centering
+\caption{DeepSWE policy checks. Effects in pp. Estimates use original folds except the labeled range. The final column is a fixed-policy project interval.}
+\label{sense}
+\small
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Comparison & Gain & 95\% interval\\
+\midrule
+Named vs.\ Anonymous & $+0.36$ & $[-1.09,1.89]$\\
+Restricted Named vs.\ Anonymous & $+1.97$ & $[0.39,3.58]$\\
+\multicolumn{3}{@{}l}{\footnotesize Alternate splits, same-size gain ranged from $-0.88$ to $+1.66$.}\\
+Restricted Named vs.\ Global & $+0.26$ & $[-1.58,2.24]$\\
+Named vs.\ Anonymous, all 108 & $+0.26$ & $[-1.16,1.66]$\\
+Omit seven flagged harnesses & $+0.52$ & $[-0.68,1.75]$\\
+Omit two affected models & $-1.25$ & $[-3.24,0.54]$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The primary estimate concerns expansion of a selector. The prespecified size-matched comparison more closely isolates the representation (Table~\ref{sense}). Adding identities to the ten-candidate menu raised success to 50.00\%, 38 passes above Anonymous and five above Global. This nearly two-point improvement over Anonymous is consistent with useful signal and costly inner selection. The size-matched advantage over Anonymous changed sign on the same board's terminal tasks ($-1.10$ pp). We retain the larger menu as primary.
+
+\subsection{Which choices account for the difference?}
+In 18 of 36 target--folds Named kept Anonymous's winner, choosing Global six times and an anonymous learner 12 times. Ten further folds chose an augmented learner, gaining nine net recorded passes over Anonymous. Eight chose an update, losing two. Of the 31 passes Restricted Named gained over Named, 30 arose in the 12 folds where Named selected an anonymous learner.
+
+The following checks were added after scoring. Sixteen of 36 validation maxima tied. Keeping Global first but letting augmented learners precede anonymous learners on ties changed seven winners. Named then gained 24 passes over Anonymous ($+1.25$ pp) and lost nine to Global ($-0.47$ pp). Exact ties can be consequential when each validation task has only three target attempts per arm.
+
+Deleting one project at a time from the already scored rows left the primary estimate between $+0.11$ and $+0.53$ pp. We then removed the same projects \emph{before training} and repeated every selection step on the remaining folds. Across 86 refits, the range widened to $[-0.89,1.78]$ pp with 14 nonpositive estimates. The share of Named and Anonymous decisions that differed ranged from 21.5\% to 47.5\%. These are stability ranges, not confidence intervals.
+
+A separate stability check changed only the ordering of equally sized projects under 12 new hash salts and reran six-fold selection. The expanded menu's gain over Anonymous ranged from $-1.14$ to $+0.78$ pp (mean $+0.18$). The size-matched gain ranged from $-0.88$ to $+1.66$ (mean $+0.74$). Counting integer successes against Global, Named won once and lost 11 times. Restricted Named won three times, tied twice and lost seven times. The corresponding mean gains were $-0.84$ and $-0.27$ pp. These overlapping partitions reveal selection sensitivity on the same tasks.
+
+Some earlier DeepSWE executions were online before an offline-only change affecting seven harnesses for two models \cite{hub}. The bottom two rows of Table~\ref{sense} remove either these harnesses or these models, keeping 107 common tasks. The sign changes under the model restriction. This can reflect composition as well as execution conditions. A separate implementation checked the primary difference from raw trials within $10^{-10}$. Replacing each held-out target rate $p$ by $1-p$ before prediction left all 5,136 corresponding DeepSWE actions unchanged across eight rules.
+
+\textbf{Prior exposure.} Oppi's authors used this board's trajectories to design their harness \cite{oppi}. The splits isolate our selectors, not upstream development. Removing Oppi before a full refit gave Named $+0.52$ pp over Anonymous and $-1.19$ $[-2.75,0.45]$ against Global on DeepSWE. On the terminal panel the latter comparison reached $+1.94$ $[-0.20,3.78]$. The choice of available harnesses matters.
+
+Figure~\ref{choices}A reports the external checks. The MultiLang gain was $+1.00$ pp $[0.16,1.92]$ on 402 issues. On 231 issues retaining original executions throughout it fell to $-0.14$ $[-0.91,0.59]$. The stricter subset of 196 issues with no accepted correction gave $-0.34$ $[-0.91,0.00]$. These subsets change both training and test populations. Treating the first estimate as a reproducible one-point benefit would be hazardous.
+
+\begin{table*}[t]
+\centering
+\caption{One donor rule, three comparisons. Gains are in percentage points with conditional 95\% intervals in brackets. Panel shuffle preserves usage across the suite. Within each fold, targeting plus the change in mix equals the gain over the pair favorite before rounding. Prices per attempt exclude archive collection.}
+\label{practical}
+\small
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lrrrrrrr@{}}
+\toprule
+Suite & Success & vs. shuffle & Targeting & Mix & vs.\ pair favorite & vs.\ Global & Price (pair / Global)\\
+\midrule
+DeepSWE & 45.43\% & $+0.02$ & $-0.004$ & $-2.346$ & $-2.35\ [-2.68,-2.03]$ & $-4.31\ [-6.14,-2.39]$ & \$0.201 / \$0.155\\
+Terminal 2.1 & 63.68\% & $+1.29$ & $ +1.26$ & $ -2.11$ & $-0.85\ [-1.26,-0.33]$ & $-2.66\ [-4.17,-1.26]$ & \$0.029 / \$0.028\\
+Terminal 2.0 & 29.04\% & $+2.32$ & $ +2.18$ & $ -1.07$ & $+1.11\ [-0.13,2.47]$ & $+0.34\ [-1.11,1.95]$ & unavailable\\
+\bottomrule
+\end{tabular*}
+\end{table*}
+
+\section{Do the right tasks receive the right harness?}
+\subsection{Separate usage from assignment}
+Let $q_a$ denote the fraction assigned to harness $a$ for a fixed target in one held-out batch, and let $b$ be the training favorite. Uniformly permuting the chosen destinations gives expected value $B=\sum_a q_a\bar Y_a$. The gain decomposes exactly as
+\[
+ \underbrace{V(A)-\bar Y_b}_{\text{total}}
+ =\underbrace{B-\bar Y_b}_{\text{change of mix}}
+ +\underbrace{V(A)-B}_{\text{targeting}} .
+\]
+This expectation requires no exchangeability assumption. It is a reference for the realized usage. It leaves task-dependent cost uncontrolled. We apply the identity within each model and outer fold and then weight by task counts. Differences of these components give $+0.11$ pp from mix and $+0.25$ from targeting in the primary comparison.
+
+For a concrete example, always taking the maximum mean donor score on Terminal-Bench 2.1 earned $+2.65$ pp from targeting but $-3.68$ pp from changing the mix. It lost $1.03$ pp to Global. This calculation uses the locked lexical tie rule. With many harnesses, ties among the most successful donors can make this choice arbitrary. A uniform draw from tied maxima raised the gain over Global to $+0.54$ pp, with interval $[-2.80,2.79]$. Both tie policies use exactly one attempt.
+
+\subsection{A comparison with a constant choice set size}
+To ask whether the difficulty comes from choosing a maximum among 29 alternatives, draw an unordered harness pair uniformly and choose its donor-preferred member, breaking ties uniformly. Average over every possible pair. For one pair let $d_i$ be the donor mean rate difference and $z_i$ the target rate difference in the same order. The choice probability of the first member is $(1+\operatorname{sign}d_i)/2$. Its gain over a random assignment with the same usage is
+\[
+  P=\tfrac12\Cov_i(\operatorname{sign}d_i,z_i).
+\]
+The divisor is the task count. Equivalently, for $K$ harnesses the probability of choosing $a$ is
+\[
+ \pi_{ia}=\frac{1}{K}+
+ \frac{\sum_b\operatorname{sign}(\bar D_{ia}-\bar D_{ib})}{K(K-1)} .
+\]
+This formula handles ties exactly. For these training-free rules the reference uses the entire target panel. It equals the expectation from drawing a pair for all tasks, applying the rule, then permuting those choices across tasks. For the full-panel pair statistic we recompute usage in every cluster draw. The 406 pairs on the full board are overlapping contrasts. They contribute no extra independent samples.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=.95\textwidth]{reassignment.pdf}
+\caption{At matched usage each of the six models has higher pair targeting on Terminal-Bench 2.1. In B the shaded distributions preserve each model's success total per task and per harness by attempt position. Vertical colored segments give the observations. Conditional simulations test an additive explanation and differ from the resampling intervals in Fig.~\ref{choices}.}
+\label{null}
+\end{figure*}
+
+\subsection{Same models and harnesses, different suites}
+On the six-model board, $P$ was $+0.019$ pp $[-0.201,0.233]$ on DeepSWE and $+1.289$ $[0.665,1.811]$ on Terminal-Bench 2.1. All six target differences point toward the terminal suite (Fig.~\ref{null}A). Removing each harness in turn gave $[-0.03,0.08]$ and $[1.10,1.35]$ pp, respectively. Removing each target from both sides gave $[-0.08,0.11]$ and $[1.03,1.35]$. Deleting the three largest positive terminal task contributions after seeing them reduced its estimate to $0.84$ pp. Deleting ten reduced it to $0.47$. These deletions measure concentration.
+
+\textbf{Reserved model.} The directional prediction fixed in the follow-up plan was that $P$ would be higher on the terminal suite for Ripple. It measured $-0.282$ pp on DeepSWE and $+1.194$ on Terminal-Bench 2.1, a difference of \textbf{+1.476 pp} $[0.644,2.283]$ from independent project and category resampling streams. The two low-effort configurations, each excluding its own high-effort model from the donors, gave differences of $+1.16$ and $+0.60$ pp. These configurations share base models with the discovery set.
+
+\textbf{Other protocols.} The nine-model Terminal-Bench 2.0 archive gave $+2.32$ pp $[1.42,3.32]$. A fixed half-weight update also beat Global by $2.25$ pp $[1.00,4.03]$. That interval includes effects below the practical margin. The 30-task HarnessTax subset gave a much smaller pair estimate of $+0.37$ pp $[-0.72,1.16]$. On Terminal-Bench 4, HarnessTax gave $-0.01$ pp $[-1.59,1.30]$. An evaluation-only calculation on Li et al.'s five-model four-harness intersection \cite{li} gave $+0.38$ points $[-0.92,1.76]$ on its 0--100 reward scale, falling to $+0.02$ on 50 completely verified tasks. The two panels share tasks. The evidence concerns particular releases, and gives no license to generalize to terminal work as a class.
+
+\textbf{Counterexamples on coding tasks.} On Zhao et al.'s six-harness sample the pair gain was $+0.93$ pp $[0.29,1.64]$. It fell to $+0.19$ after matching usage separately within five equal-width donor-difficulty bands. On MultiLang the corresponding figures were $+0.29$ and $+0.46$. The supplementary tables also cover nine benchmarks with at least three common models per eligible harness pair from HM-Router \cite{hm}. These include substantial positive examples outside coding. They use normalized task means, lack comparable repeat measurements and remain separate from the pass-rate estimates.
+
+\input{practice}
+\subsection{Could difficulty alone produce alignment?}
+Even without model-specific assignment skill, a strong harness can have its largest measurable advantage on medium-difficulty tasks. In a first check we permuted usage analytically inside the five donor-difficulty bands. DeepSWE gave $-0.09$ pp and Terminal-Bench 2.1 gave $+1.21$. In a stronger exploratory check we considered the following additive success law for each model and attempt position $r$,
+\[
+ \operatorname{logit}p_{iar}=\alpha_i+\beta_{ar}.
+\]
+With independent Bernoulli outcomes, conditioning on task totals and harness-by-position totals makes the binary task-by-column matrix uniform over feasible matrices. We sampled that reference with Curveball row trades \cite{curve}. Each trade redistributes columns with exactly one success between two rows while preserving their margins. We separately randomized every model and recomputed donor recommendations. Four chains each used 96 initial sweeps and 256 retained draws spaced by 12 sweeps. They started at the observed matrices. All checked margins were preserved.
+
+The central 95\% reference range was $[-0.13,0.29]$ pp on DeepSWE and $[-0.11,0.31]$ on Terminal-Bench 2.1 (Fig.~\ref{null}B). Of 1,024 draws, 737 and zero respectively reached the observations. Even allowing separate harness effects per category on the terminal suite gave a range of $[0.26,0.65]$ pp and zero draws reaching the observation. These are finite, correlated reference draws. We give no exact tail probability. Shared verifier quirks, task-specific tool restrictions and correlated infrastructure failures can also violate this model.
+
+
+\input{limits}

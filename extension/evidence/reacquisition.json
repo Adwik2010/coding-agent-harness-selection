@@ -1,0 +1,72 @@
+{
+  "tb.csv": {
+    "url": "https://raw.githubusercontent.com/solomonmg/totalevalerror-replication/4513d575eb339b858e361afa169167c0099755aa/data/processed/tbench2_trials.csv",
+    "license": "Apache-2.0, see LICENSE-DATA.md",
+    "sha256": "06964e34c269c92bae8c95106761a9f7b669fb0444b216f5350dd6a5b2e07749",
+    "bytes": 5877579,
+    "retrieved": "2026-12-26T08:29:02.691028+00:00"
+  },
+  "hub.csv.gz": {
+    "url": "https://huggingface.co/buckets/harness-hub/harness-leaderboard/resolve/releases/v0.1.24/20261225T140008Z/trials.csv.gz",
+    "license": "Public benchmark trial table, no explicit data license. Not redistributed.",
+    "sha256": "5789f773b3d66a5d6ff57d08b6d26d35765b9481227958fde8d1e0bba1206537",
+    "bytes": 15193388,
+    "retrieved": "2026-12-26T08:29:03.633260+00:00"
+  },
+  "pair.csv": {
+    "url": "https://raw.githubusercontent.com/lisazhao-gz/pairing-matters/622a1098e001e0e66322da192222ee3321e03e42/data/solve_matrix_100.csv",
+    "license": "CC BY 4.0 data",
+    "sha256": "e620515bd58ad2a9337b3cfd0483dc525daf63182b579e4510243808e3d490ac",
+    "bytes": 74801,
+    "retrieved": "2026-12-26T08:29:03.832635+00:00"
+  },
+  "ht.parquet": {
+    "url": "https://huggingface.co/datasets/melissapan/harnesstax/resolve/3131f466576ff8f6fd746d71e36d548efbccdb76/runs.parquet",
+    "license": "CC BY 4.0",
+    "sha256": "314d4e0deac3dc2e4025ce57b58548145800945b71123f71e2d311fb1299199f",
+    "bytes": 1649369,
+    "retrieved": "2026-12-26T08:29:04.342931+00:00"
+  },
+  "live.csv": {
+    "url": "https://huggingface.co/datasets/pzarzycki/swebenchlive-harness-compact-moe/resolve/f8d633cd3f3063d3b37357d8340a41692acb2063/final-resultset/results.csv",
+    "license": "Public summary only, no explicit license for aggregates. Not redistributed.",
+    "sha256": "08f50cba01562149e339bb944b40b39cd67d48c060006394bfe6c9f6fe110562",
+    "bytes": 13649782,
+    "retrieved": "2026-12-26T08:29:05.419607+00:00"
+  },
+  "live_index.jsonl.xz": {
+    "url": "https://huggingface.co/datasets/pzarzycki/swebenchlive-harness-compact-moe/resolve/f8d633cd3f3063d3b37357d8340a41692acb2063/agent-action-trajectories/agent-action-traces.jsonl.xz",
+    "license": "Public index only. No aggregate license specified. Not redistributed.",
+    "sha256": "74b9cd6bce266e9c4d7e592dc63761255c417ff6dfddd0fcdcd1ec91b03bf7b9",
+    "bytes": 439604,
+    "retrieved": "2026-12-26T08:29:06.199632+00:00"
+  },
+  "hm.csv": {
+    "url": "https://raw.githubusercontent.com/hmarkc/HM-Router/fb3c0f7cd73f47ecd6df79657c627a94abcc8d3d/data/hm_router_bench.csv",
+    "license": "Public aggregate scores. No explicit repository license. Not redistributed.",
+    "sha256": "5de45d66509cf311e5d69a4a9dda2680879ae8ce84dbfbe459adc570e8326c55",
+    "bytes": 3124722,
+    "retrieved": "2026-12-26T08:29:06.542398+00:00"
+  },
+  "li.tsv": {
+    "url": "https://huggingface.co/datasets/yixuanli97/finding-the-right-fit/resolve/92ffbd7daf5ce7bc4b1e996e962a46ca52876820/results/task_level.tsv",
+    "license": "CC BY-NC 4.0, statistical evaluation only, no model fitting.",
+    "sha256": "83e9ad5c50cd71cd517bfe975ef8030babee49bfdadeba48eeee0952d1ca0b0d",
+    "bytes": 806684,
+    "retrieved": "2026-12-26T08:29:06.749304+00:00"
+  },
+  "maka_nine.csv": {
+    "url": "https://raw.githubusercontent.com/apache/maka/3cfcb09fd903bfbf94cbc4684b78c67be616342a/docs/eval/terminal-bench-2.1-deepseek-v4-flash-nine-arm.csv",
+    "license": "Apache-2.0 project; no separate summary terms identified",
+    "sha256": "c27c3bcbfc3ebe8e21cc250dc409f02f49ae055032eaf2f19fd6349986e94e6a",
+    "bytes": 5722,
+    "retrieved": "2026-12-26T08:35:27.974434+00:00"
+  },
+  "maka_four.csv": {
+    "url": "https://raw.githubusercontent.com/apache/maka/3cfcb09fd903bfbf94cbc4684b78c67be616342a/docs/eval/terminal-bench-2.1-deepseek-v4-flash-four-arm.csv",
+    "license": "Apache-2.0 project; no separate summary terms identified",
+    "sha256": "d0a65eed5c3f8803271819797b292b39c4deaf59178ffbc21595299b740ccfc7",
+    "bytes": 6512,
+    "retrieved": "2026-12-26T08:35:28.136359+00:00"
+  }
+}

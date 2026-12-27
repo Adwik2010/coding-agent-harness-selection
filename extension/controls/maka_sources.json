@@ -1,0 +1,16 @@
+{
+  "maka_nine.csv": {
+    "url": "https://raw.githubusercontent.com/apache/maka/3cfcb09fd903bfbf94cbc4684b78c67be616342a/docs/eval/terminal-bench-2.1-deepseek-v4-flash-nine-arm.csv",
+    "license": "Apache-2.0 project; no separate summary terms identified",
+    "sha256": "c27c3bcbfc3ebe8e21cc250dc409f02f49ae055032eaf2f19fd6349986e94e6a",
+    "bytes": 5722,
+    "retrieved": "2026-12-26T08:23:52.540598+00:00"
+  },
+  "maka_four.csv": {
+    "url": "https://raw.githubusercontent.com/apache/maka/3cfcb09fd903bfbf94cbc4684b78c67be616342a/docs/eval/terminal-bench-2.1-deepseek-v4-flash-four-arm.csv",
+    "license": "Apache-2.0 project; no separate summary terms identified",
+    "sha256": "d0a65eed5c3f8803271819797b292b39c4deaf59178ffbc21595299b740ccfc7",
+    "bytes": 6512,
+    "retrieved": "2026-12-26T08:23:52.708043+00:00"
+  }
+}

@@ -1,0 +1,120 @@
+\section{How much assignment value can recur?}
+\subsection{A bound for any fixed set of usage counts}
+A poor donor rule could face either of two problems. The tasks may favor different harnesses in a stable way that the donors fail to reveal. Or a noisy maximum may suggest more room for improvement than exists. Work on individualized decisions has bounded benefits from arm-level trial summaries \cite{galanter}. Repeated measurements of every arm on each issue give us access to an additional quantity, the covariance of task-specific outcomes across arms. We ask what that implies when the number of uses of \emph{each} harness is fixed.
+
+Fix $n$ tasks, one target, and positive integer counts $n q_a$ for $K$ active harnesses. For $K=1$ targeting is zero. For $K\geq 2$, let $T^*$ be the maximum gain in \emph{true} success probability over random allocation with those counts. Expectations below average over the finite tasks. Set $v_{ia}=p_{ia}-\E_i p_{ia}$ and $r_{ia}=v_{ia}-\sum_b q_b v_{ib}$. Define
+\begin{align*}
+ H&=\E_i\sum_a q_a r_{ia}^2
+   =\sum_{a<b}q_aq_b\Var_i(p_{ia}-p_{ib}),\\
+ C&=2(1-1/n)(1-\min_a q_a).
+\end{align*}
+The second expression for $H$ follows by expanding a weighted variance over harnesses. Removing common task difficulty and harness means leaves exactly the variation in relative performance relevant to reordering the assignments.
+
+\textbf{Proposition.} For $0\leq p_{ia}\leq1$,
+\[
+ \frac{H}{2}\leq\frac{H}{C}\leq T^*
+ \leq\min\left\{\sqrt{(K-1)H},1-\sum_a q_a^2\right\}.
+\]
+Thus some reassignment beats random usage if and only if some active pair has a nonconstant true gap.
+
+\emph{Proof.} Write $x_{ia}$ for the probability of assigning $a$ to $i$. Row sums are one and column sums are $n q_a$. These margins imply targeting equals $\E_i\sum_a(x_{ia}-q_a)r_{ia}$. The difference between a gap in $[-1,1]$ and its task mean has absolute value at most $2(1-1/n)$. In $r_{ia}$ the comparison with $a$ itself contributes zero. Hence $|r_{ia}|\leq C$. The choice $x_{ia}=q_a(1+r_{ia}/C)$ is nonnegative, has both required margins and attains $H/C$. Split column $a$ into $nq_a$ equal copies. The resulting square matrix is doubly stochastic. By the Birkhoff--von Neumann theorem it is a mixture of permutations. At least one integral assignment therefore attains at least the fractional value.
+
+For an integral assignment, $\E_i\sum_a q_a(x_{ia}/q_a-1)^2=K-1$. Weighted Cauchy--Schwarz gives the square-root bound. The selected arm $a$ improves over the random mix by at most $1-q_a$ on that task. Averaging gives the other upper bound. Finally $C\leq2$. \hfill$\square$
+
+Both upper bounds are tight for balanced quotas and a different set of tasks solved exclusively by each harness. For the lower limit take two harnesses and a minority quota $1/n$. Give the minority harness a gap of $-1$ on one task and $+1$ on the others. The best single placement gains $2/n^2$ over random. Here $H=4(n-1)^2/n^4$, so the ratio tends to $1/2$. These worst cases concern opportunity under known probabilities. The proposition gives no guarantee that a donor rule can achieve the optimum.
+
+\subsection{Within-model opportunity and cross-model agreement}
+There is also a link to an operational donor policy. Give all $K$ harnesses equal reference weight and center each model's probability matrix across both tasks and arms, yielding $R_m$. Let $\langle\cdot,\cdot\rangle$ average elementwise products over task--arm cells. Write $H_u$ for the mean squared norm over models, and $\Gamma$ for the mean inner product over ordered distinct model pairs. Expanding a squared difference gives
+\[
+ H_u-\Gamma=\tfrac12\E_{m\ne j}\|R_m-R_j\|^2.
+\]
+For a uniformly drawn pair replace the hard choice probability by $(1+d_i)/2$, which is feasible since $|d_i|\leq1$. Averaging $\Cov_i(d_i,z_i)/2$ over distinct harnesses gives targeting $K\Gamma/(K-1)$. To see this, use $\sum_{a<b}(u_a-u_b)(v_a-v_b)=K\sum_a u_av_a$ for arm-centered vectors, after removing each arm's task mean. Thus a large $H_u$ permits within-model targeting, yet only the cross-model product enters this linear donor rule.
+
+Under uncorrelated errors across models we can estimate $\Gamma$ from their separate trial means. Under the block assumptions below, the corresponding estimates of $(H_u,\Gamma)$ in squared probability units are $(0.00868,0.00091)$ on DeepSWE and $(0.01935,0.00661)$ on Terminal-Bench 2.1. The linear rule's gains are $0.094$ pp $[0.038,0.150]$ and $0.685$ $[0.207,0.998]$. Even DeepSWE therefore admits measurable alignment for one rule. A near-zero hard preference gain cannot rule out a weaker shared signal. These diagnostic estimates use the full panel and recenter within each cluster draw.
+
+\subsection{Disjoint execution blocks}
+For each repeated cell we split its ordered runs into the first $\lfloor R/2\rfloor$ and the remainder. Compute the residuals separately and replace $r^2$ with $r^{(1)}r^{(2)}$. Under stable probabilities and zero cross-block error covariance conditional on fixed policies and counts, this estimates $H$ without the positive noise term of a square. We retain negative estimates. For pooled batches we average $H/C$ and, by Jensen's inequality, take the square root of the average $(K-1)H$ for an upper diagnostic. Single-arm batches contribute zero. Plug-in estimates are not guaranteed bounds on finite, noisy data.
+
+We also optimize assignment with the exact destination counts on one block, evaluate on the other, and reverse. A linear assignment solver uses one column per destination slot. The procedure consumes extra target trials. For comparisons without quotas we pick the best arm per task on one block and score it on the other. Stable probabilities and independent blocks are substantive assumptions. Attempt order, job reuse and shared services can invalidate them.
+
+\begin{table}[t]
+\centering
+\caption{Targeting in pp under the usage counts of the donor maximum. Same optimizes and scores on the same trials. Split scores on the other block. The final column gives the pooled moment diagnostics.}
+\label{repeat}
+\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Suite & Donor & Same & Split & Moment range\\
+\midrule
+DeepSWE & $-0.68$ & $26.12$ & $1.71$ & $0.23$--$21.75$\\
+Terminal 2.1 & $2.65$ & 19.51 & $4.49$ & $0.77$--$34.88$\\
+Terminal 2.0 & $3.45$ & 10.99 & $4.53$ & $0.68$--$14.09$\\
+ASSERT fixed & $-0.64$ & 5.07 & $2.74$ & $0.42$--7.51\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Table~\ref{repeat} uses the solver's original slot order. Because that order could break ties in favor of a donor assignment, we repeated the optimization 128 times per direction with independently shuffled rows and slots. This randomizes solver input without assuming a uniform distribution on optima. The split gains were $+2.11$ pp on DeepSWE and $+3.40$ on Terminal-Bench 2.1. Exact averaging over tied binary assignments on ASSERT gave $+2.82$ pp.
+
+Table~\ref{repeat} illustrates the limits of the data. The ranges can be wide. DeepSWE's split assignment gain has interval $[-0.09,3.61]$, while Terminal-Bench 2.1's is $[2.63,6.17]$. On the original two-harness sample the split gain at donor usage is $+2.74$ pp $[2.44,3.11]$, yet the donor rule itself loses $0.64$ pp relative to random allocation at that usage. This is evidence that some within-target ranking can recur without being captured by these donors. It does not show a gain over the developer's default.
+
+Unrestricted same-trial maximization on DeepSWE beats Global by 29.65 pp. Comparing with Global on the same evaluation block in each direction gives $+0.23$ $[-2.54,3.07]$ under lexical ties and $-0.88$ $[-3.16,1.44]$ with tie averaging. Both calculations weight the single-trial and two-trial blocks equally. A single noisy scouting trial can make a poor choice among 29 candidates, even with genuine differences. The fall therefore measures a failure to realize apparent upside at that information budget. It cannot identify all the lost value as noise.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=.94\textwidth]{agreements.pdf}
+\caption{Forced changes on the 1,383 original agreements. Rates apply within repository, target and earlier baseline arm, with fractional weight at boundary ties. A shows the cost of intervening. B shows incremental value at exactly the same quota. Intervals resample whole repositories.}
+\label{quota}
+\end{figure*}
+
+\subsection{Returning to the 273 missed improvements}
+The original temperature-zero policy earned 5,127 recorded successes against 5,125 across 14,130 selected attempts. Its 30 changes gained 17 and lost 15, giving $+0.014$ pp $[-0.048,0.097]$. This interval uses the earlier seed 7132026. Repeating with the extension seed 80213 gives $[-0.050,0.094]$. A uniform allocation of the same changes within repository, target and baseline harness would have lost $0.056$ pp in expectation. Better placement added $0.070$ $[0.010,0.178]$. Thus the original policy targeted some changes successfully even as its total gain approached zero.
+
+On the fixed agreement set we ranked changes by predicted benefit of the opposite arm. We changed a fraction within each repository, target and original arm, averaging ties at the boundary. Fractional quotas fix expected switch counts, including in small groups. This is a batch decision. At the planned 10\% quota, Named lost 1.164 pp and Anonymous lost 1.188 pp relative to staying. The incremental gain was $+0.024$ pp $[-0.092,0.129]$. A fixed ridge check gave $+0.032$ $[-0.161,0.174]$. Neither 5\% nor 20\% yielded a credible recovery (Fig.~\ref{quota}).
+
+The hindsight advantage on agreements was 1.97 pp. Even allowing five direct attempts per harness to decide whether to switch, and scoring on the other five, recovered just $+0.029$ pp $[-0.219,0.155]$. These results reconcile a large count of missed improvements with little evidence for acting on them. Reassignment among an existing mix of choices and adding switches against a strong baseline pose different problems.
+
+\section{Practical boundary and threats}
+A developer needs both a good assignment and a competitive mix of harnesses. In an exploratory check we ranked harnesses by training success for the target and limited selection to the first 2, 5, 10 or all 29. Choosing the donor maximum with uniform ties changed success relative to Global by $+0.80,+0.44,-1.07,-3.92$ pp on DeepSWE and $+0.78,+1.07,+2.62,+0.54$ on Terminal-Bench 2.1. The last suite's most favorable shortlist still has a conditional interval of $[-0.29,4.53]$. Reporting only that shortlist would overstate the case for adoption.
+
+Adding donors also has a cost. Averaging over all subsets, one, two and five donors gave pair targeting gains of 0.09, 0.09 and 0.02 pp on DeepSWE and 0.94, 1.12 and 1.29 on Terminal-Bench 2.1. These gains characterize a team with a reusable archive. We would retain Global on DeepSWE. We would test a prespecified shortlist on fresh terminal tasks with donor histories before paying for coverage at this scale.
+
+\subsection{How much target calibration is needed?}
+In an exploratory budget check, draw $b\in\{0,1,4,16,32\}$ training tasks without replacement, taking only the first target attempt under every harness. We average 128 shared task orders per fold and integrate ties uniformly. For target successes $c_a$ and the mean donor rate $u_a$ on training tasks, a pooled default maximizes $(c_a+4u_a)/(b+4)$. Four pseudo-observations set a fixed modest weight for older models. A local alternative adds half the current donor deviation from $u_a$. These rules use identical target histories. Training subsets overlap and are averaged before resampling projects. This check estimates the additional value of issue-specific evidence at small budgets.
+
+\begin{table}[t]
+\centering
+\caption{Local update minus pooled default in pp. The dollar column is mean archived spending for target calibration per fold on DeepSWE. Donor collection and testing cost extra.}
+\label{cal}
+\small
+\begin{tabular}{@{}rrrrr@{}}
+\toprule
+Tasks & DeepSWE & Terminal 2.1 & Terminal 2.0 & USD\\
+\midrule
+0&$-3.09$&$+1.20$&$+4.66$&0.00\\
+1&$-2.10$&$+0.76$&$+3.82$&5.47\\
+4&$-1.34$&$+1.42$&$+2.49$&21.93\\
+16&$-0.52$&$+1.68$&$+2.05$&87.81\\
+32&$-0.50$&$+2.09$&$+1.99$&176.27\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+With no target history the donor default scored 50.60\% on DeepSWE at \$0.226 per attempt (Global with history, \$0.155). A local adjustment lost 3.09 pp $[-5.58,-0.45]$ while reducing recorded cost from \$0.226 to \$0.207 per attempt. The corresponding gain on Terminal-Bench 2.0 was $4.66$ pp $[2.52,5.91]$. That baseline was weak (24.97\%), and the resulting 29.63\% is closer to the 28.71\% achieved by Global with full calibration. On the 29-harness terminal panel the zero-calibration interval spans $[-2.58,3.52]$. At 32 tasks it spans $[0.20,3.24]$. These checks concern the value of task information given an existing donor archive. They supply no optimized purchase policy.
+
+\subsection{Do the strongest gains recur elsewhere?}
+We challenged the 2.25 pp gain of the fixed half-weight update on Terminal-Bench 2.0. Messing identifies 24 cells matched on temperature and reasoning settings \cite{messing}. They form four blocks with common menus. Four GPT models have three choices. Three further blocks each have two models and two choices, leaving just one donor. Across 10,585 trials on 89 tasks, weighting ten targets equally, the gain fell to $+0.66$ pp $[-0.70,1.94]$. On the original nine targets with matched menus it was $+0.57$ pp. Menu and donor changes preclude attribution to decoding.
+
+We then fixed that update, the pair rule and coverage criteria before reading Liu and Han's two trial tables \cite{liuhan}. Their aggregate results were public. On the larger SWE-bench Verified pool we required 300 usable tasks per arm. Two Qwen models, DeepSeek V4.1 Flash and Opus 5.5 shared 390 of 447 issues across 11 projects with Claude Code, mini-SWE-agent and OpenCode. We averaged one or two usable trials per cell and held out each project. Across 6,240 trials the update scored 81.89\% against Global's 82.82\%, a gain of $-0.93$ pp $[-1.69,0.66]$. The vote gained $-0.13$ pp $[-0.41,0.58]$ over shuffled usage and $-1.49$ $[-1.88,-0.85]$ over its pair favorite. Django contributed 186 of 390 issues. Excluding its scored rows left a $-0.37$ pp update effect. A seven-model check on 45 harder issues gave $-2.06$ pp for the update. These are separate executions of familiar tasks.
+
+\subsection{Limits of the configuration comparison}
+The board holds model identifiers and harness names constant across suites. Timeout policies, infrastructure, benchmark design and adjudication can all interact with a harness. Each harness had one recorded version in the six-model matched panels, but some runs had earlier origins. Removing entire harnesses with any marked reuse leaves only FreeHand and Prime Agent. Gains on that selected pair were $+0.22$ pp on DeepSWE and $-0.25$ on Terminal-Bench 2.1. Dropping the marked trials alone retains much more information. Our tests cannot distinguish a shared tool advantage from a shared evaluator defect. Releasing matched runs under harmonized settings and recording failure provenance would directly address this threat.
+
+\section{Conclusion}
+On a known issue suite, the models that agree about which harness wins can still recommend an inferior overall mix. The strongest evidence for reusable assignment occurs on two versions of Terminal-Bench. We find much less on DeepSWE with the same six models and 29 harnesses. On SWE-bench Verified, 273 missed successes coincided with policy agreement, yet forcing more switches reduced success. For adoption, the relevant remaining test is an independently executed comparison against a strong default at stated cost, with the task set, selector and candidate count fixed in advance.
+
+\section*{Data Availability}
+The anonymous supplement contains source identifiers, checksums, folds, decisions, scores and independent replay scripts. The file \texttt{START.md} maps the main tables to commands and outputs. Scripts retrieve public trial tables under the listed terms. We analyzed archived outcomes and metadata without executing agent-generated code. No participants were recruited and no developer-level inferences were made.
+
+\section*{Acknowledgments}
+OpenAI Codex designed and ran the analysis of public data, wrote the code, produced all tables and figures, and drafted and revised the abstract, all sections and references. Separate Codex agents checked the calculations.

@@ -1,0 +1,10 @@
+* -text
+*.py text eol=lf
+*.png binary
+*.pdf binary
+*.gz binary
+/README.md text eol=lf
+/sources/reports/** linguist-generated=true
+/extension/Pair-explorer.html linguist-generated=true
+/extension/tables/*.csv linguist-generated=true
+/extension/checks/*.csv linguist-generated=true

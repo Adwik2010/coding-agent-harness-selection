@@ -1,0 +1,102 @@
+{
+  "utc": "2026-12-26T08:32:33.207773+00:00",
+  "python": "3.12.15 (main, Oct 14 2026, 01:08:45) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "workers": 2,
+  "stages": [
+    {
+      "stage": "fetch",
+      "seconds": 0.08520410000346601
+    },
+    {
+      "stage": "groups",
+      "seconds": 0.6010200000018813
+    },
+    {
+      "stage": "audit",
+      "seconds": 3.4605527999956394
+    },
+    {
+      "stage": "develop",
+      "seconds": 3.8577330999978585
+    },
+    {
+      "stage": "predict",
+      "seconds": 149.12465800000064
+    },
+    {
+      "stage": "score",
+      "seconds": 13.094415999992634
+    },
+    {
+      "stage": "external_checks",
+      "seconds": 20.819080899993423
+    },
+    {
+      "stage": "stress",
+      "seconds": 9.572583999994094
+    },
+    {
+      "stage": "matched_pairs",
+      "seconds": 3.6007405999989714
+    },
+    {
+      "stage": "release",
+      "seconds": 15.253097699998762
+    },
+    {
+      "stage": "weighting",
+      "seconds": 5.761341699995683
+    },
+    {
+      "stage": "alignment",
+      "seconds": 1.096473600002355
+    },
+    {
+      "stage": "alternate_partitions",
+      "seconds": 148.84403269999893
+    },
+    {
+      "stage": "common_support",
+      "seconds": 0.8736995999934152
+    },
+    {
+      "stage": "new_target",
+      "seconds": 0.4205516000074567
+    },
+    {
+      "stage": "calibration",
+      "seconds": 4.262063199988916
+    },
+    {
+      "stage": "margins",
+      "seconds": 36.90012270001171
+    },
+    {
+      "stage": "theory",
+      "seconds": 4.344912099986686
+    },
+    {
+      "stage": "independent",
+      "seconds": 3.6062406999990344
+    },
+    {
+      "stage": "paired_replay",
+      "seconds": 10.3882961999916
+    },
+    {
+      "stage": "external_audit",
+      "seconds": 2.003019799987669
+    },
+    {
+      "stage": "report",
+      "seconds": 1.6239750999957323
+    },
+    {
+      "stage": "claim_map",
+      "seconds": 0.8964363999984926
+    }
+  ],
+  "elapsed": 444.4155802999885,
+  "utc_end": "2026-12-26T08:39:57.292404+00:00"
+}

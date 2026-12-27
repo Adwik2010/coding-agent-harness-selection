@@ -1,0 +1,59 @@
+\documentclass[10pt,conference]{IEEEtran}
+\usepackage{amsmath,amssymb,booktabs,graphicx}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdfauthor={},pdftitle={Can Results from Other Models Guide Harness Selection for Coding Agents?},pdfsubject={Empirical software engineering},pdfkeywords={coding agents, harness selection, repeated evaluation}}
+\ifdefined\pdfinfoomitdate\pdfinfoomitdate=1\fi
+\ifdefined\pdftrailerid\pdftrailerid{}\fi
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\Var}{\operatorname{Var}}
+\newcommand{\Cov}{\operatorname{Cov}}
+\begin{document}
+\title{Can Results from Other Models Guide\\Harness Selection for Coding Agents?}
+\author{\IEEEauthorblockN{Anonymous authors}}
+\maketitle
+\begin{abstract}
+When a team changes coding models, can it use other models' results on the same issues to choose a harness for each task? We estimate single-attempt success from archived runs, withholding all target-model outcomes on each test project. On 107 DeepSWE issues with six models and 29 harnesses, expanding a selector from ten candidates with hidden harness identities to 25 with access to those identities raised success by 0.36 percentage points (95\% project interval $-1.09$ to $+1.89$, conditional on fitted policies). The expanded selector achieved 48.39\% versus 49.74\% for the target's best harness on training projects. We then separated how often each harness runs from which tasks it receives. Across 406 harness pairs on Terminal-Bench 2.1, choosing the harness favored by other models gained 1.29 points over randomly reassigning the same choices but lost 0.85 points to the training favorite. Both signs held for 238 pairs. Only six exceeded two points in both directions. Two models accounted for 90.6\% of the loss. We bound the gains possible at fixed usage and assess them on separate repetitions. Better task assignment can still leave a team worse off than using one fixed harness.
+\end{abstract}
+
+\section{Introduction}
+A coding agent's harness supplies its tools, instructions and control loop. When a team adopts a new model, should it keep one harness or choose a different one for each issue? Suppose other models have tried the same issues in several harnesses, and the new model has been evaluated on some projects. On the remaining projects the team can afford one attempt per issue. How much are the other models' results worth?
+
+A result on SWE-bench Verified illustrates the difficulty. We replayed a donor-based policy and a training-selected baseline on ten repetitions of two harnesses \cite{random}. They agreed on 1,383 of 1,413 issue--model decisions. With hindsight, choosing the better harness for each decision would have added 290 recorded successes over the baseline. Of those, 273 came from decisions on which the policies agreed. Agreements thus accounted for 97.88\% of decisions and 94.14\% of the potential gain. The first question is where a rule would switch \emph{before} seeing the target outcomes. The second is how much of the upside would recur.
+
+Prior work quantifies variation across repetitions \cite{random}, predicts outcomes from model and agent attributes \cite{ge}, and estimates task--scaffold interactions \cite{hardy}. Recent work also selects model--harness pairs \cite{hm} and evaluates the portability of model routers \cite{route}. Kuang et al.\ compose harnesses from primitives at test time \cite{kuang}. Liu and Han compare swaps with reruns \cite{liuhan}. We evaluate a fixed set of available harnesses. An interaction can be stable for one model even when a second model prefers the opposite harness. Conversely, donors can identify favorable assignments while recommending weak harnesses too often. Both possibilities matter for deployment.
+
+\textbf{Illustrative example.} Suppose harness A succeeds on 90\% and 50\% of attempts on two issues, while B achieves 80\% and 0\%. A donor assigns B to the first and A to the second. That policy averages 65\%. Randomly assigning the same two uses averages 55\%. Yet always choosing A averages 70\%. The donor has assigned the weaker harness to the issue where it does least damage. This ten-point assignment gain still leaves a five-point deployment loss. Table~\ref{practical} asks whether the same distinction matters in real archives.
+
+We study three questions.
+\begin{enumerate}
+\item How much does expanding the selector help, and what changes when we add harness identities to an equally sized set of learners?
+\item At the same harness frequencies, do donors identify favorable assignments on another model? Does the answer persist with the model and harness roster held constant across suites?
+\item How much stable scope is there for reassignment at those frequencies, and does a more aggressive rule recover it on the original agreements?
+\end{enumerate}
+The first question has a single primary external comparison. The second arose after inspecting that comparison. We checked its direction on a reserved target and challenged it using other archives. For the third, we bound attainable improvement at fixed destination counts in terms of the variance of harness contrasts. A project can be new to the target while each task has extensive donor history. The results apply to this recurring-suite setting.
+
+\section{What the archive can tell a developer}
+\subsection{Decision and information}
+Let $i$ denote a task, $m$ a target model, and $a$ a harness. The observed rate $Y_{ima}$ averages all eligible trials of one configuration. Write $p_{ima}$ for its success probability under a stable repetition process. A policy $A$ chooses one harness using the other models' outcomes on $i$ and target outcomes from training projects. Scoring uses
+\[
+ V(A)=\frac{1}{M}\sum_m\frac{1}{n}\sum_i Y_{im,A(i,m)}.
+\]
+This estimates single-attempt success if recorded attempts represent a fresh draw. One attempt may have a different price, duration or token budget across harnesses. The archive is a sunk cost only for a team that already possesses it.
+
+Each studied model serves in turn as withheld target on one group of projects. All its test-group outcomes are withheld, including unsuccessful attempts. The other models supply results on those same tasks. There is no joint fitting across targets. We use \emph{transfer} to mean reuse of this information across models. Pretraining exposure and performance on tasks without donor runs lie outside the design.
+
+\subsection{What to remove from donor history}
+Each task has a matrix $D$ with donors as rows and harnesses as columns. A weak control would show the learner only the mean solve rate. That discards dispersion and whether two donors solved the task under the same harness. Instead we sort \emph{whole columns} by their mean and then lexicographically by their vector of donor scores. Flattening this matrix gives the same input after any common permutation of its columns. It preserves every donor result, their correspondence across models, and all unordered gaps. The training labels for the target retain harness identity.
+
+For example, suppose two donors have rates $(1,0,0)$ and $(1,0,1)$ on three harnesses. The anonymous representation reveals one joint winner and one joint failure. It hides the identity of the winner. Distinctive performance profiles might still reveal an identity indirectly. The comparison measures the incremental value of explicit labels for these learners.
+
+\subsection{Relationship to earlier evaluations}
+Ge et al.\ predict outcomes for unseen configurations with richer attributes \cite{ge}. Hardy et al.\ separate several sources of leaderboard variance, including task--scaffold interactions \cite{hardy}. Yao et al.\ assess harnesses across models and workflow templates \cite{hbench}. Tan et al.\ show how few outcomes can certify comparable four-cell interactions under strict timing and version conditions \cite{tan}. Our estimand treats each archived configuration as deployed.
+
+Chen et al.\ route jointly over models and harnesses and examine the transfer of model choices across harnesses \cite{hm}. Here the target model is given. Liu et al.\ organize transfer studies by the object reused and the adaptation allowed \cite{survey}. Our reused object is evidence about \emph{relative task performance}. The learned selector uses target calibration elsewhere, whereas the pair preference requires none. Yan et al.\ already find gains over matched usage and losses against a training favorite for model routing \cite[Table~5]{route}. We ask if this persists for harnesses with the target fixed and cross-model histories on each issue. Fievet analyzes squared gaps, noisy maxima and disjoint repeats \cite{fievet}. Allocation curves also compare targeting with random assignment under resource constraints \cite{qini}. We use these ideas to separate two ways a harness recommendation can help and to test a concrete prediction on a further model. We claim no priority for routing, usage matching or split-repeat valuation.
+
+\input{design}
+\input{findings}
+\input{refs}
+\end{document}
+

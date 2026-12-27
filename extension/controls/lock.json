@@ -1,0 +1,16 @@
+{
+  "timestamp": "2026-12-26T07:47:40.389423+00:00",
+  "sha256": {
+    "PLAN.md": "5bf3d1351b1de0d80bb55498942e3153e892a774d236edc8a9f79aad8fee2a07",
+    "sources.json": "f6ba03c77128a58643d235e3f218ac7a93daef431c32a002a27c4a5fa7c68c4d",
+    "controls/protocol.md": "6379585981913e61c78d2097c7c5b4899eb9f30160b5cf5339c570924a437c6f",
+    "controls/folds.csv": "0b28c0fdc6768f0a521fb4194b2552ba3bb0ce34a5ab4c5c56523f60a6a385f5",
+    "code/groups.py": "e50a577c8ffa2e525469aa93f8b5b52045b1f106e384d9fe61f26935455721ce",
+    "evidence/deep_groups.csv": "b54b21e87767346ee2ff015d1df62df60f77dc49b7e12f22d0478b5921027517",
+    "evidence/replication_categories.csv": "a3382b31d74298ca3dc06755bb94a65e875748a907d193ca128afe221e782e9d",
+    "../LOCK.md": "76bdf36273c4a97e33ffaf2277e5d59eb1aab0dd45d18240dc9ad3bec2a2e736",
+    "../audit/attempts.csv.gz": "7da851629da3b270b397e025c7b9d6fd952f8b98aceb9fdede349dbc8cb84f10",
+    "../scores/units_greedy_complete.csv": "8ff69c529f9185d270df962263acee74b12ed752935916a1ea1af70d2a1a56b4",
+    "../scores/units_recommended_complete.csv": "c31d4e7cdd560caaa569c72b59e66681d5be49d77cd2e5f8f2eaf775db502af5"
+  }
+}

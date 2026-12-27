@@ -1,0 +1,13 @@
+decoding_setting,model,scaffold,submitted,evaluated,resolved,explicit_unresolved,empty_patch,technical_failure,missing,incomplete,unlisted
+greedy,Qwen/Qwen3-32B,nano-agent,5000,4291,818,3473,699,10,0,0,0
+greedy,Qwen/Qwen3-32B,r2e-gym,5000,4238,1116,3122,742,20,0,0,0
+greedy,agentica-org/DeepSWE-Preview,nano-agent,5000,3508,1018,2490,1478,14,0,0,0
+greedy,agentica-org/DeepSWE-Preview,r2e-gym,5000,3842,958,2884,1147,11,0,0,0
+greedy,mistralai/Devstral-2-123B-Instruct-2512,nano-agent,5000,4939,3191,1748,59,2,0,0,0
+greedy,mistralai/Devstral-2-123B-Instruct-2512,r2e-gym,5000,4544,1768,2776,452,4,0,0,0
+recommended,Qwen/Qwen3-32B,nano-agent,5000,4247,819,3428,742,11,0,0,0
+recommended,Qwen/Qwen3-32B,r2e-gym,5000,4675,1195,3480,309,16,0,0,0
+recommended,agentica-org/DeepSWE-Preview,nano-agent,5000,4553,1569,2984,425,22,0,0,0
+recommended,agentica-org/DeepSWE-Preview,r2e-gym,4991,4865,1722,3143,113,13,9,9,0
+recommended,mistralai/Devstral-2-123B-Instruct-2512,nano-agent,5000,4978,3177,1801,21,1,0,0,0
+recommended,mistralai/Devstral-2-123B-Instruct-2512,r2e-gym,5000,4532,1747,2785,467,1,0,0,0

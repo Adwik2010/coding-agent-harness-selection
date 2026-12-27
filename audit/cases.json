@@ -1,0 +1,82 @@
+[
+  {
+    "case": "greedy_complete",
+    "setting": "greedy",
+    "mode": "complete",
+    "n": 471,
+    "repos": 12,
+    "sufficient": true
+  },
+  {
+    "case": "greedy_verdict",
+    "setting": "greedy",
+    "mode": "verdict",
+    "n": 41,
+    "repos": 7,
+    "sufficient": false
+  },
+  {
+    "case": "greedy_zero",
+    "setting": "greedy",
+    "mode": "zero",
+    "n": 500,
+    "repos": 12,
+    "sufficient": true
+  },
+  {
+    "case": "greedy_folders",
+    "setting": "greedy",
+    "mode": "folders",
+    "n": 471,
+    "repos": 12,
+    "sufficient": true
+  },
+  {
+    "case": "greedy_shared",
+    "setting": "greedy",
+    "mode": "shared",
+    "n": 436,
+    "repos": 12,
+    "sufficient": true
+  },
+  {
+    "case": "recommended_complete",
+    "setting": "recommended",
+    "mode": "complete",
+    "n": 453,
+    "repos": 12,
+    "sufficient": true
+  },
+  {
+    "case": "recommended_verdict",
+    "setting": "recommended",
+    "mode": "verdict",
+    "n": 81,
+    "repos": 7,
+    "sufficient": false
+  },
+  {
+    "case": "recommended_zero",
+    "setting": "recommended",
+    "mode": "zero",
+    "n": 500,
+    "repos": 12,
+    "sufficient": true
+  },
+  {
+    "case": "recommended_folders",
+    "setting": "recommended",
+    "mode": "folders",
+    "n": 453,
+    "repos": 12,
+    "sufficient": true
+  },
+  {
+    "case": "recommended_shared",
+    "setting": "recommended",
+    "mode": "shared",
+    "n": 436,
+    "repos": 12,
+    "sufficient": true
+  }
+]

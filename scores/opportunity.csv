@@ -1,0 +1,9 @@
+case,target,units,switched,baseline_regrets,all_oracle_successes,on_switches,on_agreements,required_successes,net_vs_global,difficulty_vs_global,net_vs_selected
+greedy_complete,Qwen/Qwen3-32B,471,6,59,135,7,128,95,5,1,4
+greedy_complete,agentica-org/DeepSWE-Preview,471,24,77,117,10,107,95,16,18,-2
+greedy_complete,mistralai/Devstral-2-123B-Instruct-2512,471,0,19,38,0,38,95,0,0,0
+greedy_complete,ALL,1413,30,155,290,17,273,283,21,19,2
+recommended_complete,Qwen/Qwen3-32B,453,84,46,88,0,88,91,-1,0,-1
+recommended_complete,agentica-org/DeepSWE-Preview,453,18,83,134,1,133,91,-1,-5,-1
+recommended_complete,mistralai/Devstral-2-123B-Instruct-2512,453,0,14,29,0,29,91,0,0,0
+recommended_complete,ALL,1359,102,143,251,1,250,272,-2,-5,-2

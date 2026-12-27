@@ -1,0 +1,7 @@
+target-version = "py312"
+line-length = 100
+include = ["*.py"]
+extend-exclude = ["extension/code/groups.py"]
+
+[lint]
+select = ["E401", "E9", "F"]

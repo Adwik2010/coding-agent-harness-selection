@@ -1,0 +1,30 @@
+{
+  "liu1.csv": {
+    "utc": "2026-12-26T08:48:24.151600+00:00",
+    "url": "https://raw.githubusercontent.com/YangzeLiu/what-does-a-harness-buy/a712f28185dbccaeedc38553aeffc39ed2c82601/data/trials.csv",
+    "sha256": "c1835f90e7c9b4d09ed1bad86ac0d9533f3f553ce768747345ae12795bedb929",
+    "size": 3234018,
+    "license": "MIT repository. Liu & Han 2026. Benchmark terms separate."
+  },
+  "liu2.csv": {
+    "utc": "2026-12-26T08:48:24.259219+00:00",
+    "url": "https://raw.githubusercontent.com/YangzeLiu/what-does-a-harness-buy/a712f28185dbccaeedc38553aeffc39ed2c82601/data/round2/trials_round2.csv",
+    "sha256": "67f594907d504646ec5a40e870cd3297d248cd41ae7d2dc943322684bd6666af",
+    "size": 1530483,
+    "license": "MIT repository. Liu & Han 2026. Benchmark terms separate."
+  },
+  "liu_readme.md": {
+    "utc": "2026-12-26T08:48:24.335305+00:00",
+    "url": "https://raw.githubusercontent.com/YangzeLiu/what-does-a-harness-buy/a712f28185dbccaeedc38553aeffc39ed2c82601/README.md",
+    "sha256": "f3dd4288273c60374c17ed8e87c33efab11b821f34d123f7d14fc5c470007117",
+    "size": 22743,
+    "license": "MIT repository. Liu & Han 2026. Benchmark terms separate."
+  },
+  "liu_license.txt": {
+    "utc": "2026-12-26T08:48:24.465454+00:00",
+    "url": "https://raw.githubusercontent.com/YangzeLiu/what-does-a-harness-buy/a712f28185dbccaeedc38553aeffc39ed2c82601/LICENSE",
+    "sha256": "86889ffed9d90ac4f92693632d16ed9729ef522b16e4acb41b4d1a3a320bdbd4",
+    "size": 1083,
+    "license": "MIT repository. Liu & Han 2026. Benchmark terms separate."
+  }
+}
